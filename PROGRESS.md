@@ -12,12 +12,17 @@ This page is updated at the end of every working session. Newest entries come fi
 |---|---|---|---|
 | 1 | Literature review and dataset study | In progress | [literature/](literature/), dataset study in stages 1 to 3 |
 | 2 | Pre-processing and baseline model, tuned | Done: XGBoost confirmed, final model refit on train + validation (run_04) | [README](README.md), [run_04 report](runs/run_04/REPORT.md) |
-| 3 | Proposed hybrid deep-learning model: design, training, first evaluation | Not started | |
+| 3 | Proposed hybrid deep-learning model: design, training, first evaluation | Started: PyTorch with GPU set up | `requirements-dl.txt` |
 | 4 | Edge deployment on a real device | Not started (latency on a PC is measured in stage 11) | `edge/` |
 | 5 | Analysis and comparison | Not started | |
 | 6 | Thesis writing | Not started | |
 
 ## Updates
+
+### 2026-12-15 (evening): start of task 3, deep-learning setup
+- PyTorch 2.14.1 (CUDA 12.6 build) installed; trains on the laptop GPU (RTX 3050, 4 GB). A test
+  CNN-GRU network with 11,315 parameters over windows of 16 flows takes 3.3 ms per training step
+  (batch 1,024) on the GPU and 0.43 ms per window on one CPU thread. Install command in `requirements-dl.txt`.
 
 ### 2026-12-15 (later): final model, and a check of the baseline choice
 - **New stage 14 (final model).** XGBoost is refit on the training + validation blocks with the number

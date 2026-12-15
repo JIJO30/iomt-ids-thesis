@@ -34,6 +34,9 @@ python -m venv .venv
 .\.venv\Scripts\python.exe run.py
 ```
 
+The deep-learning part (proposed model) also needs PyTorch; see `requirements-dl.txt` for the
+command (CUDA 12.6 build, or the CPU build without an NVIDIA GPU).
+
 `START_MENU.cmd` opens the menu by double-click (it uses `.venv` here if present, otherwise the existing one).
 
 ## 2. Run the stages
