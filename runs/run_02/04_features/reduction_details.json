@@ -1,0 +1,85 @@
+{
+  "threshold": 0.95,
+  "tolerance": 0.002,
+  "baseline_validation_macro_f1": {
+    "binary": 0.973486546437115,
+    "attack_type": 0.9566406588639186
+  },
+  "decisions": [
+    {
+      "feature": "Rate",
+      "kept_partner": "Srate",
+      "pearson_r": 1.0,
+      "binary_macro_f1_change_pp": 0.03896579269979661,
+      "attack_type_macro_f1_change_pp": -0.17371574534856826,
+      "decision": "removed"
+    },
+    {
+      "feature": "IPv",
+      "kept_partner": "LLC",
+      "pearson_r": 1.0,
+      "binary_macro_f1_change_pp": 0.016536562407787336,
+      "attack_type_macro_f1_change_pp": 0.0011467905966178193,
+      "decision": "removed"
+    },
+    {
+      "feature": "ARP",
+      "kept_partner": "LLC",
+      "pearson_r": -0.9999999999999817,
+      "binary_macro_f1_change_pp": 0.008939707647170891,
+      "attack_type_macro_f1_change_pp": 0.0018877272688788693,
+      "decision": "removed"
+    },
+    {
+      "feature": "Std",
+      "kept_partner": "Radius",
+      "pearson_r": 0.9999820514520712,
+      "binary_macro_f1_change_pp": -0.035676305626952676,
+      "attack_type_macro_f1_change_pp": 0.023162377453078697,
+      "decision": "removed"
+    },
+    {
+      "feature": "Weight",
+      "kept_partner": "Number",
+      "pearson_r": 0.999871618696757,
+      "binary_macro_f1_change_pp": -0.031225391726252827,
+      "attack_type_macro_f1_change_pp": -0.05031404365918313,
+      "decision": "removed"
+    },
+    {
+      "feature": "IAT",
+      "kept_partner": "Number",
+      "pearson_r": 0.9984086410107453,
+      "binary_macro_f1_change_pp": -2.1504445556873253,
+      "attack_type_macro_f1_change_pp": -11.341287785074773,
+      "decision": "KEPT (removal loses information)"
+    },
+    {
+      "feature": "Magnitue",
+      "kept_partner": "AVG",
+      "pearson_r": 0.9827085748202806,
+      "binary_macro_f1_change_pp": -0.0032546322729753996,
+      "attack_type_macro_f1_change_pp": -0.07242490192673756,
+      "decision": "removed"
+    },
+    {
+      "feature": "Tot size",
+      "kept_partner": "AVG",
+      "pearson_r": 0.9730722306982551,
+      "binary_macro_f1_change_pp": -0.07409121085235615,
+      "attack_type_macro_f1_change_pp": -0.07468548071491998,
+      "decision": "removed"
+    },
+    {
+      "feature": "Covariance",
+      "kept_partner": "Radius",
+      "pearson_r": 0.9719636306199056,
+      "binary_macro_f1_change_pp": -0.015441444242147995,
+      "attack_type_macro_f1_change_pp": 0.06260095457526482,
+      "decision": "removed"
+    }
+  ],
+  "constant_on_train": [
+    "Drate"
+  ]
+}

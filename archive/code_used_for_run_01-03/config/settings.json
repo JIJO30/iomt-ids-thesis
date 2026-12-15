@@ -1,0 +1,85 @@
+{
+  "_help": "Edit values here, not in the code. Every stage reads this file. Change run_name to keep old results.",
+
+  "run_name": "run_03",
+  "dataset": "ciciomt2024",
+  "seed": 42,
+
+  "tasks": {
+    "binary": "Benign vs Attack (2 classes)",
+    "category": "Attack family (6 classes: Benign, Spoofing, Recon, MQTT, DoS, DDoS)",
+    "attack_type": "Exact attack label (19 classes)"
+  },
+
+  "class_weighting": {
+    "_help": "balanced = every class gets the same TOTAL weight in training (weight = rows / (classes x rows of that class)), so each class is equally represented without discarding or copying rows. none = every row counts the same. Used by stages 5, 6, 8 and 10 for the main model; stage 9 compares all balancing strategies.",
+    "main_model": "balanced"
+  },
+
+  "experiment_pool": {
+    "_help": "Rows used for training experiments, drawn from the de-duplicated OFFICIAL TRAIN files. Small classes are kept whole. null = use every row (slow).",
+    "max_rows_per_class": 20000
+  },
+
+  "splits": {
+    "_help": "Order is TRAIN / TEST / VALIDATION. two_way uses the same TEST rows as 70_15_15 and merges train+validation, so cross-validation is possible.",
+    "70_15_15": {"train": 0.70, "test": 0.15, "validation": 0.15},
+    "70_20_10": {"train": 0.70, "test": 0.20, "validation": 0.10},
+    "two_way": {"train": 0.85, "test": 0.15}
+  },
+  "split_seeds": [42, 7, 2024],
+  "_help_split_seeds": "Each split is drawn with every seed, so the split comparison shows mean +- std instead of one random draw. Stages 4, 8, 9, 10 use the first seed.",
+
+  "correlation_threshold": 0.95,
+  "feature_reduction_tolerance": 0.002,
+  "_help_feature_reduction": "A strongly correlated feature is removed only if, on the VALIDATION rows, macro-F1 of both the binary and 19-class model drops by no more than this tolerance (0.002 = 0.2 percentage points).",
+
+  "cv": {
+    "folds": 5,
+    "tuning_rows_per_class": 4000,
+    "_help_tuning": "CV runs on a per-class subsample of the two_way TRAIN set to keep tuning fast. Raise for more precise CV."
+  },
+
+  "xgboost_grid": {
+    "max_depth": [3, 6],
+    "learning_rate": [0.1, 0.3],
+    "min_child_weight": [1, 5]
+  },
+  "xgboost_fixed": {
+    "tree_method": "hist",
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 1.0,
+    "max_bin": 256
+  },
+  "max_boost_rounds": 1000,
+  "early_stopping_rounds": 30,
+  "n_jobs": -1,
+
+  "sanity": {
+    "single_feature_rows_per_class": 3000,
+    "learning_curve_fractions": [0.01, 0.05, 0.1, 0.25, 0.5, 1.0],
+    "leakage_suspects": ["IAT"],
+    "_help": "leakage_suspects are tested by REMOVING them (plus anything correlated >= threshold with them) and retraining. This is a leakage check, not feature reduction; the main model keeps them unless you decide otherwise."
+  },
+
+  "balance": {
+    "tasks": ["binary", "attack_type"],
+    "strategies": ["natural", "capped", "undersample_equal", "oversample_equal", "class_weight"]
+  },
+
+  "edge": {
+    "threads": 1,
+    "latency_repeats": 300,
+    "batch_size": 1024,
+    "light_models": ["decision_tree", "random_forest_small", "logistic_regression", "mlp_small"]
+  },
+
+  "paper_reproduction": {
+    "_help": "dadkhah2024: protocol of the CICIoMT2024 dataset paper (LR, AdaBoost, RF, DNN; 2/6/19 classes; official train -> official test). mezina2025: protocol of Mezina & Nurmi 2025 (resample train to min class size for binary / median class size for 19 classes, QuantileTransformer, their tuned RF/DT/MLP/kNN/LR).",
+    "dadkhah2024": {"train_rows": 300000, "models": ["logistic_regression", "adaboost", "random_forest", "dnn"]},
+    "mezina2025": {"tasks": ["binary", "attack_type"], "max_rows_per_class": 20000,
+                    "test_natural_rows": 300000, "test_balanced_rows_per_class": 3000,
+                    "models": ["random_forest", "decision_tree", "mlp", "knn", "logistic_regression"]}
+  }
+}

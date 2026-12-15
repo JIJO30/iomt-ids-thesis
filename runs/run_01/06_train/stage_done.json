@@ -1,0 +1,9 @@
+{
+  "stage": 6,
+  "name": "train",
+  "seconds": 407.3,
+  "finished": "2026-11-07 14:42:28",
+  "summary": {
+    "models": 12
+  }
+}

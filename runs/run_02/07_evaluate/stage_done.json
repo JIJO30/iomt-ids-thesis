@@ -1,0 +1,9 @@
+{
+  "stage": 7,
+  "name": "evaluate",
+  "seconds": 330.0,
+  "finished": "2026-11-10 19:30:16",
+  "summary": {
+    "evaluations": 90
+  }
+}

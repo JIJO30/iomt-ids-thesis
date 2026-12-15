@@ -1,0 +1,111 @@
+{
+  "_help": "Edit values here, not in the code. Every stage reads this file. Change run_name to keep old results.",
+
+  "run_name": "run_04",
+  "dataset": "ciciomt2024",
+  "seed": 42,
+
+  "tasks": {
+    "binary": "Benign vs Attack (2 classes)",
+    "category": "Attack family (6 classes: Benign, Spoofing, Recon, MQTT, DoS, DDoS)",
+    "attack_type": "Exact attack label (19 classes)"
+  },
+
+  "class_weighting": {
+    "_help": "balanced = every class gets the same TOTAL weight in training (weight = rows / (classes x rows of that class)), so each class is equally represented without discarding or copying rows. none = every row counts the same. Used for the main model everywhere; the balance stage compares all balancing strategies.",
+    "main_model": "balanced"
+  },
+
+  "experiment_pool": {
+    "_help": "Rows used for training experiments, drawn from the de-duplicated OFFICIAL TRAIN files as whole contiguous BLOCKS (see blocks). Small classes are kept whole. null = use every row (slow).",
+    "max_rows_per_class": 20000
+  },
+
+  "blocks": {
+    "_help": "Rows inside each CSV file are in capture (time) order, so neighbouring rows are near-copies. A block is a run of consecutive rows of one class. Block splits put whole blocks into train / validation / test, so a test row's neighbours are not in train. block size = pool rows of the class / min_blocks_per_class, limited to [min_rows, max_rows]. gap: the first and last gap rows of every block are left out (gap = min(max_gap_rows, block size x gap_fraction)), so different blocks never touch.",
+    "min_blocks_per_class": 50,
+    "min_rows": 10,
+    "max_rows": 1000,
+    "max_gap_rows": 20,
+    "gap_fraction": 0.05
+  },
+
+  "main_split": "block_70_15_15",
+  "cv_split": "block_two_way",
+  "splits": {
+    "_help": "Order is TRAIN / TEST / VALIDATION. method block = whole blocks per part (time-order safe, the MAIN protocol); method random = rows drawn at random (the old protocol, kept only to show how much neighbouring rows inflate the internal test). two_way_of = merge train + validation of that split and keep its TEST rows, so cross-validation is possible. All splits are stratified by the 19 exact labels.",
+    "block_70_15_15": {"method": "block", "train": 0.70, "test": 0.15, "validation": 0.15},
+    "block_70_20_10": {"method": "block", "train": 0.70, "test": 0.20, "validation": 0.10},
+    "block_two_way": {"method": "block", "two_way_of": "block_70_15_15"},
+    "random_70_15_15": {"method": "random", "train": 0.70, "test": 0.15, "validation": 0.15}
+  },
+  "split_seeds": [42, 7, 2024],
+  "_help_split_seeds": "Each split is drawn with every seed, so the split comparison shows mean +- std instead of one random draw. Single-model analyses use the first seed.",
+
+  "correlation_threshold": 0.95,
+  "feature_reduction_tolerance": 0.002,
+  "_help_feature_reduction": "A strongly correlated feature is removed only if, on the VALIDATION rows, macro-F1 of both the binary and 19-class model drops by no more than this tolerance (0.002 = 0.2 percentage points).",
+
+  "cv": {
+    "folds": 5,
+    "tuning_rows_per_class": 4000,
+    "_help_tuning": "CV runs on a per-class subsample of the cv_split TRAIN part. With block splits the folds are GROUPED by block (StratifiedGroupKFold), so rows of one block never sit in both the fitting and the scoring fold.",
+    "tie_tolerance": 0.002,
+    "_help_tie": "Hyperparameter settings whose mean CV macro-F1 is within tie_tolerance (0.2 percentage points, the same tolerance as feature reduction) of the best are treated as equal, and the SMALLEST model among them is chosen (lightweight goal)."
+  },
+
+  "xgboost_grid": {
+    "max_depth": [3, 6],
+    "learning_rate": [0.1, 0.3],
+    "min_child_weight": [1, 5]
+  },
+  "xgboost_fixed": {
+    "tree_method": "hist",
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 1.0,
+    "max_bin": 256
+  },
+  "max_boost_rounds": 1000,
+  "early_stopping_rounds": 30,
+  "n_jobs": -1,
+
+  "statistics": {
+    "_help": "bootstrap = resamples of the official-test confusion matrix for 95% confidence intervals. shap_* = rows (stratified, official test) used for SHAP feature attributions. far_targets = benign false-alarm rates for which a binary decision threshold is chosen on VALIDATION rows and then checked on the official test.",
+    "bootstrap": 1000,
+    "shap_rows_per_class": 100,
+    "shap_binary_rows_per_class": 2000,
+    "far_targets": [0.01, 0.02, 0.05],
+    "calibration_bins": 15
+  },
+
+  "sanity": {
+    "single_feature_rows_per_class": 3000,
+    "learning_curve_fractions": [0.01, 0.05, 0.1, 0.25, 0.5, 1.0],
+    "leakage_suspects": ["IAT"],
+    "_help": "leakage_suspects (plus every feature correlated >= correlation_threshold with them) form the feature set 'without_leakage_suspects', trained and evaluated for every task. This is a leakage check, not feature reduction: the main model keeps all features."
+  },
+
+  "balance": {
+    "tasks": ["binary", "attack_type"],
+    "strategies": ["natural", "capped", "undersample_equal", "oversample_equal", "class_weight"]
+  },
+
+  "edge": {
+    "threads": 1,
+    "latency_repeats": 300,
+    "batch_size": 1024,
+    "batch_sizes": [1, 64, 1024],
+    "thread_counts": [1, 4],
+    "light_models": ["decision_tree", "random_forest_small", "logistic_regression", "mlp_small"],
+    "_help_light_models": "Not baselines: shown only as the evidence for choosing XGBoost as the single baseline."
+  },
+
+  "paper_reproduction": {
+    "_help": "dadkhah2024: protocol of the CICIoMT2024 dataset paper (LR, AdaBoost, RF, DNN; 2/6/19 classes; official train -> official test). mezina2025: protocol of Mezina & Nurmi 2025 (resample train to min class size for binary / median class size for 19 classes, QuantileTransformer, their tuned RF/DT/MLP/kNN/LR).",
+    "dadkhah2024": {"train_rows": 300000, "models": ["logistic_regression", "adaboost", "random_forest", "dnn"]},
+    "mezina2025": {"tasks": ["binary", "attack_type"], "max_rows_per_class": 20000,
+                    "test_natural_rows": 300000, "test_balanced_rows_per_class": 3000,
+                    "models": ["random_forest", "decision_tree", "mlp", "knn", "logistic_regression"]}
+  }
+}

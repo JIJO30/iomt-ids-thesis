@@ -1,0 +1,7 @@
+paper,year,doi,dataset,task,label,paper_label,precision,recall,f1,accuracy,support,evaluation_notes
+Gueriani2025_BiGAT-ID,2025,arXiv:2508.12470,CICIoMT2024,category,Benign,Normal,0.98,0.98,0.98,,,"Table 4, values printed as whole percentages; evaluated on their validation data (39,144 samples) after balancing; own sample of the dataset, not the official test files"
+Gueriani2025_BiGAT-ID,2025,arXiv:2508.12470,CICIoMT2024,category,DDoS,DDoS,1.00,1.00,1.00,,,"Table 4 (row printed as 'DDoS UDP' in the PDF text; the Table 3 family is DDoS)"
+Gueriani2025_BiGAT-ID,2025,arXiv:2508.12470,CICIoMT2024,category,DoS,DoS,0.97,0.98,0.98,,,"Table 4 (row printed as 'DoS UDP' in the PDF text; the Table 3 family is DoS)"
+Gueriani2025_BiGAT-ID,2025,arXiv:2508.12470,CICIoMT2024,category,Spoofing,MITM,1.00,1.00,1.00,,,"Table 4; their MITM family contains only ARP Spoofing (Table 3), i.e. our Spoofing family"
+Gueriani2025_BiGAT-ID,2025,arXiv:2508.12470,CICIoMT2024,category,MQTT,MQTT,1.00,1.00,1.00,,,"Table 4"
+Gueriani2025_BiGAT-ID,2025,arXiv:2508.12470,CICIoMT2024,category,Recon,Recon.,1.00,1.00,1.00,,,"Table 4"

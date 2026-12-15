@@ -1,0 +1,7 @@
+,Benign,Spoofing,Recon,MQTT,DoS,DDoS
+Benign,2874,109,13,4,0,0
+Spoofing,42,2345,11,4,0,0
+Recon,61,126,5353,0,0,0
+MQTT,16,80,2,11588,0,0
+DoS,0,0,0,0,11990,10
+DDoS,0,0,0,1,5,11994

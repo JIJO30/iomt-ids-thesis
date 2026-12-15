@@ -1,0 +1,35 @@
+{
+  "stage": 5,
+  "name": "tune_cv",
+  "seconds": 16172.9,
+  "finished": "2026-11-11 00:26:26",
+  "summary": {
+    "binary": {
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "min_child_weight": 1,
+      "cv_macro_f1_mean": 0.9637602186378373,
+      "cv_macro_f1_std": 0.002646560039764742,
+      "cv_rounds_median": 357,
+      "config": 4
+    },
+    "category": {
+      "max_depth": 6,
+      "learning_rate": 0.3,
+      "min_child_weight": 1,
+      "cv_macro_f1_mean": 0.9673214476302425,
+      "cv_macro_f1_std": 0.0014545813803894304,
+      "cv_rounds_median": 79,
+      "config": 6
+    },
+    "attack_type": {
+      "max_depth": 6,
+      "learning_rate": 0.1,
+      "min_child_weight": 1,
+      "cv_macro_f1_mean": 0.9679935965105095,
+      "cv_macro_f1_std": 0.0008740658580221964,
+      "cv_rounds_median": 234,
+      "config": 4
+    }
+  }
+}

@@ -1,0 +1,30 @@
+HOW TO FILL THE LITERATURE FILES
+================================
+
+Values must be copied from the paper itself (a table you can cite), never estimated.
+
+1) paper_reported_results.csv  -> used by stage 11 (reproduce published results)
+   One row per number in the paper.
+     paper    : short name, e.g. Dadkhah2024
+     protocol : which reproduction in stage 11 it belongs to: dadkhah2024 | mezina2025
+     source   : where exactly the number is printed (paper + table/section)
+     task   : binary | category | attack_type     (2, 6, 19 classes)
+     model  : logistic_regression | adaboost | random_forest | dnn
+     metric : accuracy | macro_precision | macro_recall | macro_f1 |
+              weighted_precision | weighted_recall | weighted_f1
+              (check in the paper whether it averages per class = macro, or by support = weighted)
+     reported : the value as a fraction, e.g. 0.9935 (not 99.35)
+
+2) paper_per_class_results.csv -> used by stage 12 (exact-class comparison)
+   One row per class per paper.
+     dataset : must be CICIoMT2024 for this comparison
+     task    : binary | category | attack_type
+     label   : EXACTLY one of our labels, e.g. ARP_Spoofing, Recon-VulScan, TCP_IP-DDoS-SYN,
+               or a category: Benign, Spoofing, Recon, MQTT, DoS, DDoS
+               A paper's 'Recon' (family) must NOT be entered as Recon-VulScan (subtype).
+     precision, recall, f1, accuracy : fractions; leave empty if not reported
+     support : number of test samples of that class in the paper, if given
+     evaluation_notes : how they split/sampled/tested (their numbers are only comparable
+                        when the evaluation is similar - write the difference here)
+
+Stage 12 refuses rows whose label is not an exact label of our taxonomy and lists them.

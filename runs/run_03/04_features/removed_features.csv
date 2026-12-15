@@ -1,0 +1,9 @@
+dropped_feature,kept_partner,pearson_r
+Rate,Srate,1.0
+IPv,LLC,1.0
+ARP,LLC,-0.9999999999999817
+Std,Radius,0.9999820514520712
+Weight,Number,0.999871618696757
+Magnitue,AVG,0.9827085748202806
+Tot size,AVG,0.9730722306982551
+Covariance,Radius,0.9719636306199056

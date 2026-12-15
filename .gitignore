@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large intermediate arrays (rebuilt by stages 2-3, 7) and trained models (rebuilt by stage 6).
+# GitHub refuses files over 100 MB, and everything here can be regenerated with run.py.
+*.npz
+*.npy
+*.ubj
+*.json.model
+*.joblib
+*.pkl
+*.parquet
+
+# The dataset is never stored in this repository: download CICIoMT2024 from the CIC website.
+Dataset/
+*.zip
+*.pcap
+
+# Quick tests on a small pool
+runs/*smoke*/

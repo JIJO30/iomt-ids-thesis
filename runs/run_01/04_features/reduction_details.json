@@ -1,0 +1,53 @@
+{
+  "threshold": 0.95,
+  "removed": [
+    {
+      "dropped_feature": "Rate",
+      "kept_partner": "Srate",
+      "pearson_r": 1.0
+    },
+    {
+      "dropped_feature": "IPv",
+      "kept_partner": "LLC",
+      "pearson_r": 1.0
+    },
+    {
+      "dropped_feature": "ARP",
+      "kept_partner": "LLC",
+      "pearson_r": -0.9999999999999817
+    },
+    {
+      "dropped_feature": "Std",
+      "kept_partner": "Radius",
+      "pearson_r": 0.9999820514520712
+    },
+    {
+      "dropped_feature": "Weight",
+      "kept_partner": "Number",
+      "pearson_r": 0.999871618696757
+    },
+    {
+      "dropped_feature": "IAT",
+      "kept_partner": "Number",
+      "pearson_r": 0.9984086410107453
+    },
+    {
+      "dropped_feature": "Magnitue",
+      "kept_partner": "AVG",
+      "pearson_r": 0.9827085748202806
+    },
+    {
+      "dropped_feature": "Tot size",
+      "kept_partner": "AVG",
+      "pearson_r": 0.9730722306982551
+    },
+    {
+      "dropped_feature": "Covariance",
+      "kept_partner": "Radius",
+      "pearson_r": 0.9719636306199056
+    }
+  ],
+  "constant_on_train": [
+    "Drate"
+  ]
+}

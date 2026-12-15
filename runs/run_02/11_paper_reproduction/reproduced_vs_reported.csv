@@ -1,0 +1,59 @@
+paper,protocol,task,model,metric,reported,source,test_set,reproduced,difference_pp
+Dadkhah2024,dadkhah2024,binary,logistic_regression,accuracy,0.995,"CICIoMT2024 dataset paper results as tabulated in Mohamadi et al. 2024 (ICIS, arXiv 2410.23306) Table 1",official_all,0.9954218297564958,0.042182975649585064
+Dadkhah2024,dadkhah2024,binary,logistic_regression,macro_precision,0.959,Mohamadi et al. 2024 Table 1,official_all,0.9492878866517747,-0.9712113348225304
+Dadkhah2024,dadkhah2024,binary,logistic_regression,macro_recall,0.94,Mohamadi et al. 2024 Table 1,official_all,0.9502207937210538,1.022079372105389
+Dadkhah2024,dadkhah2024,binary,logistic_regression,macro_f1,0.946,Mohamadi et al. 2024 Table 1,official_all,0.9497538308102853,0.37538308102853524
+Dadkhah2024,dadkhah2024,category,logistic_regression,accuracy,0.729,Mohamadi et al. 2024 Table 1,official_all,0.7676203798580333,3.862037985803335
+Dadkhah2024,dadkhah2024,category,logistic_regression,macro_precision,0.587,Mohamadi et al. 2024 Table 1,official_all,0.7686417925419374,18.164179254193748
+Dadkhah2024,dadkhah2024,category,logistic_regression,macro_recall,0.712,Mohamadi et al. 2024 Table 1,official_all,0.7220505980116035,1.0050598011603573
+Dadkhah2024,dadkhah2024,category,logistic_regression,macro_f1,0.694,Mohamadi et al. 2024 Table 1,official_all,0.7052528788853492,1.1252878885349205
+Dadkhah2024,dadkhah2024,attack_type,logistic_regression,accuracy,0.727,Mohamadi et al. 2024 Table 1,official_all,0.7130546617419845,-1.3945338258015472
+Dadkhah2024,dadkhah2024,attack_type,logistic_regression,macro_precision,0.144,Mohamadi et al. 2024 Table 1,official_all,0.6716670277801321,52.76670277801321
+Dadkhah2024,dadkhah2024,attack_type,logistic_regression,macro_recall,0.471,Mohamadi et al. 2024 Table 1,official_all,0.5526833564746375,8.168335647463753
+Dadkhah2024,dadkhah2024,attack_type,logistic_regression,macro_f1,0.432,Mohamadi et al. 2024 Table 1,official_all,0.523629096863957,9.162909686395698
+Dadkhah2024,dadkhah2024,binary,adaboost,accuracy,0.996,Mohamadi et al. 2024 Table 1,official_all,0.9978899529297192,0.1889952929719163
+Dadkhah2024,dadkhah2024,binary,adaboost,macro_precision,0.959,Mohamadi et al. 2024 Table 1,official_all,0.9809337046189153,2.1933704618915306
+Dadkhah2024,dadkhah2024,binary,adaboost,macro_recall,0.961,Mohamadi et al. 2024 Table 1,official_all,0.9723663027478047,1.1366302747804702
+Dadkhah2024,dadkhah2024,binary,adaboost,macro_f1,0.959,Mohamadi et al. 2024 Table 1,official_all,0.9766095503460697,1.7609550346069702
+Dadkhah2024,dadkhah2024,category,adaboost,accuracy,0.437,Mohamadi et al. 2024 Table 1,official_all,0.9885750181825841,55.1575018182584
+Dadkhah2024,dadkhah2024,category,adaboost,macro_precision,0.501,Mohamadi et al. 2024 Table 1,official_all,0.8681705720282978,36.717057202829785
+Dadkhah2024,dadkhah2024,category,adaboost,macro_recall,0.506,Mohamadi et al. 2024 Table 1,official_all,0.7796507839156378,27.36507839156378
+Dadkhah2024,dadkhah2024,category,adaboost,macro_f1,0.501,Mohamadi et al. 2024 Table 1,official_all,0.8094953534691136,30.84953534691136
+Dadkhah2024,dadkhah2024,attack_type,adaboost,accuracy,0.422,Mohamadi et al. 2024 Table 1,official_all,0.6820445278165659,26.00445278165659
+Dadkhah2024,dadkhah2024,attack_type,adaboost,macro_precision,0.141,Mohamadi et al. 2024 Table 1,official_all,0.4713074195043886,33.03074195043886
+Dadkhah2024,dadkhah2024,attack_type,adaboost,macro_recall,0.238,Mohamadi et al. 2024 Table 1,official_all,0.4195872828467744,18.158728284677437
+Dadkhah2024,dadkhah2024,attack_type,adaboost,macro_f1,0.141,Mohamadi et al. 2024 Table 1,official_all,0.3705752221199234,22.95752221199234
+Dadkhah2024,dadkhah2024,binary,dnn,accuracy,0.996,Mohamadi et al. 2024 Table 1,official_all,0.9961088650474358,0.010886504743579106
+Dadkhah2024,dadkhah2024,binary,dnn,macro_precision,0.956,Mohamadi et al. 2024 Table 1,official_all,0.964195005309006,0.8195005309006076
+Dadkhah2024,dadkhah2024,binary,dnn,macro_recall,0.948,Mohamadi et al. 2024 Table 1,official_all,0.9491578758197815,0.11578758197815509
+Dadkhah2024,dadkhah2024,binary,dnn,macro_f1,0.952,Mohamadi et al. 2024 Table 1,official_all,0.9565462823792683,0.45462823792683515
+Dadkhah2024,dadkhah2024,category,dnn,accuracy,0.734,Mohamadi et al. 2024 Table 1,official_all,0.7577602773417124,2.3760277341712377
+Dadkhah2024,dadkhah2024,category,dnn,macro_precision,0.725,Mohamadi et al. 2024 Table 1,official_all,0.7433837790810157,1.8383779081015739
+Dadkhah2024,dadkhah2024,category,dnn,macro_recall,0.693,Mohamadi et al. 2024 Table 1,official_all,0.7736977149692404,8.06977149692405
+Dadkhah2024,dadkhah2024,category,dnn,macro_f1,0.665,Mohamadi et al. 2024 Table 1,official_all,0.7529777347811879,8.797773478118787
+Dadkhah2024,dadkhah2024,attack_type,dnn,accuracy,0.729,Mohamadi et al. 2024 Table 1,official_all,0.7058987152625912,-2.31012847374088
+Dadkhah2024,dadkhah2024,attack_type,dnn,macro_precision,0.649,Mohamadi et al. 2024 Table 1,official_all,0.7128845220716963,6.388452207169626
+Dadkhah2024,dadkhah2024,attack_type,dnn,macro_recall,0.553,Mohamadi et al. 2024 Table 1,official_all,0.5649150682535959,1.1915068253595895
+Dadkhah2024,dadkhah2024,attack_type,dnn,macro_f1,0.522,Mohamadi et al. 2024 Table 1,official_all,0.5359715997281672,1.3971599728167194
+Dadkhah2024,dadkhah2024,binary,random_forest,accuracy,0.996,Mohamadi et al. 2024 Table 1,official_all,0.9979388941271802,0.19388941271801796
+Dadkhah2024,dadkhah2024,binary,random_forest,macro_precision,0.971,Mohamadi et al. 2024 Table 1,official_all,0.9814872811815714,1.0487281181571384
+Dadkhah2024,dadkhah2024,binary,random_forest,macro_recall,0.951,Mohamadi et al. 2024 Table 1,official_all,0.9728975089629831,2.1897508962983148
+Dadkhah2024,dadkhah2024,binary,random_forest,macro_f1,0.961,Mohamadi et al. 2024 Table 1,official_all,0.9771517775956375,1.6151777595637573
+Dadkhah2024,dadkhah2024,category,random_forest,accuracy,0.735,Mohamadi et al. 2024 Table 1,official_all,0.9974135506405102,26.24135506405102
+Dadkhah2024,dadkhah2024,category,random_forest,macro_precision,0.735,Mohamadi et al. 2024 Table 1,official_all,0.9452739571361896,21.027395713618958
+Dadkhah2024,dadkhah2024,category,random_forest,macro_recall,0.713,Mohamadi et al. 2024 Table 1,official_all,0.9424251696589034,22.94251696589035
+Dadkhah2024,dadkhah2024,category,random_forest,macro_f1,0.676,Mohamadi et al. 2024 Table 1,official_all,0.9437848011539698,26.778480115396974
+Dadkhah2024,dadkhah2024,attack_type,random_forest,accuracy,0.733,Mohamadi et al. 2024 Table 1; same values quoted in Mezina & Nurmi 2025 (IEEE Access) Sec. IV-C,official_all,0.9918175273915829,25.881752739158294
+Dadkhah2024,dadkhah2024,attack_type,random_forest,macro_precision,0.691,Mohamadi et al. 2024 Table 1; Mezina & Nurmi 2025,official_all,0.9292462102300938,23.824621023009385
+Dadkhah2024,dadkhah2024,attack_type,random_forest,macro_recall,0.577,Mohamadi et al. 2024 Table 1; Mezina & Nurmi 2025,official_all,0.8420872454074478,26.508724540744787
+Dadkhah2024,dadkhah2024,attack_type,random_forest,macro_f1,0.551,Mohamadi et al. 2024 Table 1; Mezina & Nurmi 2025,official_all,0.85277435799224,30.177435799223996
+Mezina2025,mezina2025,attack_type,unetpp_lstm,accuracy,0.8796,"Mezina & Nurmi 2025, IEEE Access 13:57589, Sec. IV-C (averaging of P/R/F1 not stated in text)",,,
+Mezina2025,mezina2025,attack_type,unetpp_lstm,balanced_accuracy,0.8796,Mezina & Nurmi 2025 Sec. IV-C,,,
+Mezina2025,mezina2025,attack_type,unetpp_lstm,f1_unspecified,0.8647,Mezina & Nurmi 2025 Sec. IV-C,,,
+Mezina2025,mezina2025,attack_type,unetpp_lstm,precision_unspecified,0.9455,Mezina & Nurmi 2025 Sec. IV-C,,,
+Mezina2025,mezina2025,attack_type,unetpp_lstm,recall_unspecified,0.9331,Mezina & Nurmi 2025 Sec. IV-C,,,
+Mezina2025,mezina2025,attack_type,random_forest,accuracy,0.8657,"Mezina & Nurmi 2025 Sec. IV-C (their tuned RF, second best model)",test_natural,0.9856866666666667,11.998666666666669
+Mezina2025,mezina2025,attack_type,random_forest,accuracy,0.8657,"Mezina & Nurmi 2025 Sec. IV-C (their tuned RF, second best model)",test_balanced,0.8790006236044337,1.3300623604433626
+Mezina2025,mezina2025,attack_type,random_forest,f1_unspecified,0.856,Mezina & Nurmi 2025 Sec. IV-C,,,
+Mezina2025,mezina2025,attack_type,random_forest,precision_unspecified,0.8935,Mezina & Nurmi 2025 Sec. IV-C,,,
+Mezina2025,mezina2025,attack_type,random_forest,recall_unspecified,0.8657,Mezina & Nurmi 2025 Sec. IV-C,,,
