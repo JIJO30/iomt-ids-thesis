@@ -1,0 +1,12 @@
+{
+  "stage": 15,
+  "name": "windows",
+  "seconds": 29.8,
+  "finished": "2026-12-15 21:34:51",
+  "summary": {
+    "raw_pool_rows": 529264,
+    "runs": 1033,
+    "max_window": 16,
+    "official_test_rows_with_full_window_%": 99.98
+  }
+}

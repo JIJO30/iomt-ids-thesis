@@ -1,0 +1,97 @@
+task,model,metric,value,ci95_low,ci95_high
+binary,"xgboost (final), one flow",accuracy,0.9980962493696498,0.9980305814338161,0.9981669043515539
+binary,"xgboost (final), one flow",balanced_accuracy,0.9660606539689841,0.9648349785507471,0.9673483895931391
+binary,"xgboost (final), one flow",macro_f1,0.978524589410741,0.9777803410400738,0.979325348753478
+binary,"xgboost (final), one flow",mcc,0.9574266822927466,0.9559774020233607,0.9589980206455114
+binary,"xgboost (final), one flow",benign_false_alarm_rate,0.06754061743824291,0.06496311769022305,0.06998886984905976
+binary,"xgboost (final), one flow",attack_detection_rate,0.9996619253762111,0.9996327285543898,0.9996872612075682
+binary,"xgboost (final), mean of 16 flows",accuracy,1.0,1.0,1.0
+binary,"xgboost (final), mean of 16 flows",balanced_accuracy,1.0,1.0,1.0
+binary,"xgboost (final), mean of 16 flows",macro_f1,1.0,1.0,1.0
+binary,"xgboost (final), mean of 16 flows",mcc,1.0,1.0,1.0
+binary,"xgboost (final), mean of 16 flows",benign_false_alarm_rate,0.0,0.0,0.0
+binary,"xgboost (final), mean of 16 flows",attack_detection_rate,1.0,1.0,1.0
+binary,"proposed CNN-GRU, train only",accuracy,0.9978434897675726,0.9977747087998752,0.9979159877882419
+binary,"proposed CNN-GRU, train only",balanced_accuracy,0.9670733459022873,0.9659157318680227,0.9683061292394146
+binary,"proposed CNN-GRU, train only",macro_f1,0.975861374012148,0.9750716460355611,0.9766445771807477
+binary,"proposed CNN-GRU, train only",mcc,0.9519085581964902,0.9503368731689861,0.9534718201759035
+binary,"proposed CNN-GRU, train only",benign_false_alarm_rate,0.0652006275427447,0.06273198219500047,0.06750893202275043
+binary,"proposed CNN-GRU, train only",attack_detection_rate,0.9993473193473194,0.999305991854757,0.9993866882589044
+binary,proposed CNN-GRU (final),accuracy,0.9964031317410305,0.9963108094378453,0.99649793207953
+binary,proposed CNN-GRU (final),balanced_accuracy,0.939081654707697,0.9375659193441817,0.940685130151853
+binary,proposed CNN-GRU (final),macro_f1,0.9587137565796549,0.9577233398303425,0.9597806705093466
+binary,proposed CNN-GRU (final),mcc,0.9184422042865334,0.916521076098214,0.9205258946374762
+binary,proposed CNN-GRU (final),benign_false_alarm_rate,0.12104129550349674,0.11784461578912919,0.12406938578418364
+binary,proposed CNN-GRU (final),attack_detection_rate,0.9992046049188906,0.9991576202417813,0.9992476302331142
+binary,"Mezina UNet++-LSTM, train only",accuracy,0.9965313700685549,0.9964409217795763,0.996618736301111
+binary,"Mezina UNet++-LSTM, train only",balanced_accuracy,0.9660252672943319,0.9648536219514305,0.9672275380522647
+binary,"Mezina UNet++-LSTM, train only",macro_f1,0.9622040930892837,0.9612435347032109,0.9631386297786677
+binary,"Mezina UNet++-LSTM, train only",mcc,0.9244425016824788,0.92252200825678,0.9263130246175555
+binary,"Mezina UNet++-LSTM, train only",benign_false_alarm_rate,0.06597176057648846,0.06357486928128447,0.06831211827555846
+binary,"Mezina UNet++-LSTM, train only",attack_detection_rate,0.9980222951651523,0.9979461532506478,0.9980887165358202
+binary,Mezina UNet++-LSTM (final),accuracy,0.9961348844182378,0.9960382255532524,0.996227206721423
+binary,Mezina UNet++-LSTM (final),balanced_accuracy,0.9594759294767272,0.9581459281439427,0.9608359470228195
+binary,Mezina UNet++-LSTM (final),macro_f1,0.9576998103626915,0.9566464838766996,0.9587187119993382
+binary,Mezina UNet++-LSTM (final),mcc,0.9154071763896459,0.9133054218167425,0.9174470009799613
+binary,Mezina UNet++-LSTM (final),benign_false_alarm_rate,0.07897465897306355,0.07628071225117702,0.08166165886207352
+binary,Mezina UNet++-LSTM (final),attack_detection_rate,0.9979265179265179,0.9978504564309358,0.9979922945940339
+category,"xgboost (final), one flow",accuracy,0.9958170763891556,0.9957197980153416,0.9959205498512559
+category,"xgboost (final), one flow",balanced_accuracy,0.9644437935322699,0.9620797997091007,0.9666652013716773
+category,"xgboost (final), one flow",macro_f1,0.890141725229765,0.8878670428818308,0.8925595642104167
+category,"xgboost (final), one flow",mcc,0.9915564129110149,0.9913604391196214,0.9917672691208111
+category,"xgboost (final), one flow",benign_false_alarm_rate,0.09910389023320132,0.09620437881567567,0.1020103268060865
+category,"xgboost (final), one flow",attack_detection_rate,0.999908028479457,0.9998927738528898,0.9999232743375004
+category,"xgboost (final), mean of 16 flows",accuracy,0.9999318540288518,0.9999200833611079,0.9999448637142528
+category,"xgboost (final), mean of 16 flows",balanced_accuracy,0.9999608760915121,0.9999530910706572,0.9999684533916583
+category,"xgboost (final), mean of 16 flows",macro_f1,0.9999694059607465,0.99996409119901,0.9999752573038866
+category,"xgboost (final), mean of 16 flows",mcc,0.9998621141699039,0.9998381246762387,0.999888459469398
+category,"xgboost (final), mean of 16 flows",benign_false_alarm_rate,0.0,0.0,0.0
+category,"xgboost (final), mean of 16 flows",attack_detection_rate,1.0,1.0,1.0
+category,"proposed CNN-GRU, train only",accuracy,0.6213425747530328,0.6205742908792193,0.6220724181040304
+category,"proposed CNN-GRU, train only",balanced_accuracy,0.8207307103182536,0.8189447990412322,0.8225137591933857
+category,"proposed CNN-GRU, train only",macro_f1,0.7070686578398608,0.705012086696516,0.7090222854348633
+category,"proposed CNN-GRU, train only",mcc,0.375765059698307,0.3743301897478661,0.3770489706158239
+category,"proposed CNN-GRU, train only",benign_false_alarm_rate,0.2180976945781371,0.21403461333361568,0.22223218857034624
+category,"proposed CNN-GRU, train only",attack_detection_rate,0.9995236509522224,0.9994907155715497,0.99955671316897
+category,proposed CNN-GRU (final),accuracy,0.6372323566983153,0.6364988582452289,0.6380124422153141
+category,proposed CNN-GRU (final),balanced_accuracy,0.8248418347945496,0.8232814503251316,0.8262612455120981
+category,proposed CNN-GRU (final),macro_f1,0.7115612652399333,0.7095430049856746,0.713388274272089
+category,proposed CNN-GRU (final),mcc,0.3777819703787366,0.376329074955335,0.3792394159392977
+category,proposed CNN-GRU (final),benign_false_alarm_rate,0.22096950035897567,0.21667871345787615,0.2254216274996727
+category,proposed CNN-GRU (final),attack_detection_rate,0.9997348683062969,0.9997088038346204,0.9997609027193188
+attack_type,"xgboost (final), one flow",accuracy,0.9928552046795219,0.9927238378324129,0.9929809959471733
+attack_type,"xgboost (final), one flow",balanced_accuracy,0.9304436279501829,0.9276647155641261,0.933097670742835
+attack_type,"xgboost (final), one flow",macro_f1,0.8801693226379478,0.87721886250461,0.8832387449509226
+attack_type,"xgboost (final), one flow",mcc,0.9917008505825022,0.9915484464666084,0.9918472295278514
+attack_type,"xgboost (final), one flow",benign_false_alarm_rate,0.10665567580503632,0.10340917951590772,0.10985381170323792
+attack_type,"xgboost (final), one flow",attack_detection_rate,0.9999283256426114,0.9999150141732863,0.9999416384022527
+attack_type,"xgboost (final), mean of 16 flows",accuracy,0.9974395700113122,0.9973577793582137,0.997517643611439
+attack_type,"xgboost (final), mean of 16 flows",balanced_accuracy,0.9776218774139771,0.9769263689102317,0.9783201147872539
+attack_type,"xgboost (final), mean of 16 flows",macro_f1,0.9723717807982801,0.9707060827170787,0.9738374969187423
+attack_type,"xgboost (final), mean of 16 flows",mcc,0.997026670767033,0.9969319868581452,0.9971174223783875
+attack_type,"xgboost (final), mean of 16 flows",benign_false_alarm_rate,0.0,0.0,0.0
+attack_type,"xgboost (final), mean of 16 flows",attack_detection_rate,1.0,1.0,1.0
+attack_type,"proposed CNN-GRU, train only",accuracy,0.6098141349612374,0.6091183955712552,0.6105813811577628
+attack_type,"proposed CNN-GRU, train only",balanced_accuracy,0.7083168117922743,0.704167328170766,0.71240960798223
+attack_type,"proposed CNN-GRU, train only",macro_f1,0.633543953021577,0.629858210797934,0.6370110005349454
+attack_type,"proposed CNN-GRU, train only",mcc,0.5839738153816759,0.5832414866276048,0.5848071338780974
+attack_type,"proposed CNN-GRU, train only",benign_false_alarm_rate,0.28292605100114343,0.27826466619036283,0.28737321497083207
+attack_type,"proposed CNN-GRU, train only",attack_detection_rate,0.9999245199245199,0.999910561476495,0.9999378360894937
+attack_type,proposed CNN-GRU (final),accuracy,0.6085720197598536,0.6078049284405352,0.6092760605681392
+attack_type,proposed CNN-GRU (final),balanced_accuracy,0.7009344891527892,0.6966776763046105,0.7048423050870474
+attack_type,proposed CNN-GRU (final),macro_f1,0.6148402795510017,0.6107982506082391,0.6182341931351908
+attack_type,proposed CNN-GRU (final),mcc,0.5891536348000584,0.588405748350989,0.5898911772488289
+attack_type,proposed CNN-GRU (final),benign_false_alarm_rate,0.24471507963942885,0.24019512955254793,0.24884159137434975
+attack_type,proposed CNN-GRU (final),attack_detection_rate,0.9997830740687883,0.9997602232477546,0.999804649546915
+attack_type,"Mezina UNet++-LSTM, train only",accuracy,0.700751216405585,0.7000204283036238,0.7013820467580483
+attack_type,"Mezina UNet++-LSTM, train only",balanced_accuracy,0.6476727057856261,0.6432528345979094,0.6521734838538835
+attack_type,"Mezina UNet++-LSTM, train only",macro_f1,0.5846258424113423,0.5813513267939958,0.5876646286064117
+attack_type,"Mezina UNet++-LSTM, train only",mcc,0.662230363363554,0.6614023064920114,0.6629219663141555
+attack_type,"Mezina UNet++-LSTM, train only",benign_false_alarm_rate,0.2524530007711331,0.2480888413030765,0.2569990226645311
+attack_type,"Mezina UNet++-LSTM, train only",attack_detection_rate,0.9998528455671313,0.999831883667968,0.999871244912171
+attack_type,Mezina UNet++-LSTM (final),accuracy,0.6872006997971728,0.6865004844559041,0.6879949101154641
+attack_type,Mezina UNet++-LSTM (final),balanced_accuracy,0.6460642367495656,0.6415769355098736,0.6503200894634389
+attack_type,Mezina UNet++-LSTM (final),macro_f1,0.5815517774183934,0.5785711710333308,0.584532838360827
+attack_type,Mezina UNet++-LSTM (final),mcc,0.6453058593778062,0.6445228871060276,0.6461445905985497
+attack_type,Mezina UNet++-LSTM (final),benign_false_alarm_rate,0.25162868614885525,0.24727811012510056,0.2563614966791237
+attack_type,Mezina UNet++-LSTM (final),attack_detection_rate,0.9998909027480456,0.9998731588109364,0.9999080252343788

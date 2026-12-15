@@ -1,0 +1,14 @@
+{
+  "stage": 17,
+  "name": "dl_train",
+  "seconds": 2607.1,
+  "finished": "2026-12-15 22:23:11",
+  "summary": {
+    "models": 15,
+    "proposed_settings": {
+      "window": 16,
+      "width": 32,
+      "dropout": 0.1
+    }
+  }
+}

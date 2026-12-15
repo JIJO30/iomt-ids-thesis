@@ -73,10 +73,14 @@ Since run_04 (Dec 2026) the pipeline is the **XGBoost baseline** of the thesis, 
 | 12 | paper_reproduction | CICIoMT2024 paper protocol (LR, AdaBoost, RF, DNN) and Mezina & Nurmi 2025 protocol (resampling, QuantileTransformer, their tuned RF/DT/MLP/k-NN/LR), next to the published numbers | regenerate the authors' results |
 | 13 | literature | papers on CICIoMT2024 and their other datasets; per-class comparison, exact same label only | which papers use this dataset; exact attack classes; papers testing other datasets |
 | 14 | final_model | XGBoost refit on train + validation after tuning (the final baseline model); a decision tree tuned by the same block-grouped CV, both over 3 seeds, with McNemar tests and per-class F1 | one baseline, tuned; is XGBoost the right choice |
-| 15 | report | `runs/<run>/REPORT.md` with all tables and figures | everything for the meeting |
+| 15 | windows | raw flows of the pool blocks placed in their blocks; causal windows of consecutive flows (same file, same block) | proposed model: time order inside each capture |
+| 16 | dl_tune | proposed CNN-GRU: window length (1 to 16 flows) x width, on the validation blocks; ties go to the smallest model | hyperparameters & tuning of the proposed model; does time context help |
+| 17 | dl_train | proposed model (all tasks) and the Mezina & Nurmi 2025 UNet++-LSTM rebuilt from the paper, 3 seeds, early stopping then refit on train + validation, loss vs epochs | loss function, loss curves |
+| 18 | dl_evaluate | official test: proposed vs XGBoost (one flow, and averaged over the same window) vs Mezina; CIs, McNemar, per-class F1, size and CPU latency | proposed model vs baseline; lightweight, edge deployable |
+| 19 | report | `runs/<run>/REPORT.md` with all tables and figures | everything for the meeting |
 
 A quick test of all stages on a small pool: point the environment variable `IOMT_SETTINGS` to a copy of
-`settings.json` with smaller numbers (and a `run_name` of its own), then `python run.py 3-15`.
+`settings.json` with smaller numbers (and a `run_name` of its own), then `python run.py 3-19`. Stages 15-18 need PyTorch (`requirements-dl.txt`).
 
 ## 3. Where the code is
 

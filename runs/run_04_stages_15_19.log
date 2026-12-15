@@ -1,0 +1,623 @@
+﻿
+============================================================
+  STAGE 15: WINDOWS
+============================================================
+Professor comments answered in this stage:
+  - Proposed model: windows of consecutive flows (time order inside each capture)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\15_windows
+
+Reading the RAW official train rows (repeated rows kept) ...
+  7,160,831 raw rows; 529,264 lie in the 1,033 blocks of the experiment pool
+
+--- Raw rows of the pool, runs, and rows with a full window of 16 flows (split block_70_15_15, seed 42) ---
+                      label  distinct_rows_in_pool  raw_rows_in_pool  runs  median_run_length  train_full_windows_seed42  validation_full_windows_seed42  test_full_windows_seed42
+0              ARP_Spoofing                  14400             14431    50           288.0000                       9586                            2184                      1911
+1                    Benign                  20160             20160    56           360.0000                      13455                            3105                      2760
+2   MQTT-DDoS-Connect_Flood                  20160             20160    56           360.0000                      13455                            3105                      2760
+3   MQTT-DDoS-Publish_Flood                  20160             20160    56           360.0000                      13455                            3105                      2760
+4    MQTT-DoS-Connect_Flood                  11550             11550    50           231.0000                       7560                            1728                      1512
+5    MQTT-DoS-Publish_Flood                  20160             20160    56           360.0000                      13455                            3105                      2760
+6       MQTT-Malformed_Data                   4620              4620    51            92.0000                       2695                             616                       544
+7             Recon-OS_Scan                  12800             15146    50           297.0000                      10035                            2301                      2060
+8          Recon-Ping_Sweep                    689               740    53            14.0000                          7                               1                         0
+9           Recon-Port_Scan                  20045             22868    56           413.5000                      15297                            3571                      3160
+10            Recon-VulScan                   1828              1968    51            36.0000                        801                             226                       176
+11         TCP_IP-DDoS-ICMP                  20160            142300    56           793.0000                     110010                           11576                     19874
+12          TCP_IP-DDoS-SYN                  20160             26717    56           366.0000                      19134                            3972                      2771
+13          TCP_IP-DDoS-TCP                  20160             59105    56           906.5000                      45792                            7097                      5376
+14          TCP_IP-DDoS-UDP                  20160             20160    56           360.0000                      13455                            3105                      2760
+15          TCP_IP-DoS-ICMP                  20160             48741    56           517.5000                      34707                            6119                      7075
+16           TCP_IP-DoS-SYN                  20160             25400    56           360.0000                      16497                            4597                      3466
+17           TCP_IP-DoS-TCP                  20160             34718    56           473.5000                      23559                            5307                      5012
+18           TCP_IP-DoS-UDP                  20160             20160    56           360.0000                      13455                            3105                      2760
+
+
+Official test: 1,614,182 rows in 21 runs (files); 99.980% have a full window of 16 flows, the rest are padded with the first row of their file.
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\15_windows:
+   windows_per_class.csv
+   pool_raw.npz
+
+Stage 15 finished in 0.5 min.
+
+============================================================
+  STAGE 16: DL TUNE
+============================================================
+Professor comments answered in this stage:
+  - Hyperparameters of the proposed model and how they are tuned
+  - Does time context (several consecutive flows) help?
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\16_dl_tune
+
+attack_type: 376,410 training windows, 46,056 validation windows, 8 settings (4,000 windows per class per epoch)
+
+  setting 1/8 {'window': 1, 'width': 32}: 13,619 parameters
+    epoch   1: train loss 1.2914, validation macro-F1 0.5799, lr 0.00100, 2.1s
+    epoch   5: train loss 0.5380, validation macro-F1 0.6311, lr 0.00100, 1.4s
+    epoch  10: train loss 0.4989, validation macro-F1 0.6642, lr 0.00050, 1.4s
+    epoch  15: train loss 0.4873, validation macro-F1 0.6445, lr 0.00050, 1.4s
+    epoch  20: train loss 0.4744, validation macro-F1 0.6592, lr 0.00013, 1.4s
+    epoch  25: train loss 0.4666, validation macro-F1 0.6675, lr 0.00013, 1.4s
+    epoch  30: train loss 0.4651, validation macro-F1 0.6660, lr 0.00006, 1.4s
+    epoch  35: train loss 0.4618, validation macro-F1 0.6656, lr 0.00006, 1.4s
+    epoch  40: train loss 0.4622, validation macro-F1 0.6684, lr 0.00002, 1.4s
+    epoch  41: train loss 0.4607, validation macro-F1 0.6674, lr 0.00002, 1.4s
+  -> best validation macro-F1 0.6715 at epoch 31
+
+  setting 2/8 {'window': 1, 'width': 64}: 49,747 parameters
+    epoch   1: train loss 1.0565, validation macro-F1 0.5875, lr 0.00100, 1.4s
+    epoch   5: train loss 0.5050, validation macro-F1 0.6318, lr 0.00100, 1.4s
+    epoch  10: train loss 0.4522, validation macro-F1 0.6568, lr 0.00100, 1.4s
+    epoch  15: train loss 0.4058, validation macro-F1 0.6974, lr 0.00100, 1.4s
+    epoch  20: train loss 0.3767, validation macro-F1 0.7105, lr 0.00100, 1.6s
+    epoch  25: train loss 0.3524, validation macro-F1 0.7094, lr 0.00100, 1.5s
+    epoch  30: train loss 0.3449, validation macro-F1 0.7158, lr 0.00100, 1.5s
+    epoch  35: train loss 0.3277, validation macro-F1 0.7181, lr 0.00050, 1.5s
+    epoch  40: train loss 0.3233, validation macro-F1 0.7392, lr 0.00050, 1.5s
+    epoch  45: train loss 0.3125, validation macro-F1 0.7325, lr 0.00013, 1.5s
+    epoch  46: train loss 0.3103, validation macro-F1 0.7355, lr 0.00013, 1.5s
+  -> best validation macro-F1 0.7440 at epoch 36
+
+  setting 3/8 {'window': 4, 'width': 32}: 13,619 parameters
+    epoch   1: train loss 1.0864, validation macro-F1 0.6422, lr 0.00100, 1.6s
+    epoch   5: train loss 0.4454, validation macro-F1 0.7076, lr 0.00100, 1.6s
+    epoch  10: train loss 0.4013, validation macro-F1 0.6948, lr 0.00050, 1.4s
+    epoch  12: train loss 0.3930, validation macro-F1 0.6954, lr 0.00025, 1.4s
+  -> best validation macro-F1 0.7291 at epoch 2
+
+  setting 4/8 {'window': 4, 'width': 64}: 49,747 parameters
+    epoch   1: train loss 0.8705, validation macro-F1 0.6756, lr 0.00100, 1.5s
+    epoch   5: train loss 0.4118, validation macro-F1 0.6950, lr 0.00100, 1.5s
+    epoch  10: train loss 0.3535, validation macro-F1 0.7124, lr 0.00050, 1.5s
+    epoch  12: train loss 0.3393, validation macro-F1 0.7179, lr 0.00025, 1.5s
+  -> best validation macro-F1 0.7388 at epoch 2
+
+  setting 5/8 {'window': 8, 'width': 32}: 13,619 parameters
+    epoch   1: train loss 1.0451, validation macro-F1 0.7010, lr 0.00100, 1.5s
+    epoch   5: train loss 0.3883, validation macro-F1 0.7732, lr 0.00100, 1.5s
+    epoch  10: train loss 0.3385, validation macro-F1 0.7417, lr 0.00100, 1.5s
+    epoch  15: train loss 0.3092, validation macro-F1 0.7434, lr 0.00025, 1.5s
+    epoch  16: train loss 0.3067, validation macro-F1 0.7522, lr 0.00025, 1.5s
+  -> best validation macro-F1 0.7803 at epoch 6
+
+  setting 6/8 {'window': 8, 'width': 64}: 49,747 parameters
+    epoch   1: train loss 0.8231, validation macro-F1 0.7244, lr 0.00100, 1.5s
+    epoch   5: train loss 0.3537, validation macro-F1 0.7758, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2991, validation macro-F1 0.7332, lr 0.00100, 1.5s
+    epoch  15: train loss 0.2547, validation macro-F1 0.7594, lr 0.00025, 1.5s
+    epoch  16: train loss 0.2504, validation macro-F1 0.7605, lr 0.00025, 1.6s
+  -> best validation macro-F1 0.7948 at epoch 6
+
+  setting 7/8 {'window': 16, 'width': 32}: 13,619 parameters
+    epoch   1: train loss 1.0156, validation macro-F1 0.7315, lr 0.00100, 1.5s
+    epoch   5: train loss 0.3270, validation macro-F1 0.8024, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2725, validation macro-F1 0.8233, lr 0.00100, 1.4s
+    epoch  15: train loss 0.2376, validation macro-F1 0.7647, lr 0.00050, 1.5s
+    epoch  20: train loss 0.2247, validation macro-F1 0.7880, lr 0.00025, 1.5s
+  -> best validation macro-F1 0.8233 at epoch 10
+
+  setting 8/8 {'window': 16, 'width': 64}: 49,747 parameters
+    epoch   1: train loss 0.7854, validation macro-F1 0.7487, lr 0.00100, 1.4s
+    epoch   5: train loss 0.2888, validation macro-F1 0.8023, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2386, validation macro-F1 0.7669, lr 0.00100, 1.5s
+    epoch  15: train loss 0.2062, validation macro-F1 0.7661, lr 0.00050, 1.5s
+    epoch  17: train loss 0.1954, validation macro-F1 0.7816, lr 0.00025, 1.5s
+  -> best validation macro-F1 0.8115 at epoch 7
+
+--- attack_type: validation results, best first ---
+   config  window  width  parameters  validation_macro_f1  validation_loss  train_loss  best_epoch  epochs_run  seconds
+6       6      16     32       13619               0.8233           0.4309      0.2725          10          20  31.2213
+7       7      16     64       49747               0.8115           0.4520      0.2683           7          17  26.7940
+5       5       8     64       49747               0.7948           0.4860      0.3393           6          16  25.3856
+4       4       8     32       13619               0.7803           0.5028      0.3718           6          16  25.1025
+1       1       1     64       49747               0.7440           0.5419      0.3242          36          46  70.7727
+3       3       4     64       49747               0.7388           0.5628      0.4809           2          12  19.7257
+2       2       4     32       13619               0.7291           0.5661      0.5512           2          12  18.8736
+0       0       1     32       13619               0.6715           0.5537      0.4636          31          41  62.1575
+
+
+1 setting(s) within 0.002 of the best (0.8233) -> chosen: {'window': 16, 'width': 32, 'dropout': 0.1, 'validation_macro_f1': 0.8233464390333501, 'parameters': 13619, 'tuned_on': 'attack_type', 'tied_settings': 1}
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\16_dl_tune:
+   tuning_results.csv
+   tuning_history.csv
+   best_proposed.json
+   tuning.png
+
+Stage 16 finished in 4.7 min.
+
+============================================================
+  STAGE 17: DL TRAIN
+============================================================
+Professor comments answered in this stage:
+  - Loss function; loss vs epochs (the deep-learning analogue of loss vs rounds)
+  - Proposed model and the reproduced reference model, trained on the same blocks as XGBoost
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\17_dl_train
+
+Proposed model settings (stage 16): {'window': 16, 'width': 32, 'dropout': 0.1}; 15 model pairs to train
+
+===== proposed CNN-GRU | binary | seed 42: 376,410 training windows, 6,000 validation windows =====
+    epoch   1: train loss 0.4678, validation macro-F1 0.9227, lr 0.00100, 0.6s
+    epoch   5: train loss 0.0432, validation macro-F1 0.9317, lr 0.00100, 0.2s
+    epoch  10: train loss 0.0396, validation macro-F1 0.9319, lr 0.00100, 0.2s
+    epoch  15: train loss 0.0294, validation macro-F1 0.9332, lr 0.00050, 0.2s
+    epoch  20: train loss 0.0265, validation macro-F1 0.9337, lr 0.00025, 0.2s
+    epoch  25: train loss 0.0299, validation macro-F1 0.9367, lr 0.00013, 0.2s
+    epoch  30: train loss 0.0197, validation macro-F1 0.9367, lr 0.00006, 0.2s
+    epoch  35: train loss 0.0203, validation macro-F1 0.9365, lr 0.00006, 0.2s
+    epoch  40: train loss 0.0210, validation macro-F1 0.9362, lr 0.00002, 0.2s
+    epoch  41: train loss 0.0201, validation macro-F1 0.9365, lr 0.00002, 0.2s
+  refit on train + validation: 444,335 windows, 31 epochs
+    epoch   1: train loss 0.4596, lr 0.00100, 0.2s
+    epoch   5: train loss 0.0466, lr 0.00100, 0.2s
+    epoch  10: train loss 0.0377, lr 0.00100, 0.2s
+    epoch  15: train loss 0.0340, lr 0.00050, 0.2s
+    epoch  20: train loss 0.0214, lr 0.00025, 0.2s
+    epoch  25: train loss 0.0244, lr 0.00013, 0.2s
+    epoch  30: train loss 0.0182, lr 0.00006, 0.2s
+  best validation macro-F1 0.9380 at epoch 31; 13,058 parameters; 14s
+
+===== Mezina UNet++-LSTM | binary | seed 42: 376,410 training windows, 6,000 validation windows =====
+    epoch   1: train loss 0.0537, validation macro-F1 0.9274, lr 0.00100, 1.2s
+    epoch   5: train loss 0.0143, validation macro-F1 0.9299, lr 0.00100, 0.9s
+    epoch  10: train loss 0.0137, validation macro-F1 0.9317, lr 0.00100, 0.8s
+    epoch  15: train loss 0.0093, validation macro-F1 0.9306, lr 0.00050, 0.8s
+    epoch  20: train loss 0.0087, validation macro-F1 0.9320, lr 0.00025, 0.9s
+    epoch  25: train loss 0.0098, validation macro-F1 0.9329, lr 0.00025, 0.9s
+    epoch  30: train loss 0.0070, validation macro-F1 0.9355, lr 0.00013, 0.9s
+    epoch  35: train loss 0.0081, validation macro-F1 0.9357, lr 0.00013, 0.9s
+    epoch  40: train loss 0.0078, validation macro-F1 0.9355, lr 0.00003, 0.9s
+    epoch  41: train loss 0.0068, validation macro-F1 0.9362, lr 0.00003, 0.9s
+  refit on train + validation: 444,335 windows, 31 epochs
+    epoch   1: train loss 0.0560, lr 0.00100, 0.9s
+    epoch   5: train loss 0.0147, lr 0.00100, 0.9s
+    epoch  10: train loss 0.0112, lr 0.00100, 0.9s
+    epoch  15: train loss 0.0117, lr 0.00050, 1.0s
+    epoch  20: train loss 0.0089, lr 0.00025, 0.9s
+    epoch  25: train loss 0.0094, lr 0.00025, 0.8s
+    epoch  30: train loss 0.0072, lr 0.00013, 0.8s
+  best validation macro-F1 0.9364 at epoch 31; 1,979,411 parameters; 70s
+
+===== proposed CNN-GRU | category | seed 42: 376,410 training windows, 17,184 validation windows =====
+    epoch   1: train loss 0.9287, validation macro-F1 0.7808, lr 0.00100, 0.6s
+    epoch   5: train loss 0.2927, validation macro-F1 0.8585, lr 0.00100, 0.5s
+    epoch  10: train loss 0.2368, validation macro-F1 0.8672, lr 0.00100, 0.5s
+    epoch  15: train loss 0.2127, validation macro-F1 0.8648, lr 0.00100, 0.5s
+    epoch  20: train loss 0.1986, validation macro-F1 0.8727, lr 0.00050, 0.5s
+    epoch  25: train loss 0.1898, validation macro-F1 0.8731, lr 0.00025, 0.5s
+    epoch  27: train loss 0.1883, validation macro-F1 0.8749, lr 0.00013, 0.5s
+  refit on train + validation: 444,335 windows, 17 epochs
+    epoch   1: train loss 0.9419, lr 0.00100, 0.5s
+    epoch   5: train loss 0.2829, lr 0.00100, 0.5s
+    epoch  10: train loss 0.2305, lr 0.00100, 0.5s
+    epoch  15: train loss 0.2159, lr 0.00100, 0.5s
+  best validation macro-F1 0.8770 at epoch 17; 13,190 parameters; 22s
+
+===== proposed CNN-GRU | attack_type | seed 42: 376,410 training windows, 46,056 validation windows =====
+    epoch   1: train loss 1.0156, validation macro-F1 0.7315, lr 0.00100, 1.5s
+    epoch   5: train loss 0.3270, validation macro-F1 0.8024, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2725, validation macro-F1 0.8233, lr 0.00100, 1.5s
+    epoch  15: train loss 0.2376, validation macro-F1 0.7647, lr 0.00050, 1.5s
+    epoch  20: train loss 0.2247, validation macro-F1 0.7880, lr 0.00025, 1.5s
+  refit on train + validation: 444,335 windows, 10 epochs
+    epoch   1: train loss 1.0240, lr 0.00100, 1.5s
+    epoch   5: train loss 0.3381, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2729, lr 0.00100, 1.5s
+  best validation macro-F1 0.8233 at epoch 10; 13,619 parameters; 46s
+
+===== Mezina UNet++-LSTM | attack_type | seed 42: 376,410 training windows, 46,056 validation windows =====
+    epoch   1: train loss 0.4996, validation macro-F1 0.5692, lr 0.00100, 8.5s
+    epoch   5: train loss 0.1743, validation macro-F1 0.5484, lr 0.00100, 8.0s
+    epoch  10: train loss 0.1509, validation macro-F1 0.5980, lr 0.00050, 8.1s
+    epoch  15: train loss 0.1374, validation macro-F1 0.6134, lr 0.00050, 8.1s
+    epoch  20: train loss 0.1313, validation macro-F1 0.5851, lr 0.00050, 8.1s
+    epoch  25: train loss 0.1212, validation macro-F1 0.6293, lr 0.00025, 8.1s
+    epoch  30: train loss 0.1188, validation macro-F1 0.6251, lr 0.00025, 8.1s
+    epoch  35: train loss 0.1147, validation macro-F1 0.6440, lr 0.00013, 8.1s
+    epoch  40: train loss 0.1120, validation macro-F1 0.6453, lr 0.00006, 8.1s
+    epoch  45: train loss 0.1113, validation macro-F1 0.6490, lr 0.00003, 8.2s
+    epoch  48: train loss 0.1124, validation macro-F1 0.6620, lr 0.00002, 8.2s
+  refit on train + validation: 444,335 windows, 38 epochs
+    epoch   1: train loss 0.5034, lr 0.00100, 8.1s
+    epoch   5: train loss 0.1703, lr 0.00100, 8.6s
+    epoch  10: train loss 0.1465, lr 0.00050, 8.3s
+    epoch  15: train loss 0.1367, lr 0.00050, 8.1s
+    epoch  20: train loss 0.1302, lr 0.00050, 8.2s
+    epoch  25: train loss 0.1226, lr 0.00025, 8.3s
+    epoch  30: train loss 0.1206, lr 0.00025, 8.1s
+    epoch  35: train loss 0.1166, lr 0.00013, 8.2s
+  best validation macro-F1 0.6645 at epoch 38; 1,979,700 parameters; 793s
+
+===== proposed CNN-GRU | binary | seed 7: 359,177 training windows, 6,000 validation windows =====
+    epoch   1: train loss 0.4633, validation macro-F1 0.9317, lr 0.00100, 0.2s
+    epoch   5: train loss 0.0515, validation macro-F1 0.9863, lr 0.00100, 0.2s
+    epoch  10: train loss 0.0445, validation macro-F1 0.9875, lr 0.00100, 0.2s
+    epoch  15: train loss 0.0335, validation macro-F1 0.9902, lr 0.00100, 0.2s
+    epoch  20: train loss 0.0277, validation macro-F1 0.9897, lr 0.00050, 0.2s
+    epoch  25: train loss 0.0257, validation macro-F1 0.9893, lr 0.00025, 0.2s
+    epoch  30: train loss 0.0177, validation macro-F1 0.9900, lr 0.00013, 0.2s
+    epoch  33: train loss 0.0219, validation macro-F1 0.9898, lr 0.00006, 0.2s
+  refit on train + validation: 437,922 windows, 23 epochs
+    epoch   1: train loss 0.4696, lr 0.00100, 0.2s
+    epoch   5: train loss 0.0502, lr 0.00100, 0.2s
+    epoch  10: train loss 0.0414, lr 0.00100, 0.2s
+    epoch  15: train loss 0.0402, lr 0.00100, 0.2s
+    epoch  20: train loss 0.0265, lr 0.00050, 0.2s
+  best validation macro-F1 0.9918 at epoch 23; 13,058 parameters; 10s
+
+===== Mezina UNet++-LSTM | binary | seed 7: 359,177 training windows, 6,000 validation windows =====
+    epoch   1: train loss 0.0545, validation macro-F1 0.9697, lr 0.00100, 1.0s
+    epoch   5: train loss 0.0148, validation macro-F1 0.9742, lr 0.00100, 0.9s
+    epoch  10: train loss 0.0133, validation macro-F1 0.9808, lr 0.00100, 0.9s
+    epoch  15: train loss 0.0120, validation macro-F1 0.9850, lr 0.00050, 0.9s
+    epoch  20: train loss 0.0108, validation macro-F1 0.9785, lr 0.00050, 0.9s
+    epoch  25: train loss 0.0121, validation macro-F1 0.9835, lr 0.00025, 0.9s
+    epoch  29: train loss 0.0103, validation macro-F1 0.9852, lr 0.00013, 0.9s
+  refit on train + validation: 437,922 windows, 19 epochs
+    epoch   1: train loss 0.0536, lr 0.00100, 0.9s
+    epoch   5: train loss 0.0146, lr 0.00100, 0.9s
+    epoch  10: train loss 0.0140, lr 0.00100, 0.9s
+    epoch  15: train loss 0.0114, lr 0.00050, 0.9s
+  best validation macro-F1 0.9853 at epoch 19; 1,979,411 parameters; 48s
+
+===== proposed CNN-GRU | category | seed 7: 359,177 training windows, 17,184 validation windows =====
+    epoch   1: train loss 0.9245, validation macro-F1 0.8146, lr 0.00100, 0.5s
+    epoch   5: train loss 0.2974, validation macro-F1 0.8947, lr 0.00100, 0.5s
+    epoch  10: train loss 0.2414, validation macro-F1 0.8929, lr 0.00050, 0.5s
+    epoch  15: train loss 0.2275, validation macro-F1 0.8920, lr 0.00025, 0.5s
+  refit on train + validation: 437,922 windows, 5 epochs
+    epoch   1: train loss 0.9145, lr 0.00100, 0.5s
+    epoch   5: train loss 0.2863, lr 0.00100, 0.5s
+  best validation macro-F1 0.8947 at epoch 5; 13,190 parameters; 10s
+
+===== proposed CNN-GRU | attack_type | seed 7: 359,177 training windows, 45,882 validation windows =====
+    epoch   1: train loss 1.0347, validation macro-F1 0.7350, lr 0.00100, 1.5s
+    epoch   5: train loss 0.3302, validation macro-F1 0.7923, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2697, validation macro-F1 0.7868, lr 0.00100, 1.5s
+    epoch  15: train loss 0.2416, validation macro-F1 0.8085, lr 0.00100, 1.5s
+    epoch  20: train loss 0.2316, validation macro-F1 0.8116, lr 0.00100, 1.5s
+    epoch  25: train loss 0.2245, validation macro-F1 0.8160, lr 0.00100, 1.5s
+    epoch  30: train loss 0.2136, validation macro-F1 0.8182, lr 0.00100, 1.5s
+    epoch  35: train loss 0.1964, validation macro-F1 0.8199, lr 0.00050, 1.5s
+    epoch  40: train loss 0.1937, validation macro-F1 0.8207, lr 0.00050, 1.5s
+    epoch  45: train loss 0.1853, validation macro-F1 0.8390, lr 0.00025, 1.5s
+    epoch  50: train loss 0.1792, validation macro-F1 0.8368, lr 0.00013, 1.5s
+    epoch  55: train loss 0.1748, validation macro-F1 0.8340, lr 0.00013, 1.5s
+    epoch  60: train loss 0.1746, validation macro-F1 0.8478, lr 0.00006, 1.5s
+    epoch  65: train loss 0.1706, validation macro-F1 0.8426, lr 0.00003, 1.5s
+    epoch  70: train loss 0.1712, validation macro-F1 0.8431, lr 0.00002, 1.4s
+  refit on train + validation: 437,922 windows, 60 epochs
+    epoch   1: train loss 1.0366, lr 0.00100, 1.5s
+    epoch   5: train loss 0.3377, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2803, lr 0.00100, 1.5s
+    epoch  15: train loss 0.2515, lr 0.00100, 1.5s
+    epoch  20: train loss 0.2334, lr 0.00100, 1.5s
+    epoch  25: train loss 0.2237, lr 0.00100, 1.5s
+    epoch  30: train loss 0.2151, lr 0.00100, 1.5s
+    epoch  35: train loss 0.2009, lr 0.00050, 1.5s
+    epoch  40: train loss 0.1910, lr 0.00050, 1.5s
+    epoch  45: train loss 0.1750, lr 0.00025, 1.5s
+    epoch  50: train loss 0.1698, lr 0.00013, 1.5s
+    epoch  55: train loss 0.1699, lr 0.00013, 1.5s
+    epoch  60: train loss 0.1652, lr 0.00006, 1.5s
+  best validation macro-F1 0.8478 at epoch 60; 13,619 parameters; 200s
+
+===== Mezina UNet++-LSTM | attack_type | seed 7: 359,177 training windows, 45,882 validation windows =====
+    epoch   1: train loss 0.5115, validation macro-F1 0.5748, lr 0.00100, 8.1s
+    epoch   5: train loss 0.1767, validation macro-F1 0.5733, lr 0.00100, 8.1s
+    epoch  10: train loss 0.1547, validation macro-F1 0.6475, lr 0.00100, 8.2s
+    epoch  15: train loss 0.1347, validation macro-F1 0.6325, lr 0.00050, 8.2s
+    epoch  20: train loss 0.1230, validation macro-F1 0.6612, lr 0.00025, 8.1s
+    epoch  25: train loss 0.1196, validation macro-F1 0.6611, lr 0.00025, 8.2s
+    epoch  30: train loss 0.1155, validation macro-F1 0.6651, lr 0.00013, 8.1s
+    epoch  35: train loss 0.1119, validation macro-F1 0.6803, lr 0.00013, 8.5s
+    epoch  40: train loss 0.1107, validation macro-F1 0.6686, lr 0.00006, 8.3s
+    epoch  45: train loss 0.1107, validation macro-F1 0.6953, lr 0.00003, 8.3s
+    epoch  50: train loss 0.1108, validation macro-F1 0.6717, lr 0.00002, 8.6s
+    epoch  53: train loss 0.1093, validation macro-F1 0.6920, lr 0.00001, 8.2s
+  refit on train + validation: 437,922 windows, 43 epochs
+    epoch   1: train loss 0.5123, lr 0.00100, 8.2s
+    epoch   5: train loss 0.1796, lr 0.00100, 8.6s
+    epoch  10: train loss 0.1579, lr 0.00100, 8.3s
+    epoch  15: train loss 0.1396, lr 0.00050, 8.2s
+    epoch  20: train loss 0.1269, lr 0.00025, 8.3s
+    epoch  25: train loss 0.1242, lr 0.00025, 8.2s
+    epoch  30: train loss 0.1197, lr 0.00013, 8.3s
+    epoch  35: train loss 0.1183, lr 0.00013, 8.3s
+    epoch  40: train loss 0.1164, lr 0.00006, 8.5s
+  best validation macro-F1 0.7096 at epoch 43; 1,979,700 parameters; 898s
+
+===== proposed CNN-GRU | binary | seed 2024: 344,028 training windows, 6,000 validation windows =====
+    epoch   1: train loss 0.4694, validation macro-F1 0.9564, lr 0.00100, 0.3s
+    epoch   5: train loss 0.0382, validation macro-F1 0.9862, lr 0.00100, 0.3s
+    epoch  10: train loss 0.0258, validation macro-F1 0.9858, lr 0.00100, 0.2s
+    epoch  15: train loss 0.0227, validation macro-F1 0.9818, lr 0.00050, 0.2s
+    epoch  17: train loss 0.0300, validation macro-F1 0.9868, lr 0.00025, 0.2s
+  refit on train + validation: 429,940 windows, 7 epochs
+    epoch   1: train loss 0.4954, lr 0.00100, 0.3s
+    epoch   5: train loss 0.0509, lr 0.00100, 0.2s
+  best validation macro-F1 0.9877 at epoch 7; 13,058 parameters; 6s
+
+===== Mezina UNet++-LSTM | binary | seed 2024: 344,028 training windows, 6,000 validation windows =====
+    epoch   1: train loss 0.0743, validation macro-F1 0.9748, lr 0.00100, 1.1s
+    epoch   5: train loss 0.0126, validation macro-F1 0.9782, lr 0.00100, 0.9s
+    epoch  10: train loss 0.0103, validation macro-F1 0.9833, lr 0.00100, 0.9s
+    epoch  15: train loss 0.0095, validation macro-F1 0.9828, lr 0.00050, 0.9s
+    epoch  18: train loss 0.0085, validation macro-F1 0.9830, lr 0.00025, 0.9s
+  refit on train + validation: 429,940 windows, 8 epochs
+    epoch   1: train loss 0.0703, lr 0.00100, 1.0s
+    epoch   5: train loss 0.0147, lr 0.00100, 1.0s
+  best validation macro-F1 0.9842 at epoch 8; 1,979,411 parameters; 29s
+
+===== proposed CNN-GRU | category | seed 2024: 344,028 training windows, 17,184 validation windows =====
+    epoch   1: train loss 0.9968, validation macro-F1 0.7494, lr 0.00100, 0.6s
+    epoch   5: train loss 0.2802, validation macro-F1 0.8115, lr 0.00100, 0.6s
+    epoch  10: train loss 0.2231, validation macro-F1 0.8331, lr 0.00100, 0.7s
+    epoch  15: train loss 0.2051, validation macro-F1 0.8406, lr 0.00100, 0.6s
+    epoch  20: train loss 0.1914, validation macro-F1 0.8521, lr 0.00050, 0.6s
+    epoch  23: train loss 0.1884, validation macro-F1 0.8497, lr 0.00025, 0.5s
+  refit on train + validation: 429,940 windows, 13 epochs
+    epoch   1: train loss 1.0044, lr 0.00100, 0.6s
+    epoch   5: train loss 0.2985, lr 0.00100, 0.5s
+    epoch  10: train loss 0.2423, lr 0.00100, 0.5s
+  best validation macro-F1 0.8533 at epoch 13; 13,190 parameters; 21s
+
+===== proposed CNN-GRU | attack_type | seed 2024: 344,028 training windows, 45,711 validation windows =====
+    epoch   1: train loss 1.0704, validation macro-F1 0.6405, lr 0.00100, 1.8s
+    epoch   5: train loss 0.3200, validation macro-F1 0.7374, lr 0.00100, 2.0s
+    epoch  10: train loss 0.2649, validation macro-F1 0.7686, lr 0.00100, 1.8s
+    epoch  15: train loss 0.2363, validation macro-F1 0.7698, lr 0.00100, 1.7s
+    epoch  20: train loss 0.2164, validation macro-F1 0.7936, lr 0.00050, 1.6s
+    epoch  25: train loss 0.1998, validation macro-F1 0.7999, lr 0.00025, 1.5s
+    epoch  30: train loss 0.1961, validation macro-F1 0.8152, lr 0.00025, 1.7s
+    epoch  35: train loss 0.1910, validation macro-F1 0.8154, lr 0.00013, 1.7s
+    epoch  37: train loss 0.1871, validation macro-F1 0.8184, lr 0.00006, 1.6s
+  refit on train + validation: 429,940 windows, 27 epochs
+    epoch   1: train loss 1.0779, lr 0.00100, 1.6s
+    epoch   5: train loss 0.3426, lr 0.00100, 1.5s
+    epoch  10: train loss 0.2785, lr 0.00100, 1.5s
+    epoch  15: train loss 0.2532, lr 0.00100, 1.5s
+    epoch  20: train loss 0.2286, lr 0.00050, 1.5s
+    epoch  25: train loss 0.2151, lr 0.00025, 1.6s
+  best validation macro-F1 0.8224 at epoch 27; 13,619 parameters; 108s
+
+===== Mezina UNet++-LSTM | attack_type | seed 2024: 344,028 training windows, 45,711 validation windows =====
+    epoch   1: train loss 0.5387, validation macro-F1 0.5217, lr 0.00100, 8.8s
+    epoch   5: train loss 0.1676, validation macro-F1 0.5682, lr 0.00100, 8.9s
+    epoch  10: train loss 0.1454, validation macro-F1 0.5715, lr 0.00100, 9.0s
+    epoch  15: train loss 0.1305, validation macro-F1 0.5613, lr 0.00100, 8.8s
+    epoch  20: train loss 0.1200, validation macro-F1 0.6246, lr 0.00025, 9.1s
+    epoch  21: train loss 0.1175, validation macro-F1 0.6344, lr 0.00025, 8.9s
+  refit on train + validation: 429,940 windows, 11 epochs
+    epoch   1: train loss 0.5321, lr 0.00100, 8.7s
+    epoch   5: train loss 0.1726, lr 0.00100, 9.1s
+    epoch  10: train loss 0.1492, lr 0.00100, 9.1s
+  best validation macro-F1 0.6382 at epoch 11; 1,979,700 parameters; 323s
+
+--- Trained models ---
+                           model_id  parameters  best_epoch  best_validation_macro_f1  seconds_per_epoch
+0          binary__seed42__proposed       13058          31                    0.9380             0.1687
+1            binary__seed42__mezina     1979411          31                    0.9364             0.8733
+2        category__seed42__proposed       13190          17                    0.8770             0.4922
+3     attack_type__seed42__proposed       13619          10                    0.8233             1.4790
+4       attack_type__seed42__mezina     1979700          38                    0.6645             8.1585
+5           binary__seed7__proposed       13058          23                    0.9918             0.1621
+6             binary__seed7__mezina     1979411          19                    0.9853             0.9177
+7         category__seed7__proposed       13190           5                    0.8947             0.5052
+8      attack_type__seed7__proposed       13619          60                    0.8478             1.4887
+9        attack_type__seed7__mezina     1979700          43                    0.7096             8.2567
+10       binary__seed2024__proposed       13058           7                    0.9877             0.2410
+11         binary__seed2024__mezina     1979411           8                    0.9842             0.9672
+12     category__seed2024__proposed       13190          13                    0.8533             0.5954
+13  attack_type__seed2024__proposed       13619          27                    0.8224             1.7020
+14    attack_type__seed2024__mezina     1979700          11                    0.6382             8.7870
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\17_dl_train:
+   models/binary__seed42__proposed__history.csv
+   models/binary__seed42__mezina__history.csv
+   models/category__seed42__proposed__history.csv
+   models/attack_type__seed42__proposed__history.csv
+   models/attack_type__seed42__mezina__history.csv
+   models/binary__seed7__proposed__history.csv
+   models/binary__seed7__mezina__history.csv
+   models/category__seed7__proposed__history.csv
+   models/attack_type__seed7__proposed__history.csv
+   models/attack_type__seed7__mezina__history.csv
+   models/binary__seed2024__proposed__history.csv
+   models/binary__seed2024__mezina__history.csv
+   models/category__seed2024__proposed__history.csv
+   models/attack_type__seed2024__proposed__history.csv
+   models/attack_type__seed2024__mezina__history.csv
+   models.csv
+   loss_curves_first_seed.png
+
+Stage 17 finished in 43.5 min.
+
+============================================================
+  STAGE 18: DL EVALUATE
+============================================================
+Professor comments answered in this stage:
+  - Proposed model vs the XGBoost baseline and the reproduced reference model
+  - Confusion matrix / per-class results; is the difference significant?
+  - Light weight and edge deployable: parameters, size, CPU latency
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\18_dl_evaluate
+
+===== binary, seed 42 =====
+  xgboost (final), one flow          official macro-F1 0.9785  MCC 0.9574  false alarms 0.0675  internal test macro-F1 0.9584
+  xgboost (final), mean of 16 flows  official macro-F1 1.0000  MCC 1.0000  false alarms 0.0000  internal test macro-F1 0.9983
+  proposed CNN-GRU, train only       official macro-F1 0.9759  MCC 0.9519  false alarms 0.0652  internal test macro-F1 0.8408
+  proposed CNN-GRU (final)           official macro-F1 0.9587  MCC 0.9184  false alarms 0.1210  internal test macro-F1 0.9234
+  Mezina UNet++-LSTM, train only     official macro-F1 0.9622  MCC 0.9244  false alarms 0.0660  internal test macro-F1 0.8079
+  Mezina UNet++-LSTM (final)         official macro-F1 0.9577  MCC 0.9154  false alarms 0.0790  internal test macro-F1 0.8720
+
+===== category, seed 42 =====
+  xgboost (final), one flow          official macro-F1 0.8901  MCC 0.9916  false alarms 0.0991  internal test macro-F1 0.9417
+  xgboost (final), mean of 16 flows  official macro-F1 1.0000  MCC 0.9999  false alarms 0.0000  internal test macro-F1 0.9980
+  proposed CNN-GRU, train only       official macro-F1 0.7071  MCC 0.3758  false alarms 0.2181  internal test macro-F1 0.7736
+  proposed CNN-GRU (final)           official macro-F1 0.7116  MCC 0.3778  false alarms 0.2210  internal test macro-F1 0.8140
+
+===== attack_type, seed 42 =====
+  xgboost (final), one flow          official macro-F1 0.8802  MCC 0.9917  false alarms 0.1067  internal test macro-F1 0.9293
+  xgboost (final), mean of 16 flows  official macro-F1 0.9724  MCC 0.9970  false alarms 0.0000  internal test macro-F1 0.9963
+  proposed CNN-GRU, train only       official macro-F1 0.6335  MCC 0.5840  false alarms 0.2829  internal test macro-F1 0.7554
+  proposed CNN-GRU (final)           official macro-F1 0.6148  MCC 0.5892  false alarms 0.2447  internal test macro-F1 0.7444
+  Mezina UNet++-LSTM, train only     official macro-F1 0.5846  MCC 0.6622  false alarms 0.2525  internal test macro-F1 0.6511
+  Mezina UNet++-LSTM (final)         official macro-F1 0.5816  MCC 0.6453  false alarms 0.2516  internal test macro-F1 0.6781
+
+===== binary, seed 7 =====
+  xgboost (final), one flow          official macro-F1 0.9757  MCC 0.9521  false alarms 0.0832  internal test macro-F1 0.9743
+  xgboost (final), mean of 16 flows  official macro-F1 0.9995  MCC 0.9991  false alarms 0.0018  internal test macro-F1 0.9991
+  proposed CNN-GRU, train only       official macro-F1 0.9739  MCC 0.9479  false alarms 0.0657  internal test macro-F1 0.9221
+  proposed CNN-GRU (final)           official macro-F1 0.9630  MCC 0.9265  false alarms 0.1005  internal test macro-F1 0.9341
+  Mezina UNet++-LSTM, train only     official macro-F1 0.9465  MCC 0.8931  false alarms 0.1119  internal test macro-F1 0.8744
+  Mezina UNet++-LSTM (final)         official macro-F1 0.9687  MCC 0.9389  false alarms 0.0043  internal test macro-F1 0.8604
+
+===== category, seed 7 =====
+  xgboost (final), one flow          official macro-F1 0.8806  MCC 0.9916  false alarms 0.1089  internal test macro-F1 0.9556
+  xgboost (final), mean of 16 flows  official macro-F1 0.9966  MCC 0.9996  false alarms 0.0000  internal test macro-F1 0.9951
+  proposed CNN-GRU, train only       official macro-F1 0.6960  MCC 0.3917  false alarms 0.2611  internal test macro-F1 0.8065
+  proposed CNN-GRU (final)           official macro-F1 0.7052  MCC 0.3758  false alarms 0.2054  internal test macro-F1 0.8343
+
+===== attack_type, seed 7 =====
+  xgboost (final), one flow          official macro-F1 0.8612  MCC 0.9911  false alarms 0.1106  internal test macro-F1 0.9430
+  xgboost (final), mean of 16 flows  official macro-F1 0.9377  MCC 0.9949  false alarms 0.0000  internal test macro-F1 0.9947
+  proposed CNN-GRU, train only       official macro-F1 0.6799  MCC 0.6838  false alarms 0.1744  internal test macro-F1 0.8202
+  proposed CNN-GRU (final)           official macro-F1 0.6998  MCC 0.7259  false alarms 0.1560  internal test macro-F1 0.8194
+  Mezina UNet++-LSTM, train only     official macro-F1 0.5706  MCC 0.5401  false alarms 0.2892  internal test macro-F1 0.6830
+  Mezina UNet++-LSTM (final)         official macro-F1 0.6102  MCC 0.6105  false alarms 0.2038  internal test macro-F1 0.7007
+
+===== binary, seed 2024 =====
+  xgboost (final), one flow          official macro-F1 0.9755  MCC 0.9519  false alarms 0.0866  internal test macro-F1 0.9521
+  xgboost (final), mean of 16 flows  official macro-F1 0.9995  MCC 0.9989  false alarms 0.0021  internal test macro-F1 0.9983
+  proposed CNN-GRU, train only       official macro-F1 0.9491  MCC 0.8998  false alarms 0.1477  internal test macro-F1 0.8714
+  proposed CNN-GRU (final)           official macro-F1 0.9439  MCC 0.8881  false alarms 0.1304  internal test macro-F1 0.8460
+  Mezina UNet++-LSTM, train only     official macro-F1 0.9520  MCC 0.9041  false alarms 0.0843  internal test macro-F1 0.8343
+  Mezina UNet++-LSTM (final)         official macro-F1 0.9608  MCC 0.9227  false alarms 0.0315  internal test macro-F1 0.8261
+
+===== category, seed 2024 =====
+  xgboost (final), one flow          official macro-F1 0.8848  MCC 0.9884  false alarms 0.1071  internal test macro-F1 0.9336
+  xgboost (final), mean of 16 flows  official macro-F1 0.9978  MCC 0.9998  false alarms 0.0000  internal test macro-F1 0.9909
+  proposed CNN-GRU, train only       official macro-F1 0.7054  MCC 0.3844  false alarms 0.2447  internal test macro-F1 0.8288
+  proposed CNN-GRU (final)           official macro-F1 0.6999  MCC 0.3578  false alarms 0.2321  internal test macro-F1 0.8178
+
+===== attack_type, seed 2024 =====
+  xgboost (final), one flow          official macro-F1 0.8286  MCC 0.9643  false alarms 0.1172  internal test macro-F1 0.8953
+  xgboost (final), mean of 16 flows  official macro-F1 0.9341  MCC 0.9724  false alarms 0.0000  internal test macro-F1 0.9670
+  proposed CNN-GRU, train only       official macro-F1 0.6798  MCC 0.6788  false alarms 0.2155  internal test macro-F1 0.7679
+  proposed CNN-GRU (final)           official macro-F1 0.6675  MCC 0.6513  false alarms 0.2360  internal test macro-F1 0.7669
+  Mezina UNet++-LSTM, train only     official macro-F1 0.5293  MCC 0.4758  false alarms 0.2325  internal test macro-F1 0.5710
+  Mezina UNet++-LSTM (final)         official macro-F1 0.5005  MCC 0.4443  false alarms 0.2598  internal test macro-F1 0.5715
+
+--- Official test, mean and std over split seeds ---
+           task                              model  macro_f1_mean  macro_f1_std  mcc_mean  benign_false_alarm_rate_mean  internal_test_macro_f1_mean
+0        binary          xgboost (final), one flow         0.9766        0.0017    0.9538                        0.0791                       0.9616
+1        binary  xgboost (final), mean of 16 flows         0.9997        0.0003    0.9993                        0.0013                       0.9986
+2        binary       proposed CNN-GRU, train only         0.9663        0.0149    0.9332                        0.0929                       0.8781
+3        binary           proposed CNN-GRU (final)         0.9552        0.0100    0.9110                        0.1173                       0.9012
+4        binary     Mezina UNet++-LSTM, train only         0.9536        0.0080    0.9072                        0.0874                       0.8389
+5        binary         Mezina UNet++-LSTM (final)         0.9624        0.0056    0.9257                        0.0383                       0.8528
+6      category          xgboost (final), one flow         0.8852        0.0048    0.9905                        0.1050                       0.9436
+7      category  xgboost (final), mean of 16 flows         0.9981        0.0017    0.9998                        0.0000                       0.9947
+8      category       proposed CNN-GRU, train only         0.7028        0.0060    0.3839                        0.2413                       0.8030
+9      category           proposed CNN-GRU (final)         0.7055        0.0058    0.3705                        0.2195                       0.8220
+10  attack_type          xgboost (final), one flow         0.8567        0.0261    0.9824                        0.1115                       0.9225
+11  attack_type  xgboost (final), mean of 16 flows         0.9481        0.0211    0.9881                        0.0000                       0.9860
+12  attack_type       proposed CNN-GRU, train only         0.6644        0.0267    0.6489                        0.2243                       0.7812
+13  attack_type           proposed CNN-GRU (final)         0.6607        0.0429    0.6555                        0.2122                       0.7769
+14  attack_type     Mezina UNet++-LSTM, train only         0.5615        0.0288    0.5594                        0.2580                       0.6350
+15  attack_type         Mezina UNet++-LSTM (final)         0.5641        0.0569    0.5667                        0.2384                       0.6501
+
+
+--- McNemar tests on the official test (seed 42) ---
+           task                   model_A                            model_B  only_A_correct  only_B_correct  accuracy_A_minus_B_pp  p_value
+0        binary  proposed CNN-GRU (final)          xgboost (final), one flow             801            3534                -0.1693   0.0000
+1        binary  proposed CNN-GRU (final)  xgboost (final), mean of 16 flows               0            5806                -0.3597   0.0000
+2        binary  proposed CNN-GRU (final)         Mezina UNet++-LSTM (final)            3124            2691                 0.0268   0.0000
+3        binary  proposed CNN-GRU (final)       proposed CNN-GRU, train only            1128            3453                -0.1440   0.0000
+4      category  proposed CNN-GRU (final)          xgboost (final), one flow            2436          581257               -35.8585   0.0000
+5      category  proposed CNN-GRU (final)  xgboost (final), mean of 16 flows               0          585463               -36.2699   0.0000
+6      category  proposed CNN-GRU (final)       proposed CNN-GRU, train only           49534           23885                 1.5890   0.0000
+7   attack_type  proposed CNN-GRU (final)          xgboost (final), one flow            2709          623012               -38.4283   0.0000
+8   attack_type  proposed CNN-GRU (final)  xgboost (final), mean of 16 flows             106          627809               -38.8868   0.0000
+9   attack_type  proposed CNN-GRU (final)         Mezina UNet++-LSTM (final)          353248          480169                -7.8629   0.0000
+10  attack_type  proposed CNN-GRU (final)       proposed CNN-GRU, train only           90846           92851                -0.1242   0.0000
+
+
+--- attack_type: per-class F1 (seed 42) ---
+model         task                    label  xgboost (final), one flow  xgboost (final), mean of 16 flows  proposed CNN-GRU, train only  proposed CNN-GRU (final)  Mezina UNet++-LSTM, train only  Mezina UNet++-LSTM (final)
+8      attack_type                   Benign                     0.9422                             1.0000                        0.8337                    0.8561                          0.8525                      0.8538
+9      attack_type             ARP_Spoofing                     0.4001                             0.9689                        0.2141                    0.2722                          0.0807                      0.0816
+10     attack_type  MQTT-DDoS-Connect_Flood                     0.9998                             1.0000                        0.9994                    0.9990                          0.9975                      0.9978
+11     attack_type  MQTT-DDoS-Publish_Flood                     0.8002                             0.7669                        0.1863                    0.1840                          0.2020                      0.2916
+12     attack_type   MQTT-DoS-Connect_Flood                     0.9992                             0.9994                        0.9665                    0.9968                          0.9723                      0.9730
+13     attack_type   MQTT-DoS-Publish_Flood                     0.8590                             0.8424                        0.6819                    0.6861                          0.6827                      0.7030
+14     attack_type      MQTT-Malformed_Data                     0.8517                             0.9881                        0.7426                    0.7055                          0.4635                      0.5178
+15     attack_type            Recon-OS_Scan                     0.7930                             0.9973                        0.7076                    0.5611                          0.5118                      0.4947
+16     attack_type         Recon-Ping_Sweep                     0.5270                             0.9300                        0.6969                    0.6762                          0.2753                      0.2626
+17     attack_type          Recon-Port_Scan                     0.9490                             0.9920                        0.9213                    0.8672                          0.9230                      0.9134
+18     attack_type            Recon-VulScan                     0.6120                             0.9933                        0.2351                    0.2181                          0.2347                      0.2201
+19     attack_type         TCP_IP-DDoS-ICMP                     0.9991                             0.9994                        0.7622                    0.8311                          0.6205                      0.6397
+20     attack_type          TCP_IP-DDoS-SYN                     0.9975                             0.9986                        0.8924                    0.8758                          0.8805                      0.8151
+21     attack_type          TCP_IP-DDoS-TCP                     0.9996                             1.0000                        0.8044                    0.7420                          0.8360                      0.7980
+22     attack_type          TCP_IP-DDoS-UDP                     0.9991                             0.9997                        0.2008                    0.0748                          0.8370                      0.8376
+23     attack_type          TCP_IP-DoS-ICMP                     0.9983                             0.9998                        0.3997                    0.4112                          0.3192                      0.2948
+24     attack_type           TCP_IP-DoS-SYN                     0.9992                             1.0000                        0.8193                    0.7509                          0.8183                      0.7621
+25     attack_type           TCP_IP-DoS-TCP                     0.9991                             1.0000                        0.5879                    0.5633                          0.5897                      0.5850
+26     attack_type           TCP_IP-DoS-UDP                     0.9982                             0.9996                        0.3855                    0.4106                          0.0109                      0.0078
+
+
+--- Size and one-thread CPU latency per window (XGBoost: parameters = leaves) ---
+          task                       model  window   parameters   size_KB  latency_median_ms  latency_p95_ms  throughput_windows_per_s_1_thread
+0       binary    proposed CNN-GRU (final)      16   13058.0000   55.5645             0.5648          0.6196                         51758.8228
+1     category    proposed CNN-GRU (final)      16   13190.0000   56.0645             0.5802          0.7123                         60098.1290
+2  attack_type    proposed CNN-GRU (final)      16   13619.0000   57.7520             0.5534          0.6974                         65020.8270
+3       binary  Mezina UNet++-LSTM (final)       1 1979411.0000 7760.0078             4.6860          5.2978                           885.0654
+4  attack_type  Mezina UNet++-LSTM (final)       1 1979700.0000 7761.1328             4.5512          5.2240                           884.3698
+5       binary    xgboost (main), stage 11       1    1352.0000  122.8799             0.1436          0.2648                                NaN
+6     category    xgboost (main), stage 11       1   10154.0000  875.9863             0.1578          0.1969                                NaN
+7  attack_type    xgboost (main), stage 11       1   16361.0000 1596.1084             0.2165          0.2544                                NaN
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\18_dl_evaluate:
+   comparison_by_seed.csv
+   comparison_summary.csv
+   bootstrap_ci_first_seed.csv
+   mcnemar_first_seed.csv
+   per_class_first_seed.csv
+   per_class_f1_first_seed_wide.csv
+   edge_comparison.csv
+   comparison.png
+
+Stage 18 finished in 10.9 min.
+
+============================================================
+  STAGE 19: REPORT
+============================================================
+Professor comments answered in this stage:
+  - Everything in one place for the meeting
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\19_report
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\19_report:
+   E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\REPORT.md
+
+Stage 19 finished in 0.0 min.

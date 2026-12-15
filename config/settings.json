@@ -77,6 +77,27 @@
     "criterion": ["gini", "entropy"]
   },
 
+  "dl": {
+    "_help": "Stages 15-18, deep-learning models. window = number of consecutive flows the proposed model sees: the flow itself and the ones recorded just before it in the same capture file. Every epoch draws the same number of windows per class (equal class representation, like the baseline's class weighting). Tuning: proposed_grid on tune_task, first split seed, validation blocks; ties within cv.tie_tolerance go to the smallest model, then the shortest window.",
+    "tasks": ["binary", "category", "attack_type"],
+    "mezina_tasks": ["binary", "attack_type"],
+    "max_window": 16,
+    "proposed_grid": {"window": [1, 4, 8, 16], "width": [32, 64]},
+    "tune_task": "attack_type",
+    "samples_per_class_per_epoch": 4000,
+    "validation_windows_per_class": 3000,
+    "batch_size": 256,
+    "max_epochs": 100,
+    "early_stopping_patience": 10,
+    "learning_rate": 0.001,
+    "lr_reduce_patience": 3,
+    "lr_reduce_factor": 0.5,
+    "dropout": 0.1,
+    "inference_batch": 8192,
+    "mezina_inference_batch": 2048,
+    "latency_repeats": 300
+  },
+
   "statistics": {
     "_help": "bootstrap = resamples of the official-test confusion matrix for 95% confidence intervals. shap_* = rows (stratified, official test) used for SHAP feature attributions. far_targets = benign false-alarm rates for which a binary decision threshold is chosen on VALIDATION rows and then checked on the official test.",
     "bootstrap": 1000,

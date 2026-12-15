@@ -1,0 +1,12 @@
+task,model_A,model_B,only_A_correct,only_B_correct,statistic,p_value,test,accuracy_A_minus_B_pp
+binary,proposed CNN-GRU (final),"xgboost (final), one flow",801,3534,1721.758708189158,0.0,chi-square (continuity corrected),-0.1693117628619345
+binary,proposed CNN-GRU (final),"xgboost (final), mean of 16 flows",0,5806,5804.000172235618,0.0,chi-square (continuity corrected),-0.35968682589695433
+binary,proposed CNN-GRU (final),Mezina UNet++-LSTM (final),3124,2691,32.09355116079106,1.4692420896687188e-08,chi-square (continuity corrected),0.02682473227926252
+binary,proposed CNN-GRU (final),"proposed CNN-GRU, train only",1128,3453,1178.9949792621699,2.240317952145587e-258,chi-square (continuity corrected),-0.14403580265421878
+category,proposed CNN-GRU (final),"xgboost (final), one flow",2436,581257,573987.6825660064,0.0,chi-square (continuity corrected),-35.85847196908403
+category,proposed CNN-GRU (final),"xgboost (final), mean of 16 flows",0,585463,585461.000001708,0.0,chi-square (continuity corrected),-36.26994973305364
+category,proposed CNN-GRU (final),"proposed CNN-GRU, train only",49534,23885,8959.80473719337,0.0,chi-square (continuity corrected),1.5889781945282566
+attack_type,proposed CNN-GRU (final),"xgboost (final), one flow",2709,623012,614929.9307582773,0.0,chi-square (continuity corrected),-38.42831849196683
+attack_type,proposed CNN-GRU (final),"xgboost (final), mean of 16 flows",106,627809,627489.0722534101,0.0,chi-square (continuity corrected),-38.88675502514586
+attack_type,proposed CNN-GRU (final),Mezina UNet++-LSTM (final),353248,480169,19328.48310029673,0.0,chi-square (continuity corrected),-7.862868003731915
+attack_type,proposed CNN-GRU (final),"proposed CNN-GRU, train only",90846,92851,21.862175212442228,2.9295188726053566e-06,chi-square (continuity corrected),-0.12421152013837311

@@ -13,6 +13,8 @@ venv/
 *.joblib
 *.pkl
 *.parquet
+*.pt
+*.onnx
 
 # The dataset is never stored in this repository: download CICIoMT2024 from the CIC website.
 Dataset/

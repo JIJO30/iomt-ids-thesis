@@ -125,6 +125,185 @@ XGBoost and a decision tree tuned by the same block-grouped CV, each trained on 
 *Official-test macro-F1 per seed: XGBoost vs decision tree, train only vs train + validation*
 
 
+## P. Proposed model: CNN-GRU over consecutive flows (stages 15-18)
+*Professor comment / purpose: proposed hybrid model vs the baseline and the reproduced reference model (research-plan task 3)*
+
+The proposed model classifies each flow from itself and the flows recorded just before it in the same capture file (a causal window). It is compared with the final XGBoost baseline on one flow, with the SAME baseline averaged over the same window (so a gain is not only from seeing several flows), and with the Mezina & Nurmi 2025 UNet++-LSTM rebuilt from their paper (one flow). Same blocks, seeds and official test as the baseline. Limitation: every CICIoMT2024 file holds one class, so every window holds one class.
+
+| task | model | macro_f1_mean | macro_f1_std | macro_f1_seed_ci95_low | macro_f1_seed_ci95_high | mcc_mean | benign_false_alarm_rate_mean | attack_detection_rate_mean | internal_test_macro_f1_mean |
+|---|---|---|---|---|---|---|---|---|---|
+| binary | xgboost (final), one flow | 0.9766 | 0.0017 | 0.9723 | 0.9808 | 0.9538 | 0.0791 | 0.9998 | 0.9616 |
+| binary | xgboost (final), mean of 16 flows | 0.9997 | 0.0003 | 0.9989 | 1.0004 | 0.9993 | 0.0013 | 1.0000 | 0.9986 |
+| binary | proposed CNN-GRU, train only | 0.9663 | 0.0149 | 0.9293 | 1.0033 | 0.9332 | 0.0929 | 0.9992 | 0.8781 |
+| binary | proposed CNN-GRU (final) | 0.9552 | 0.0100 | 0.9304 | 0.9801 | 0.9110 | 0.1173 | 0.9988 | 0.9012 |
+| binary | Mezina UNet++-LSTM, train only | 0.9536 | 0.0080 | 0.9338 | 0.9733 | 0.9072 | 0.0874 | 0.9977 | 0.8389 |
+| binary | Mezina UNet++-LSTM (final) | 0.9624 | 0.0056 | 0.9484 | 0.9764 | 0.9257 | 0.0383 | 0.9973 | 0.8528 |
+| category | xgboost (final), one flow | 0.8852 | 0.0048 | 0.8733 | 0.8971 | 0.9905 | 0.1050 | 0.9999 | 0.9436 |
+| category | xgboost (final), mean of 16 flows | 0.9981 | 0.0017 | 0.9939 | 1.0023 | 0.9998 | 0.0000 | 1.0000 | 0.9947 |
+| category | proposed CNN-GRU, train only | 0.7028 | 0.0060 | 0.6880 | 0.7176 | 0.3839 | 0.2413 | 0.9996 | 0.8030 |
+| category | proposed CNN-GRU (final) | 0.7055 | 0.0058 | 0.6910 | 0.7201 | 0.3705 | 0.2195 | 0.9997 | 0.8220 |
+| attack_type | xgboost (final), one flow | 0.8567 | 0.0261 | 0.7919 | 0.9214 | 0.9824 | 0.1115 | 0.9999 | 0.9225 |
+| attack_type | xgboost (final), mean of 16 flows | 0.9481 | 0.0211 | 0.8955 | 1.0006 | 0.9881 | 0.0000 | 0.9999 | 0.9860 |
+| attack_type | proposed CNN-GRU, train only | 0.6644 | 0.0267 | 0.5980 | 0.7308 | 0.6489 | 0.2243 | 0.9996 | 0.7812 |
+| attack_type | proposed CNN-GRU (final) | 0.6607 | 0.0429 | 0.5541 | 0.7673 | 0.6555 | 0.2122 | 0.9997 | 0.7769 |
+| attack_type | Mezina UNet++-LSTM, train only | 0.5615 | 0.0288 | 0.4900 | 0.6330 | 0.5594 | 0.2580 | 0.9998 | 0.6350 |
+| attack_type | Mezina UNet++-LSTM (final) | 0.5641 | 0.0569 | 0.4228 | 0.7054 | 0.5667 | 0.2384 | 0.9999 | 0.6501 |
+
+![Official-test macro-F1 per seed](18_dl_evaluate/comparison.png)
+*Official-test macro-F1 per seed*
+
+**McNemar tests, seed 42 (proposed final model A vs B):**
+
+| task | model_B | only_A_correct | only_B_correct | accuracy_A_minus_B_pp | p_value |
+|---|---|---|---|---|---|
+| binary | xgboost (final), one flow | 801 | 3534 | -0.1693 | 0.0000 |
+| binary | xgboost (final), mean of 16 flows | 0 | 5806 | -0.3597 | 0.0000 |
+| binary | Mezina UNet++-LSTM (final) | 3124 | 2691 | 0.0268 | 0.0000 |
+| binary | proposed CNN-GRU, train only | 1128 | 3453 | -0.1440 | 0.0000 |
+| category | xgboost (final), one flow | 2436 | 581257 | -35.8585 | 0.0000 |
+| category | xgboost (final), mean of 16 flows | 0 | 585463 | -36.2699 | 0.0000 |
+| category | proposed CNN-GRU, train only | 49534 | 23885 | 1.5890 | 0.0000 |
+| attack_type | xgboost (final), one flow | 2709 | 623012 | -38.4283 | 0.0000 |
+| attack_type | xgboost (final), mean of 16 flows | 106 | 627809 | -38.8868 | 0.0000 |
+| attack_type | Mezina UNet++-LSTM (final) | 353248 | 480169 | -7.8629 | 0.0000 |
+| attack_type | proposed CNN-GRU, train only | 90846 | 92851 | -0.1242 | 0.0000 |
+
+**Bootstrap 95% intervals, seed 42:**
+
+| task | model | metric | value | ci95_low | ci95_high |
+|---|---|---|---|---|---|
+| binary | xgboost (final), one flow | macro_f1 | 0.9785 | 0.9778 | 0.9793 |
+| binary | xgboost (final), one flow | benign_false_alarm_rate | 0.0675 | 0.0650 | 0.0700 |
+| binary | xgboost (final), mean of 16 flows | macro_f1 | 1.0000 | 1.0000 | 1.0000 |
+| binary | xgboost (final), mean of 16 flows | benign_false_alarm_rate | 0.0000 | 0.0000 | 0.0000 |
+| binary | proposed CNN-GRU, train only | macro_f1 | 0.9759 | 0.9751 | 0.9766 |
+| binary | proposed CNN-GRU, train only | benign_false_alarm_rate | 0.0652 | 0.0627 | 0.0675 |
+| binary | proposed CNN-GRU (final) | macro_f1 | 0.9587 | 0.9577 | 0.9598 |
+| binary | proposed CNN-GRU (final) | benign_false_alarm_rate | 0.1210 | 0.1178 | 0.1241 |
+| binary | Mezina UNet++-LSTM, train only | macro_f1 | 0.9622 | 0.9612 | 0.9631 |
+| binary | Mezina UNet++-LSTM, train only | benign_false_alarm_rate | 0.0660 | 0.0636 | 0.0683 |
+| binary | Mezina UNet++-LSTM (final) | macro_f1 | 0.9577 | 0.9566 | 0.9587 |
+| binary | Mezina UNet++-LSTM (final) | benign_false_alarm_rate | 0.0790 | 0.0763 | 0.0817 |
+| category | xgboost (final), one flow | macro_f1 | 0.8901 | 0.8879 | 0.8926 |
+| category | xgboost (final), one flow | benign_false_alarm_rate | 0.0991 | 0.0962 | 0.1020 |
+| category | xgboost (final), mean of 16 flows | macro_f1 | 1.0000 | 1.0000 | 1.0000 |
+| category | xgboost (final), mean of 16 flows | benign_false_alarm_rate | 0.0000 | 0.0000 | 0.0000 |
+| category | proposed CNN-GRU, train only | macro_f1 | 0.7071 | 0.7050 | 0.7090 |
+| category | proposed CNN-GRU, train only | benign_false_alarm_rate | 0.2181 | 0.2140 | 0.2222 |
+| category | proposed CNN-GRU (final) | macro_f1 | 0.7116 | 0.7095 | 0.7134 |
+| category | proposed CNN-GRU (final) | benign_false_alarm_rate | 0.2210 | 0.2167 | 0.2254 |
+| attack_type | xgboost (final), one flow | macro_f1 | 0.8802 | 0.8772 | 0.8832 |
+| attack_type | xgboost (final), one flow | benign_false_alarm_rate | 0.1067 | 0.1034 | 0.1099 |
+| attack_type | xgboost (final), mean of 16 flows | macro_f1 | 0.9724 | 0.9707 | 0.9738 |
+| attack_type | xgboost (final), mean of 16 flows | benign_false_alarm_rate | 0.0000 | 0.0000 | 0.0000 |
+| attack_type | proposed CNN-GRU, train only | macro_f1 | 0.6335 | 0.6299 | 0.6370 |
+| attack_type | proposed CNN-GRU, train only | benign_false_alarm_rate | 0.2829 | 0.2783 | 0.2874 |
+| attack_type | proposed CNN-GRU (final) | macro_f1 | 0.6148 | 0.6108 | 0.6182 |
+| attack_type | proposed CNN-GRU (final) | benign_false_alarm_rate | 0.2447 | 0.2402 | 0.2488 |
+| attack_type | Mezina UNet++-LSTM, train only | macro_f1 | 0.5846 | 0.5814 | 0.5877 |
+| attack_type | Mezina UNet++-LSTM, train only | benign_false_alarm_rate | 0.2525 | 0.2481 | 0.2570 |
+| attack_type | Mezina UNet++-LSTM (final) | macro_f1 | 0.5816 | 0.5786 | 0.5845 |
+| attack_type | Mezina UNet++-LSTM (final) | benign_false_alarm_rate | 0.2516 | 0.2473 | 0.2564 |
+
+**Tuning (validation blocks): window length and width:**
+
+| window | width | parameters | validation_macro_f1 | best_epoch | seconds |
+|---|---|---|---|---|---|
+| 1 | 32 | 13619 | 0.6715 | 31 | 62.1575 |
+| 1 | 64 | 49747 | 0.7440 | 36 | 70.7727 |
+| 4 | 32 | 13619 | 0.7291 | 2 | 18.8736 |
+| 4 | 64 | 49747 | 0.7388 | 2 | 19.7257 |
+| 8 | 32 | 13619 | 0.7803 | 6 | 25.1025 |
+| 8 | 64 | 49747 | 0.7948 | 6 | 25.3856 |
+| 16 | 32 | 13619 | 0.8233 | 10 | 31.2213 |
+| 16 | 64 | 49747 | 0.8115 | 7 | 26.7940 |
+
+![Validation macro-F1 by window length, and per epoch](16_dl_tune/tuning.png)
+*Validation macro-F1 by window length, and per epoch*
+
+**Training (loss vs epochs, early stopping, refit on train + validation):**
+
+| model_id | parameters | loss_function | best_epoch | best_validation_macro_f1 | seconds_per_epoch |
+|---|---|---|---|---|---|
+| binary__seed42__proposed | 13058 | cross-entropy | 31 | 0.9380 | 0.1687 |
+| binary__seed42__mezina | 1979411 | focal (alpha 0.5, gamma 1.5) | 31 | 0.9364 | 0.8733 |
+| category__seed42__proposed | 13190 | cross-entropy | 17 | 0.8770 | 0.4922 |
+| attack_type__seed42__proposed | 13619 | cross-entropy | 10 | 0.8233 | 1.4790 |
+| attack_type__seed42__mezina | 1979700 | focal (alpha 0.5, gamma 1.5) | 38 | 0.6645 | 8.1585 |
+
+![Loss and validation macro-F1 per epoch (first seed)](17_dl_train/loss_curves_first_seed.png)
+*Loss and validation macro-F1 per epoch (first seed)*
+
+**Per-class F1 on the official test, seed 42:**
+
+| task | label | xgboost (final), one flow | xgboost (final), mean of 16 flows | proposed CNN-GRU, train only | proposed CNN-GRU (final) | Mezina UNet++-LSTM, train only | Mezina UNet++-LSTM (final) |
+|---|---|---|---|---|---|---|---|
+| binary | Benign | 0.9580 | 1.0000 | 0.9528 | 0.9193 | 0.9262 | 0.9174 |
+| binary | Attack | 0.9990 | 1.0000 | 0.9989 | 0.9982 | 0.9982 | 0.9980 |
+| category | Benign | 0.9459 | 1.0000 | 0.8679 | 0.8704 |  |  |
+| category | Spoofing | 0.4165 | 1.0000 | 0.2607 | 0.2641 |  |  |
+| category | Recon | 0.9839 | 1.0000 | 0.9687 | 0.9712 |  |  |
+| category | MQTT | 0.9978 | 1.0000 | 0.9926 | 0.9912 |  |  |
+| category | DoS | 0.9976 | 0.9999 | 0.4875 | 0.4827 |  |  |
+| category | DDoS | 0.9991 | 0.9999 | 0.6651 | 0.6897 |  |  |
+| attack_type | Benign | 0.9422 | 1.0000 | 0.8337 | 0.8561 | 0.8525 | 0.8538 |
+| attack_type | ARP_Spoofing | 0.4001 | 0.9689 | 0.2141 | 0.2722 | 0.0807 | 0.0816 |
+| attack_type | MQTT-DDoS-Connect_Flood | 0.9998 | 1.0000 | 0.9994 | 0.9990 | 0.9975 | 0.9978 |
+| attack_type | MQTT-DDoS-Publish_Flood | 0.8002 | 0.7669 | 0.1863 | 0.1840 | 0.2020 | 0.2916 |
+| attack_type | MQTT-DoS-Connect_Flood | 0.9992 | 0.9994 | 0.9665 | 0.9968 | 0.9723 | 0.9730 |
+| attack_type | MQTT-DoS-Publish_Flood | 0.8590 | 0.8424 | 0.6819 | 0.6861 | 0.6827 | 0.7030 |
+| attack_type | MQTT-Malformed_Data | 0.8517 | 0.9881 | 0.7426 | 0.7055 | 0.4635 | 0.5178 |
+| attack_type | Recon-OS_Scan | 0.7930 | 0.9973 | 0.7076 | 0.5611 | 0.5118 | 0.4947 |
+| attack_type | Recon-Ping_Sweep | 0.5270 | 0.9300 | 0.6969 | 0.6762 | 0.2753 | 0.2626 |
+| attack_type | Recon-Port_Scan | 0.9490 | 0.9920 | 0.9213 | 0.8672 | 0.9230 | 0.9134 |
+| attack_type | Recon-VulScan | 0.6120 | 0.9933 | 0.2351 | 0.2181 | 0.2347 | 0.2201 |
+| attack_type | TCP_IP-DDoS-ICMP | 0.9991 | 0.9994 | 0.7622 | 0.8311 | 0.6205 | 0.6397 |
+| attack_type | TCP_IP-DDoS-SYN | 0.9975 | 0.9986 | 0.8924 | 0.8758 | 0.8805 | 0.8151 |
+| attack_type | TCP_IP-DDoS-TCP | 0.9996 | 1.0000 | 0.8044 | 0.7420 | 0.8360 | 0.7980 |
+| attack_type | TCP_IP-DDoS-UDP | 0.9991 | 0.9997 | 0.2008 | 0.0748 | 0.8370 | 0.8376 |
+| attack_type | TCP_IP-DoS-ICMP | 0.9983 | 0.9998 | 0.3997 | 0.4112 | 0.3192 | 0.2948 |
+| attack_type | TCP_IP-DoS-SYN | 0.9992 | 1.0000 | 0.8193 | 0.7509 | 0.8183 | 0.7621 |
+| attack_type | TCP_IP-DoS-TCP | 0.9991 | 1.0000 | 0.5879 | 0.5633 | 0.5897 | 0.5850 |
+| attack_type | TCP_IP-DoS-UDP | 0.9982 | 0.9996 | 0.3855 | 0.4106 | 0.0109 | 0.0078 |
+
+**Edge: size and one-thread CPU latency per window:**
+
+| task | model | window | parameters | size_KB | latency_median_ms | latency_p95_ms | throughput_windows_per_s_1_thread |
+|---|---|---|---|---|---|---|---|
+| binary | proposed CNN-GRU (final) | 16 | 13058.0000 | 55.5645 | 0.5648 | 0.6196 | 51758.8228 |
+| category | proposed CNN-GRU (final) | 16 | 13190.0000 | 56.0645 | 0.5802 | 0.7123 | 60098.1290 |
+| attack_type | proposed CNN-GRU (final) | 16 | 13619.0000 | 57.7520 | 0.5534 | 0.6974 | 65020.8270 |
+| binary | Mezina UNet++-LSTM (final) | 1 | 1979411.0000 | 7760.0078 | 4.6860 | 5.2978 | 885.0654 |
+| attack_type | Mezina UNet++-LSTM (final) | 1 | 1979700.0000 | 7761.1328 | 4.5512 | 5.2240 | 884.3698 |
+| binary | xgboost (main), stage 11 | 1 | 1352.0000 | 122.8799 | 0.1436 | 0.2648 |  |
+| category | xgboost (main), stage 11 | 1 | 10154.0000 | 875.9863 | 0.1578 | 0.1969 |  |
+| attack_type | xgboost (main), stage 11 | 1 | 16361.0000 | 1596.1084 | 0.2165 | 0.2544 |  |
+
+**Windows: raw rows of the pool per class:**
+
+| label | distinct_rows_in_pool | raw_rows_in_pool | runs | median_run_length | train_full_windows_seed42 | validation_full_windows_seed42 | test_full_windows_seed42 |
+|---|---|---|---|---|---|---|---|
+| ARP_Spoofing | 14400 | 14431 | 50 | 288.0000 | 9586 | 2184 | 1911 |
+| Benign | 20160 | 20160 | 56 | 360.0000 | 13455 | 3105 | 2760 |
+| MQTT-DDoS-Connect_Flood | 20160 | 20160 | 56 | 360.0000 | 13455 | 3105 | 2760 |
+| MQTT-DDoS-Publish_Flood | 20160 | 20160 | 56 | 360.0000 | 13455 | 3105 | 2760 |
+| MQTT-DoS-Connect_Flood | 11550 | 11550 | 50 | 231.0000 | 7560 | 1728 | 1512 |
+| MQTT-DoS-Publish_Flood | 20160 | 20160 | 56 | 360.0000 | 13455 | 3105 | 2760 |
+| MQTT-Malformed_Data | 4620 | 4620 | 51 | 92.0000 | 2695 | 616 | 544 |
+| Recon-OS_Scan | 12800 | 15146 | 50 | 297.0000 | 10035 | 2301 | 2060 |
+| Recon-Ping_Sweep | 689 | 740 | 53 | 14.0000 | 7 | 1 | 0 |
+| Recon-Port_Scan | 20045 | 22868 | 56 | 413.5000 | 15297 | 3571 | 3160 |
+| Recon-VulScan | 1828 | 1968 | 51 | 36.0000 | 801 | 226 | 176 |
+| TCP_IP-DDoS-ICMP | 20160 | 142300 | 56 | 793.0000 | 110010 | 11576 | 19874 |
+| TCP_IP-DDoS-SYN | 20160 | 26717 | 56 | 366.0000 | 19134 | 3972 | 2771 |
+| TCP_IP-DDoS-TCP | 20160 | 59105 | 56 | 906.5000 | 45792 | 7097 | 5376 |
+| TCP_IP-DDoS-UDP | 20160 | 20160 | 56 | 360.0000 | 13455 | 3105 | 2760 |
+| TCP_IP-DoS-ICMP | 20160 | 48741 | 56 | 517.5000 | 34707 | 6119 | 7075 |
+| TCP_IP-DoS-SYN | 20160 | 25400 | 56 | 360.0000 | 16497 | 4597 | 3466 |
+| TCP_IP-DoS-TCP | 20160 | 34718 | 56 | 473.5000 | 23559 | 5307 | 5012 |
+| TCP_IP-DoS-UDP | 20160 | 20160 | 56 | 360.0000 | 13455 | 3105 | 2760 |
+
+
 ## 0b. Statistics of the stage-6 models trained on TRAIN only (official test, 95% confidence intervals)
 *Professor comment / purpose: confidence intervals and spread over split seeds*
 

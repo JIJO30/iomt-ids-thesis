@@ -1,6 +1,6 @@
-"""STAGE 15 - COLLECT EVERYTHING INTO ONE REPORT (runs/<run>/REPORT.md).
+"""STAGE 19 - COLLECT EVERYTHING INTO ONE REPORT (runs/<run>/REPORT.md).
 
-No computation: it only reads the files of stages 1-14 that exist and lays out, for every
+No computation: it only reads the files of stages 1-18 that exist and lays out, for every
 professor comment, the table or figure that answers it. Open REPORT.md in VS Code (Ctrl+Shift+V)
 or any Markdown viewer; figure links are relative, so keep the run folder together.
 """
@@ -26,7 +26,7 @@ def md_table(df, digits=4, max_rows=40):
 
 
 def main():
-    st = Stage(15, 'report', ['Everything in one place for the meeting'])
+    st = Stage(19, 'report', ['Everything in one place for the meeting'])
     run, s = st.run_dir, st.settings
     seed, main_split = s['split_seeds'][0], s['main_split']
     tasks = task_list(s)
@@ -73,6 +73,36 @@ def main():
     out.append(f'**Per-class F1 on the official test, seed {seed}:**\n')
     table('14_final_model/per_class_f1_first_seed_wide.csv', max_rows=40)
     figure('14_final_model/final_model_comparison.png', 'Official-test macro-F1 per seed: XGBoost vs decision tree, train only vs train + validation')
+
+    section('P. Proposed model: CNN-GRU over consecutive flows (stages 15-18)',
+            'proposed hybrid model vs the baseline and the reproduced reference model (research-plan task 3)')
+    out.append('The proposed model classifies each flow from itself and the flows recorded just before it in the same '
+               'capture file (a causal window). It is compared with the final XGBoost baseline on one flow, with the '
+               'SAME baseline averaged over the same window (so a gain is not only from seeing several flows), and with '
+               'the Mezina & Nurmi 2025 UNet++-LSTM rebuilt from their paper (one flow). Same blocks, seeds and official '
+               'test as the baseline. Limitation: every CICIoMT2024 file holds one class, so every window holds one class.\n')
+    table('18_dl_evaluate/comparison_summary.csv',
+          ['task', 'model', 'macro_f1_mean', 'macro_f1_std', 'macro_f1_seed_ci95_low', 'macro_f1_seed_ci95_high', 'mcc_mean',
+           'benign_false_alarm_rate_mean', 'attack_detection_rate_mean', 'internal_test_macro_f1_mean'], max_rows=60)
+    figure('18_dl_evaluate/comparison.png', 'Official-test macro-F1 per seed')
+    out.append(f'**McNemar tests, seed {seed} (proposed final model A vs B):**\n')
+    table('18_dl_evaluate/mcnemar_first_seed.csv', ['task', 'model_B', 'only_A_correct', 'only_B_correct',
+                                                    'accuracy_A_minus_B_pp', 'p_value'])
+    out.append(f'**Bootstrap 95% intervals, seed {seed}:**\n')
+    table('18_dl_evaluate/bootstrap_ci_first_seed.csv', query="metric in ['macro_f1', 'benign_false_alarm_rate']", max_rows=60)
+    out.append('**Tuning (validation blocks): window length and width:**\n')
+    table('16_dl_tune/tuning_results.csv', ['window', 'width', 'parameters', 'validation_macro_f1', 'best_epoch', 'seconds'])
+    figure('16_dl_tune/tuning.png', 'Validation macro-F1 by window length, and per epoch')
+    out.append('**Training (loss vs epochs, early stopping, refit on train + validation):**\n')
+    table('17_dl_train/models.csv', ['model_id', 'parameters', 'loss_function', 'best_epoch', 'best_validation_macro_f1',
+                                     'seconds_per_epoch'], query=f'seed == {seed}')
+    figure('17_dl_train/loss_curves_first_seed.png', 'Loss and validation macro-F1 per epoch (first seed)')
+    out.append(f'**Per-class F1 on the official test, seed {seed}:**\n')
+    table('18_dl_evaluate/per_class_f1_first_seed_wide.csv', max_rows=40)
+    out.append('**Edge: size and one-thread CPU latency per window:**\n')
+    table('18_dl_evaluate/edge_comparison.csv')
+    out.append('**Windows: raw rows of the pool per class:**\n')
+    table('15_windows/windows_per_class.csv')
 
     section('0b. Statistics of the stage-6 models trained on TRAIN only (official test, 95% confidence intervals)',
             'confidence intervals and spread over split seeds')

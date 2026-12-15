@@ -1,0 +1,15 @@
+{
+  "stage": 16,
+  "name": "dl_tune",
+  "seconds": 282.8,
+  "finished": "2026-12-15 21:39:39",
+  "summary": {
+    "window": 16,
+    "width": 32,
+    "dropout": 0.1,
+    "validation_macro_f1": 0.8233464390333501,
+    "parameters": 13619,
+    "tuned_on": "attack_type",
+    "tied_settings": 1
+  }
+}

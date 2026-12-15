@@ -31,7 +31,11 @@ STAGES = [
     (12, 'paper_reproduction', 's12_paper_reproduction', 'Repeat published protocols (Dadkhah 2024, Mezina 2025)'),
     (13, 'literature', 's13_literature', 'Exact-class comparison with papers'),
     (14, 'final_model', 's14_final_model', 'Refit on train + validation; tuned decision tree vs XGBoost, 3 seeds'),
-    (15, 'report', 's15_report', 'Write REPORT.md with everything'),
+    (15, 'windows', 's15_windows', 'Proposed model: windows of consecutive flows inside the same blocks'),
+    (16, 'dl_tune', 's16_dl_tune', 'Tune the proposed CNN-GRU (window length, width) on validation'),
+    (17, 'dl_train', 's17_dl_train', 'Train proposed + Mezina reference, 3 seeds, loss vs epochs'),
+    (18, 'dl_evaluate', 's18_dl_evaluate', 'Proposed vs XGBoost (one flow / same window) vs reference'),
+    (19, 'report', 's19_report', 'Write REPORT.md with everything'),
 ]
 
 

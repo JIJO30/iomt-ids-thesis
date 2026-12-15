@@ -12,12 +12,41 @@ This page is updated at the end of every working session. Newest entries come fi
 |---|---|---|---|
 | 1 | Literature review and dataset study | In progress | [literature/](literature/), dataset study in stages 1 to 3 |
 | 2 | Pre-processing and baseline model, tuned | Done: XGBoost confirmed, final model refit on train + validation (run_04) | [README](README.md), [run_04 report](runs/run_04/REPORT.md) |
-| 3 | Proposed hybrid deep-learning model: design, training, first evaluation | Started: PyTorch with GPU set up | `requirements-dl.txt` |
+| 3 | Proposed hybrid deep-learning model: design, training, first evaluation | First evaluation done: below the baseline; IAT leakage found; protocol decision open | stages 15 to 18, [run_04 report](runs/run_04/REPORT.md) |
 | 4 | Edge deployment on a real device | Not started (latency on a PC is measured in stage 11) | `edge/` |
 | 5 | Analysis and comparison | Not started | |
 | 6 | Thesis writing | Not started | |
 
 ## Updates
+
+### 2026-12-15 (night): first results of the proposed model, and a leakage finding
+- **Built stages 15 to 18:**
+  - causal windows of consecutive flows inside the same blocks as XGBoost
+  - the proposed CNN-GRU (13,619 parameters, 56 KB)
+  - the Mezina & Nurmi 2025 UNet++-LSTM rebuilt from their paper as the reference (1.98 M parameters, 7.8 MB; it reads one flow at a time)
+
+  Tuning on validation chose a window of 16 flows and width 32. On 19 classes, validation macro-F1 rose
+  from 0.67 with one flow to 0.82 with 16.
+- **Official test, mean ± std over 3 seeds (macro-F1):**
+
+  | Task | XGBoost final, one flow | XGBoost final, mean of 16 flows | Proposed CNN-GRU (final) | Mezina UNet++-LSTM (final) |
+  |---|---|---|---|---|
+  | Binary | 0.977 ± 0.002 | 0.9997 ± 0.0003 | 0.955 ± 0.010 | 0.962 ± 0.006 |
+  | 6 categories | 0.885 ± 0.005 | 0.998 ± 0.002 | 0.706 ± 0.006 | not trained |
+  | 19 classes | 0.857 ± 0.026 | 0.948 ± 0.021 | 0.661 ± 0.043 | 0.564 ± 0.057 |
+
+- **The proposed model does not beat the baseline.** It is 20 points below XGBoost on 19 classes. It does beat
+  the Mezina reference by 10 points with 145 times fewer parameters and 8 times less CPU time per window
+  (0.55 ms against 4.6 ms on one thread).
+- **Why XGBoost wins: IAT is a capture timestamp.** IAT values are around 84.7 million and every attack sits
+  in its own narrow band (DoS-UDP 84,675,200 to 84,679,184; DDoS-UDP 84,696,584 to 84,696,920); the
+  official test continues the same timeline. XGBoost separates DoS from DDoS by these time bands. After
+  the network's log scaling the bands are indistinguishable, and the network fails exactly there:
+  96% of TCP_IP-DDoS-UDP rows are predicted as DoS-UDP, 90% of MQTT DDoS publish rows as DoS. Without
+  IAT, Number and Weight, XGBoost itself falls to 0.651 on 19 classes (stage 7), about the network's level.
+- **Windows inside single-class files are too easy.** XGBoost averaged over the same 16 flows reaches 0.998
+  (6 categories) and 0.9997 (binary) with 0.1% false alarms. Every CICIoMT2024 file holds one attack, so a
+  window never mixes traffic; a real benefit of time context can only be measured on mixed traffic streams.
 
 ### 2026-12-15 (evening): start of task 3, deep-learning setup
 - PyTorch 2.14.1 (CUDA 12.6 build) installed; trains on the laptop GPU (RTX 3050, 4 GB). A test
@@ -147,6 +176,8 @@ Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the arc
 
 ## Next steps
 - Fill the per-class results of the remaining papers in `literature/` (task 1).
-- Select, build and train the proposed hybrid model (task 3). The baseline is weakest on the MQTT DoS vs
-  DDoS publish floods, the Recon classes and benign traffic taken for ARP spoofing.
+- Decide whether IAT, Number and Weight are treated as leakage and removed for every model (baseline and
+  proposed), and test window models on mixed traffic streams, so the comparison measures real traffic
+  properties.
+- Improve the proposed model under that protocol (task 3).
 - External datasets once CICIoMT2024 is complete.

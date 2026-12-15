@@ -1,0 +1,30 @@
+{
+  "stage": 18,
+  "name": "dl_evaluate",
+  "seconds": 653.5,
+  "finished": "2026-12-15 22:34:10",
+  "summary": {
+    "binary": {
+      "xgboost (final), one flow": 0.9766,
+      "xgboost (final), mean of 16 flows": 0.9997,
+      "proposed CNN-GRU, train only": 0.9663,
+      "proposed CNN-GRU (final)": 0.9552,
+      "Mezina UNet++-LSTM, train only": 0.9536,
+      "Mezina UNet++-LSTM (final)": 0.9624
+    },
+    "category": {
+      "xgboost (final), one flow": 0.8852,
+      "xgboost (final), mean of 16 flows": 0.9981,
+      "proposed CNN-GRU, train only": 0.7028,
+      "proposed CNN-GRU (final)": 0.7055
+    },
+    "attack_type": {
+      "xgboost (final), one flow": 0.8567,
+      "xgboost (final), mean of 16 flows": 0.9481,
+      "proposed CNN-GRU, train only": 0.6644,
+      "proposed CNN-GRU (final)": 0.6607,
+      "Mezina UNet++-LSTM, train only": 0.5615,
+      "Mezina UNet++-LSTM (final)": 0.5641
+    }
+  }
+}
