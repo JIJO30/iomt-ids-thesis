@@ -70,6 +70,13 @@
   "early_stopping_rounds": 30,
   "n_jobs": -1,
 
+  "decision_tree_grid": {
+    "_help": "Stage 14: the decision tree that checks the baseline choice is tuned with the same block-grouped CV, rows, folds, class weighting and tie rule as XGBoost in stage 5. null = no depth limit.",
+    "max_depth": [10, 16, 24, null],
+    "min_samples_leaf": [1, 5, 20],
+    "criterion": ["gini", "entropy"]
+  },
+
   "statistics": {
     "_help": "bootstrap = resamples of the official-test confusion matrix for 95% confidence intervals. shap_* = rows (stratified, official test) used for SHAP feature attributions. far_targets = benign false-alarm rates for which a binary decision threshold is chosen on VALIDATION rows and then checked on the official test.",
     "bootstrap": 1000,

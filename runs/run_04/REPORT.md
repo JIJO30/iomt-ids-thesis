@@ -3,7 +3,129 @@
 Dataset: CICIoMT2024 (WiFi and MQTT). Baseline model: XGBoost (class-weighted). Main protocol: `block_70_15_15` (whole blocks of consecutive rows, stratified), tuned by block-grouped cross-validation, headline numbers on the untouched OFFICIAL TEST files. All numbers are produced by the stage scripts; paths are relative to this folder.
 
 
-## 0. Headline results of the main models (official test, 95% confidence intervals)
+## 0. Final baseline model and the check of the baseline choice (stage 14)
+*Professor comment / purpose: one baseline model, tuned; the final model is refit on train + validation after tuning*
+
+XGBoost and a decision tree tuned by the same block-grouped CV, each trained on TRAIN only and on TRAIN + VALIDATION, for every split seed. Official test, mean and std over seeds:
+
+| task | model | macro_f1_mean | macro_f1_std | macro_f1_seed_ci95_low | macro_f1_seed_ci95_high | mcc_mean | benign_false_alarm_rate_mean | attack_detection_rate_mean | internal_test_macro_f1_mean | model_KB_mean |
+|---|---|---|---|---|---|---|---|---|---|---|
+| binary | xgboost, train only | 0.9761 | 0.0012 | 0.9730 | 0.9792 | 0.9528 | 0.0803 | 0.9998 | 0.9485 | 415.8236 |
+| binary | xgboost, train + validation | 0.9766 | 0.0017 | 0.9723 | 0.9808 | 0.9538 | 0.0791 | 0.9998 | 0.9604 | 432.6217 |
+| binary | decision_tree, train only | 0.9497 | 0.0044 | 0.9389 | 0.9606 | 0.9031 | 0.1709 | 0.9998 | 0.9200 | 160.5322 |
+| binary | decision_tree, train + validation | 0.9558 | 0.0114 | 0.9276 | 0.9841 | 0.9147 | 0.1517 | 0.9998 | 0.9304 | 193.4489 |
+| category | xgboost, train only | 0.8799 | 0.0074 | 0.8614 | 0.8984 | 0.9767 | 0.1166 | 0.9999 | 0.9365 | 533.8646 |
+| category | xgboost, train + validation | 0.8852 | 0.0048 | 0.8733 | 0.8971 | 0.9905 | 0.1050 | 0.9999 | 0.9446 | 538.9062 |
+| category | decision_tree, train only | 0.8867 | 0.0027 | 0.8800 | 0.8935 | 0.9915 | 0.1123 | 0.9998 | 0.9374 | 187.5710 |
+| category | decision_tree, train + validation | 0.8922 | 0.0006 | 0.8907 | 0.8937 | 0.9917 | 0.1177 | 0.9999 | 0.9423 | 197.7793 |
+| attack_type | xgboost, train only | 0.8436 | 0.0216 | 0.7901 | 0.8972 | 0.9894 | 0.1123 | 0.9999 | 0.9216 | 1202.9831 |
+| attack_type | xgboost, train + validation | 0.8567 | 0.0261 | 0.7919 | 0.9214 | 0.9824 | 0.1115 | 0.9999 | 0.9220 | 1246.3584 |
+| attack_type | decision_tree, train only | 0.8468 | 0.0312 | 0.7693 | 0.9242 | 0.9895 | 0.1553 | 0.9998 | 0.9063 | 681.4837 |
+| attack_type | decision_tree, train + validation | 0.8245 | 0.0333 | 0.7418 | 0.9073 | 0.9886 | 0.1438 | 0.9998 | 0.9122 | 780.6243 |
+
+**Bootstrap 95% intervals, seed 42:**
+
+| task | model | metric | value | ci95_low | ci95_high |
+|---|---|---|---|---|---|
+| binary | xgboost, train only | macro_f1 | 0.9762 | 0.9754 | 0.9770 |
+| binary | xgboost, train only | mcc | 0.9528 | 0.9513 | 0.9544 |
+| binary | xgboost, train only | benign_false_alarm_rate | 0.0756 | 0.0729 | 0.0781 |
+| binary | xgboost, train + validation | macro_f1 | 0.9785 | 0.9778 | 0.9793 |
+| binary | xgboost, train + validation | mcc | 0.9574 | 0.9560 | 0.9590 |
+| binary | xgboost, train + validation | benign_false_alarm_rate | 0.0675 | 0.0650 | 0.0700 |
+| binary | decision_tree, train only | macro_f1 | 0.9534 | 0.9523 | 0.9545 |
+| binary | decision_tree, train only | mcc | 0.9100 | 0.9079 | 0.9120 |
+| binary | decision_tree, train only | benign_false_alarm_rate | 0.1591 | 0.1557 | 0.1627 |
+| binary | decision_tree, train + validation | macro_f1 | 0.9647 | 0.9637 | 0.9657 |
+| binary | decision_tree, train + validation | mcc | 0.9310 | 0.9292 | 0.9329 |
+| binary | decision_tree, train + validation | benign_false_alarm_rate | 0.1200 | 0.1169 | 0.1232 |
+| category | xgboost, train only | macro_f1 | 0.8884 | 0.8859 | 0.8910 |
+| category | xgboost, train only | mcc | 0.9915 | 0.9913 | 0.9917 |
+| category | xgboost, train only | benign_false_alarm_rate | 0.1038 | 0.1004 | 0.1073 |
+| category | xgboost, train + validation | macro_f1 | 0.8901 | 0.8879 | 0.8926 |
+| category | xgboost, train + validation | mcc | 0.9916 | 0.9914 | 0.9918 |
+| category | xgboost, train + validation | benign_false_alarm_rate | 0.0991 | 0.0962 | 0.1020 |
+| category | decision_tree, train only | macro_f1 | 0.8843 | 0.8818 | 0.8867 |
+| category | decision_tree, train only | mcc | 0.9910 | 0.9908 | 0.9912 |
+| category | decision_tree, train only | benign_false_alarm_rate | 0.1182 | 0.1152 | 0.1215 |
+| category | decision_tree, train + validation | macro_f1 | 0.8915 | 0.8889 | 0.8941 |
+| category | decision_tree, train + validation | mcc | 0.9921 | 0.9919 | 0.9923 |
+| category | decision_tree, train + validation | benign_false_alarm_rate | 0.1119 | 0.1085 | 0.1149 |
+| attack_type | xgboost, train only | macro_f1 | 0.8475 | 0.8443 | 0.8507 |
+| attack_type | xgboost, train only | mcc | 0.9888 | 0.9887 | 0.9890 |
+| attack_type | xgboost, train only | benign_false_alarm_rate | 0.1120 | 0.1088 | 0.1151 |
+| attack_type | xgboost, train + validation | macro_f1 | 0.8802 | 0.8772 | 0.8832 |
+| attack_type | xgboost, train + validation | mcc | 0.9917 | 0.9915 | 0.9918 |
+| attack_type | xgboost, train + validation | benign_false_alarm_rate | 0.1067 | 0.1034 | 0.1099 |
+| attack_type | decision_tree, train only | macro_f1 | 0.8610 | 0.8581 | 0.8635 |
+| attack_type | decision_tree, train only | mcc | 0.9904 | 0.9903 | 0.9906 |
+| attack_type | decision_tree, train only | benign_false_alarm_rate | 0.1795 | 0.1757 | 0.1830 |
+| attack_type | decision_tree, train + validation | macro_f1 | 0.8626 | 0.8597 | 0.8654 |
+| attack_type | decision_tree, train + validation | mcc | 0.9917 | 0.9915 | 0.9918 |
+| attack_type | decision_tree, train + validation | benign_false_alarm_rate | 0.1414 | 0.1378 | 0.1449 |
+
+**McNemar tests, seed 42 (A vs B on the same official-test rows):**
+
+| task | model_A | model_B | only_A_correct | only_B_correct | accuracy_A_minus_B_pp | p_value |
+|---|---|---|---|---|---|---|
+| binary | xgboost, train + validation | xgboost, train only | 544 | 220 | 0.0201 | 0.0000 |
+| binary | xgboost, train + validation | decision_tree, train + validation | 2244 | 408 | 0.1137 | 0.0000 |
+| binary | xgboost, train only | decision_tree, train only | 3387 | 440 | 0.1826 | 0.0000 |
+| binary | decision_tree, train + validation | decision_tree, train only | 2200 | 765 | 0.0889 | 0.0000 |
+| category | xgboost, train + validation | xgboost, train only | 1627 | 1583 | 0.0027 | 0.4479 |
+| category | xgboost, train + validation | decision_tree, train + validation | 1970 | 2393 | -0.0262 | 0.0000 |
+| category | xgboost, train only | decision_tree, train only | 2425 | 1999 | 0.0264 | 0.0000 |
+| category | decision_tree, train + validation | decision_tree, train only | 1756 | 863 | 0.0553 | 0.0000 |
+| attack_type | xgboost, train + validation | xgboost, train only | 4929 | 949 | 0.2466 | 0.0000 |
+| attack_type | xgboost, train + validation | decision_tree, train + validation | 4637 | 4590 | 0.0029 | 0.6320 |
+| attack_type | xgboost, train only | decision_tree, train only | 5757 | 7974 | -0.1373 | 0.0000 |
+| attack_type | decision_tree, train + validation | decision_tree, train only | 3684 | 1968 | 0.1063 | 0.0000 |
+
+**Decision-tree settings chosen by CV:**
+
+| task | max_depth | min_samples_leaf | criterion | config | cv_macro_f1_mean | cv_macro_f1_std | tied_settings |
+|---|---|---|---|---|---|---|---|
+| binary | None | 1 | gini | 18 | 0.9470500013535629 | 0.014081600393397007 | 1 |
+| category | 16 | 1 | entropy | 7 | 0.9476865463750237 | 0.008527330892877185 | 3 |
+| attack_type | 16 | 1 | entropy | 7 | 0.9395734295692352 | 0.008947409417290882 | 4 |
+
+**Per-class F1 on the official test, seed 42:**
+
+| task | label | xgboost, train only | xgboost, train + validation | decision_tree, train only | decision_tree, train + validation |
+|---|---|---|---|---|---|
+| binary | Benign | 0.9534 | 0.9580 | 0.9088 | 0.9310 |
+| binary | Attack | 0.9989 | 0.9990 | 0.9980 | 0.9984 |
+| category | Benign | 0.9432 | 0.9459 | 0.9344 | 0.9379 |
+| category | Spoofing | 0.4116 | 0.4165 | 0.4284 | 0.4565 |
+| category | Recon | 0.9815 | 0.9839 | 0.9518 | 0.9595 |
+| category | MQTT | 0.9970 | 0.9978 | 0.9929 | 0.9961 |
+| category | DoS | 0.9979 | 0.9976 | 0.9991 | 0.9994 |
+| category | DDoS | 0.9991 | 0.9991 | 0.9994 | 0.9995 |
+| attack_type | Benign | 0.9381 | 0.9422 | 0.8981 | 0.9196 |
+| attack_type | ARP_Spoofing | 0.3643 | 0.4001 | 0.4056 | 0.4865 |
+| attack_type | MQTT-DDoS-Connect_Flood | 0.9998 | 0.9998 | 0.9989 | 0.9985 |
+| attack_type | MQTT-DDoS-Publish_Flood | 0.3866 | 0.8002 | 0.9287 | 0.9362 |
+| attack_type | MQTT-DoS-Connect_Flood | 0.9981 | 0.9992 | 0.9925 | 0.9963 |
+| attack_type | MQTT-DoS-Publish_Flood | 0.7301 | 0.8590 | 0.9415 | 0.9488 |
+| attack_type | MQTT-Malformed_Data | 0.8326 | 0.8517 | 0.7782 | 0.8101 |
+| attack_type | Recon-OS_Scan | 0.7954 | 0.7930 | 0.7440 | 0.6959 |
+| attack_type | Recon-Ping_Sweep | 0.4919 | 0.5270 | 0.3056 | 0.2836 |
+| attack_type | Recon-Port_Scan | 0.9487 | 0.9490 | 0.9209 | 0.9284 |
+| attack_type | Recon-VulScan | 0.6265 | 0.6120 | 0.4571 | 0.3970 |
+| attack_type | TCP_IP-DDoS-ICMP | 0.9991 | 0.9991 | 0.9989 | 0.9997 |
+| attack_type | TCP_IP-DDoS-SYN | 0.9970 | 0.9975 | 0.9960 | 0.9965 |
+| attack_type | TCP_IP-DDoS-TCP | 0.9995 | 0.9996 | 0.9989 | 0.9978 |
+| attack_type | TCP_IP-DDoS-UDP | 0.9992 | 0.9991 | 0.9989 | 0.9995 |
+| attack_type | TCP_IP-DoS-ICMP | 0.9980 | 0.9983 | 0.9981 | 0.9979 |
+| attack_type | TCP_IP-DoS-SYN | 0.9994 | 0.9992 | 0.9978 | 0.9987 |
+| attack_type | TCP_IP-DoS-TCP | 0.9991 | 0.9991 | 0.9997 | 0.9996 |
+| attack_type | TCP_IP-DoS-UDP | 0.9985 | 0.9982 | 0.9991 | 0.9991 |
+
+![Official-test macro-F1 per seed: XGBoost vs decision tree, train only vs train + validation](14_final_model/final_model_comparison.png)
+*Official-test macro-F1 per seed: XGBoost vs decision tree, train only vs train + validation*
+
+
+## 0b. Statistics of the stage-6 models trained on TRAIN only (official test, 95% confidence intervals)
 *Professor comment / purpose: confidence intervals and spread over split seeds*
 
 | task | metric | value | ci95_low | ci95_high | seed_mean | seed_std | seed_ci95_low | seed_ci95_high |

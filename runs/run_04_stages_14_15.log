@@ -1,0 +1,2458 @@
+﻿
+============================================================
+  STAGE 14: FINAL MODEL
+============================================================
+Professor comments answered in this stage:
+  - Hyperparameters and tuning (the final model is refit after tuning)
+  - Light weight; one baseline model (is XGBoost the right choice?)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\14_final_model
+
+B1. Decision-tree tuning: 70,081 rows of the block_two_way TRAIN part, 5 folds grouped by block, 24 settings
+python.exe : E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: 
+UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+At line:1 char:499
++ ... lyContinue; & 'E:\Thesis Work\XGBoost_Baseline\.venv\Scripts\python.e ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (E:\Thesis Work\... probabilities.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary: best mean CV macro-F1 0.9471
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category: best mean CV macro-F1 0.9481
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type: best mean CV macro-F1 0.9403
+  binary: 1 setting(s) within 0.002 of the best -> smallest chosen: {'max_depth': None, 'min_samples_leaf': 1, 'criterion': 'gini', 'config': 18, 'cv_macro_f1_mean': 0.9470500013535629, 'cv_macro_f1_std': 0.014081600393397007, 'tied_settings': 1}
+  category: 3 setting(s) within 0.002 of the best -> smallest chosen: {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy', 'config': 7, 'cv_macro_f1_mean': 0.9476865463750237, 'cv_macro_f1_std': 0.008527330892877185, 'tied_settings': 3}
+  attack_type: 4 setting(s) within 0.002 of the best -> smallest chosen: {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy', 'config': 7, 'cv_macro_f1_mean': 0.9395734295692352, 'cv_macro_f1_std': 0.008947409417290882, 'tied_settings': 4}
+
+binary, seed 42: 214,519 train + 49,412 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5}, 53 rounds; decision tree {'max_depth': None, 'min_samples_leaf': 1, 'criterion': 'gini'}
+  xgboost, train only                  official macro-F1 0.9762  MCC 0.9528  false alarms 0.0756  internal test macro-F1 0.9233  123 KB
+  xgboost, train + validation          official macro-F1 0.9785  MCC 0.9574  false alarms 0.0675  internal test macro-F1 0.9573  126 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.9534  MCC 0.9100  false alarms 0.1591  internal test macro-F1 0.9054  166 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.9647  MCC 0.9310  false alarms 0.1200  internal test macro-F1 0.9270  192 KB
+
+category, seed 42: 214,519 train + 49,412 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 55 rounds; decision tree {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy'}
+  xgboost, train only                  official macro-F1 0.8884  MCC 0.9915  false alarms 0.1038  internal test macro-F1 0.9197  876 KB
+  xgboost, train + validation          official macro-F1 0.8901  MCC 0.9916  false alarms 0.0991  internal test macro-F1 0.9408  876 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.8843  MCC 0.9910  false alarms 0.1182  internal test macro-F1 0.9175  185 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.8915  MCC 0.9921  false alarms 0.1119  internal test macro-F1 0.9324  198 KB
+
+attack_type, seed 42: 214,519 train + 49,412 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 44 rounds; decision tree {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy'}
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  xgboost, train only                  official macro-F1 0.8475  MCC 0.9888  false alarms 0.1120  internal test macro-F1 0.9228  1,596 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  xgboost, train + validation          official macro-F1 0.8802  MCC 0.9917  false alarms 0.1067  internal test macro-F1 0.9263  1,637 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.8610  MCC 0.9904  false alarms 0.1795  internal test macro-F1 0.8902  691 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.8626  MCC 0.9917  false alarms 0.1414  internal test macro-F1 0.9032  754 KB
+
+binary, seed 7: 214,654 train + 49,205 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5}, 320 rounds; decision tree {'max_depth': None, 'min_samples_leaf': 1, 'criterion': 'gini'}
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  xgboost, train only                  official macro-F1 0.9773  MCC 0.9552  false alarms 0.0767  internal test macro-F1 0.9745  679 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  xgboost, train + validation          official macro-F1 0.9757  MCC 0.9521  false alarms 0.0832  internal test macro-F1 0.9735  702 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.9449  MCC 0.8940  false alarms 0.1851  internal test macro-F1 0.9318  179 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.9430  MCC 0.8909  false alarms 0.1942  internal test macro-F1 0.9346  218 KB
+
+category, seed 7: 214,654 train + 49,205 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 23 rounds; decision tree {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy'}
+  xgboost, train only                  official macro-F1 0.8767  MCC 0.9904  false alarms 0.1377  internal test macro-F1 0.9538  375 KB
+  xgboost, train + validation          official macro-F1 0.8806  MCC 0.9916  false alarms 0.1089  internal test macro-F1 0.9547  380 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.8897  MCC 0.9917  false alarms 0.1081  internal test macro-F1 0.9567  184 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.8927  MCC 0.9915  false alarms 0.1170  internal test macro-F1 0.9551  188 KB
+
+attack_type, seed 7: 214,654 train + 49,205 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 26 rounds; decision tree {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy'}
+  xgboost, train only                  official macro-F1 0.8630  MCC 0.9912  false alarms 0.1120  internal test macro-F1 0.9375  973 KB
+  xgboost, train + validation          official macro-F1 0.8612  MCC 0.9911  false alarms 0.1106  internal test macro-F1 0.9411  1,018 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.8683  MCC 0.9907  false alarms 0.1568  internal test macro-F1 0.9294  656 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.8100  MCC 0.9866  false alarms 0.1615  internal test macro-F1 0.9353  800 KB
+
+binary, seed 2024: 214,634 train + 49,297 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5}, 215 rounds; decision tree {'max_depth': None, 'min_samples_leaf': 1, 'criterion': 'gini'}
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  xgboost, train only                  official macro-F1 0.9748  MCC 0.9505  false alarms 0.0886  internal test macro-F1 0.9475  446 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  xgboost, train + validation          official macro-F1 0.9755  MCC 0.9519  false alarms 0.0866  internal test macro-F1 0.9505  470 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.9509  MCC 0.9054  false alarms 0.1686  internal test macro-F1 0.9229  136 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.9598  MCC 0.9222  false alarms 0.1408  internal test macro-F1 0.9296  171 KB
+
+category, seed 2024: 214,634 train + 49,297 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 22 rounds; decision tree {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy'}
+  xgboost, train only                  official macro-F1 0.8745  MCC 0.9481  false alarms 0.1081  internal test macro-F1 0.9359  351 KB
+  xgboost, train + validation          official macro-F1 0.8848  MCC 0.9884  false alarms 0.1071  internal test macro-F1 0.9382  360 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.8862  MCC 0.9919  false alarms 0.1104  internal test macro-F1 0.9380  194 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.8924  MCC 0.9915  false alarms 0.1241  internal test macro-F1 0.9393  207 KB
+
+attack_type, seed 2024: 214,634 train + 49,297 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 28 rounds; decision tree {'max_depth': 16, 'min_samples_leaf': 1, 'criterion': 'entropy'}
+  xgboost, train only                  official macro-F1 0.8204  MCC 0.9880  false alarms 0.1127  internal test macro-F1 0.9046  1,040 KB
+  xgboost, train + validation          official macro-F1 0.8286  MCC 0.9643  false alarms 0.1172  internal test macro-F1 0.8986  1,085 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train only            official macro-F1 0.8110  MCC 0.9872  false alarms 0.1297  internal test macro-F1 0.8993  698 KB
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  decision_tree, train + validation    official macro-F1 0.8009  MCC 0.9876  false alarms 0.1284  internal test macro-F1 0.8981  789 KB
+
+--- Official test, mean and std over split seeds ---
+           task                              model  macro_f1_mean  macro_f1_std  mcc_mean  benign_false_alarm_rate_mean  internal_test_macro_f1_mean  model_KB_mean
+0        binary                xgboost, train only         0.9761        0.0012    0.9528                        0.0803                       0.9485       415.8236
+1        binary        xgboost, train + validation         0.9766        0.0017    0.9538                        0.0791                       0.9604       432.6217
+2        binary          decision_tree, train only         0.9497        0.0044    0.9031                        0.1709                       0.9200       160.5322
+3        binary  decision_tree, train + validation         0.9558        0.0114    0.9147                        0.1517                       0.9304       193.4489
+4      category                xgboost, train only         0.8799        0.0074    0.9767                        0.1166                       0.9365       533.8646
+5      category        xgboost, train + validation         0.8852        0.0048    0.9905                        0.1050                       0.9446       538.9062
+6      category          decision_tree, train only         0.8867        0.0027    0.9915                        0.1123                       0.9374       187.5710
+7      category  decision_tree, train + validation         0.8922        0.0006    0.9917                        0.1177                       0.9423       197.7793
+8   attack_type                xgboost, train only         0.8436        0.0216    0.9894                        0.1123                       0.9216      1202.9831
+9   attack_type        xgboost, train + validation         0.8567        0.0261    0.9824                        0.1115                       0.9220      1246.3584
+10  attack_type          decision_tree, train only         0.8468        0.0312    0.9895                        0.1553                       0.9063       681.4837
+11  attack_type  decision_tree, train + validation         0.8245        0.0333    0.9886                        0.1438                       0.9122       780.6243
+
+
+--- McNemar tests on the official test (seed 42) ---
+           task                            model_A                            model_B  only_A_correct  only_B_correct  accuracy_A_minus_B_pp  p_value
+0        binary        xgboost, train + validation                xgboost, train only             544             220                 0.0201   0.0000
+1        binary        xgboost, train + validation  decision_tree, train + validation            2244             408                 0.1137   0.0000
+2        binary                xgboost, train only          decision_tree, train only            3387             440                 0.1826   0.0000
+3        binary  decision_tree, train + validation          decision_tree, train only            2200             765                 0.0889   0.0000
+4      category        xgboost, train + validation                xgboost, train only            1627            1583                 0.0027   0.4479
+5      category        xgboost, train + validation  decision_tree, train + validation            1970            2393                -0.0262   0.0000
+6      category                xgboost, train only          decision_tree, train only            2425            1999                 0.0264   0.0000
+7      category  decision_tree, train + validation          decision_tree, train only            1756             863                 0.0553   0.0000
+8   attack_type        xgboost, train + validation                xgboost, train only            4929             949                 0.2466   0.0000
+9   attack_type        xgboost, train + validation  decision_tree, train + validation            4637            4590                 0.0029   0.6320
+10  attack_type                xgboost, train only          decision_tree, train only            5757            7974                -0.1373   0.0000
+11  attack_type  decision_tree, train + validation          decision_tree, train only            3684            1968                 0.1063   0.0000
+
+
+--- attack_type: per-class F1 on the official test (seed 42) ---
+model         task                    label  xgboost, train only  xgboost, train + validation  decision_tree, train only  decision_tree, train + validation
+8      attack_type                   Benign               0.9381                       0.9422                     0.8981                             0.9196
+9      attack_type             ARP_Spoofing               0.3643                       0.4001                     0.4056                             0.4865
+10     attack_type  MQTT-DDoS-Connect_Flood               0.9998                       0.9998                     0.9989                             0.9985
+11     attack_type  MQTT-DDoS-Publish_Flood               0.3866                       0.8002                     0.9287                             0.9362
+12     attack_type   MQTT-DoS-Connect_Flood               0.9981                       0.9992                     0.9925                             0.9963
+13     attack_type   MQTT-DoS-Publish_Flood               0.7301                       0.8590                     0.9415                             0.9488
+14     attack_type      MQTT-Malformed_Data               0.8326                       0.8517                     0.7782                             0.8101
+15     attack_type            Recon-OS_Scan               0.7954                       0.7930                     0.7440                             0.6959
+16     attack_type         Recon-Ping_Sweep               0.4919                       0.5270                     0.3056                             0.2836
+17     attack_type          Recon-Port_Scan               0.9487                       0.9490                     0.9209                             0.9284
+18     attack_type            Recon-VulScan               0.6265                       0.6120                     0.4571                             0.3970
+19     attack_type         TCP_IP-DDoS-ICMP               0.9991                       0.9991                     0.9989                             0.9997
+20     attack_type          TCP_IP-DDoS-SYN               0.9970                       0.9975                     0.9960                             0.9965
+21     attack_type          TCP_IP-DDoS-TCP               0.9995                       0.9996                     0.9989                             0.9978
+22     attack_type          TCP_IP-DDoS-UDP               0.9992                       0.9991                     0.9989                             0.9995
+23     attack_type          TCP_IP-DoS-ICMP               0.9980                       0.9983                     0.9981                             0.9979
+24     attack_type           TCP_IP-DoS-SYN               0.9994                       0.9992                     0.9978                             0.9987
+25     attack_type           TCP_IP-DoS-TCP               0.9991                       0.9991                     0.9997                             0.9996
+26     attack_type           TCP_IP-DoS-UDP               0.9985                       0.9982                     0.9991                             0.9991
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\14_final_model:
+   decision_tree_cv_folds.csv
+   decision_tree_cv_summary.csv
+   decision_tree_best_params.json
+   comparison_by_seed.csv
+   comparison_summary.csv
+   bootstrap_ci_first_seed.csv
+   mcnemar_first_seed.csv
+   per_class_first_seed.csv
+   per_class_f1_first_seed_wide.csv
+   final_model_comparison.png
+
+Stage 14 finished in 5.8 min.
+
+============================================================
+  STAGE 15: REPORT
+============================================================
+Professor comments answered in this stage:
+  - Everything in one place for the meeting
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\15_report
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\15_report:
+   E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\REPORT.md
+
+Stage 15 finished in 0.0 min.

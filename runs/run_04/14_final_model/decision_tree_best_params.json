@@ -1,0 +1,29 @@
+{
+  "binary": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "criterion": "gini",
+    "config": 18,
+    "cv_macro_f1_mean": 0.9470500013535629,
+    "cv_macro_f1_std": 0.014081600393397007,
+    "tied_settings": 1
+  },
+  "category": {
+    "max_depth": 16,
+    "min_samples_leaf": 1,
+    "criterion": "entropy",
+    "config": 7,
+    "cv_macro_f1_mean": 0.9476865463750237,
+    "cv_macro_f1_std": 0.008527330892877185,
+    "tied_settings": 3
+  },
+  "attack_type": {
+    "max_depth": 16,
+    "min_samples_leaf": 1,
+    "criterion": "entropy",
+    "config": 7,
+    "cv_macro_f1_mean": 0.9395734295692352,
+    "cv_macro_f1_std": 0.008947409417290882,
+    "tied_settings": 4
+  }
+}

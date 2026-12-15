@@ -1,0 +1,26 @@
+{
+  "stage": 14,
+  "name": "final_model",
+  "seconds": 347.0,
+  "finished": "2026-12-15 21:13:55",
+  "summary": {
+    "binary": {
+      "xgboost, train only": 0.9761,
+      "xgboost, train + validation": 0.9766,
+      "decision_tree, train only": 0.9497,
+      "decision_tree, train + validation": 0.9558
+    },
+    "category": {
+      "xgboost, train only": 0.8799,
+      "xgboost, train + validation": 0.8852,
+      "decision_tree, train only": 0.8867,
+      "decision_tree, train + validation": 0.8922
+    },
+    "attack_type": {
+      "xgboost, train only": 0.8436,
+      "xgboost, train + validation": 0.8567,
+      "decision_tree, train only": 0.8468,
+      "decision_tree, train + validation": 0.8245
+    }
+  }
+}

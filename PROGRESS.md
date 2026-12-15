@@ -11,13 +11,38 @@ This page is updated at the end of every working session. Newest entries come fi
 | # | Task (from the proposal) | Status | Where |
 |---|---|---|---|
 | 1 | Literature review and dataset study | In progress | [literature/](literature/), dataset study in stages 1 to 3 |
-| 2 | Pre-processing and baseline model, tuned | Baseline run done (run_04); final training choice open | [README](README.md), [run_04 report](runs/run_04/REPORT.md) |
+| 2 | Pre-processing and baseline model, tuned | Done: XGBoost confirmed, final model refit on train + validation (run_04) | [README](README.md), [run_04 report](runs/run_04/REPORT.md) |
 | 3 | Proposed hybrid deep-learning model: design, training, first evaluation | Not started | |
 | 4 | Edge deployment on a real device | Not started (latency on a PC is measured in stage 11) | `edge/` |
 | 5 | Analysis and comparison | Not started | |
 | 6 | Thesis writing | Not started | |
 
 ## Updates
+
+### 2026-12-15 (later): final model, and a check of the baseline choice
+- **New stage 14 (final model).** XGBoost is refit on the training + validation blocks with the number
+  of rounds early stopping chose. A decision tree is tuned with the same block-grouped CV (same rows,
+  folds, class weighting and tie rule) and both are trained for 3 seeds. The report is now stage 15.
+- **Official test, mean ± std over 3 seeds (macro-F1):**
+
+  | Task | XGBoost, train only | XGBoost, train + validation (final) | Decision tree, train + validation |
+  |---|---|---|---|
+  | Binary | 0.976 ± 0.001 | **0.977 ± 0.002** | 0.956 ± 0.011 |
+  | 6 categories | 0.880 ± 0.007 | **0.885 ± 0.005** | 0.892 ± 0.001 |
+  | 19 classes | 0.844 ± 0.022 | **0.857 ± 0.026** | 0.825 ± 0.033 |
+
+  Final model, seed 42, with bootstrap 95% intervals: 19 classes 0.880 [0.877, 0.883]; binary 0.979
+  [0.978, 0.979] with 6.8% benign false alarms.
+- **The final model is refit on train + validation.** On average it gains 0.05 points (binary),
+  0.5 (6 categories) and 1.3 (19 classes), never loses more than 0.2 points on any seed, and keeps about
+  the same size and speed (same number of rounds).
+- **XGBoost stays the baseline.** Tuned and over 3 seeds, the decision tree is worse on binary (15%
+  benign false alarms against 8%) and 3 points lower on 19 classes; it is ahead only on 6 categories
+  (by 0.7 points). The earlier one-seed result (0.866 against 0.848) came from seed 42, where the
+  train-only XGBoost happened to be weak. The tree does separate the MQTT DoS and DDoS publish floods
+  better (F1 0.94 to 0.95 against 0.80 to 0.86), but it is worse on the Recon classes and on benign traffic.
+- **On 19 classes the seed matters:** the same final model scores 0.83 to 0.88 depending on which blocks
+  are drawn for training. The thesis should report the 3-seed mean ± std, not one seed.
 
 ### 2026-12-15
 - **One baseline: XGBoost with class weighting.** It was the strongest classical model on the official
@@ -61,7 +86,8 @@ This page is updated at the end of every working session. Newest entries come fi
   to 0.949 (McNemar p < 0.001). Removing the 5 correlated features changes almost nothing (0.841).
 - **Edge (this PC, one thread, one row at a time):** 0.14 ms (binary) to 0.22 ms (19 classes), 5 to 12 MB of
   model memory. A decision tree scored 0.866 on 19 classes in this one-seed check, above XGBoost's 0.848;
-  this needs a multi-seed comparison before the baseline choice is final.
+  this needs a multi-seed comparison before the baseline choice is final (done the same day, see above:
+  XGBoost confirmed).
 - This repository created.
 
 ### 2026-11-10 to 2026-11-11: run_02 and run_03
@@ -85,7 +111,7 @@ This page is updated at the end of every working session. Newest entries come fi
 
 | Run | Date | Split protocol | Official test macro-F1, 19 classes | Official test macro-F1, binary | Report |
 |---|---|---|---|---|---|
-| run_04 | 2026-12-15 | **block** 70/15/15 (main), block 70/20/10, block 2-way, random 70/15/15; 3 seeds | 0.844 (block); 0.901 (random) | 0.976 (block); 0.978 (random) | [REPORT](runs/run_04/REPORT.md) |
+| run_04 | 2026-12-15 | **block** 70/15/15 (main), block 70/20/10, block 2-way, random 70/15/15; 3 seeds | 0.857 (final model); 0.844 (block, train only); 0.901 (random) | 0.977 (final model); 0.976 (block, train only); 0.978 (random) | [REPORT](runs/run_04/REPORT.md) |
 | run_03 | 2026-11-11 | random 70/15/15, 70/20/10, 2-way; 3 seeds | 0.914 | 0.981 | [results](runs/run_03/07_evaluate/) |
 | run_02 | 2026-11-10 | random 70/15/15, 70/20/10, 2-way; 3 seeds | 0.899 | 0.985 | [REPORT](runs/run_02/REPORT.md) |
 | run_01 | 2026-11-07 | random 70/15/15, 70/20/10, 2-way; 1 seed | 0.881 | 0.971 | [REPORT](runs/run_01/REPORT.md) |
@@ -97,11 +123,11 @@ Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the arc
 | Comment | Where (stage, run_04 report section) | Status |
 |---|---|---|
 | Works on multiple datasets; general purpose | `config/datasets/`; planned after CICIoMT2024 is finished | Planned |
-| Lightweight | 5 (smallest model among ties), 11 | Done |
+| Lightweight | 5 (smallest model among ties), 11, 14 | Done |
 | Edge deployable (main goal) | 11 (PC); real device in task 4 | Partly |
 | Reduce features only when strongly correlated | 4 | Done |
 | Confusion matrix | 7 | Done |
-| Hyperparameters and tuning | 5 | Done |
+| Hyperparameters and tuning | 5, 14 | Done |
 | Data split and its effects; 70/15/15 vs 70/20/10 | 3, 7 | Done |
 | Stratification | 3 | Done |
 | Loss function; loss vs rounds | 6 | Done |
@@ -115,9 +141,7 @@ Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the arc
 | Per-class comparison only on the exact same class | 13 | In progress |
 
 ## Next steps
-- Decide how the final baseline model is trained: on the 70% training blocks only, or refit on all
-  training and validation blocks after tuning (the 2-way variant, trained on 85% of the blocks, scored 2.6 points higher on 19 classes).
-- Compare XGBoost with a decision tree over 3 seeds under the block protocol.
 - Fill the per-class results of the remaining papers in `literature/` (task 1).
-- Select, build and train the proposed hybrid model (task 3).
+- Select, build and train the proposed hybrid model (task 3). The baseline is weakest on the MQTT DoS vs
+  DDoS publish floods, the Recon classes and benign traffic taken for ARP spoofing.
 - External datasets once CICIoMT2024 is complete.

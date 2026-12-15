@@ -1,6 +1,6 @@
-"""STAGE 14 - COLLECT EVERYTHING INTO ONE REPORT (runs/<run>/REPORT.md).
+"""STAGE 15 - COLLECT EVERYTHING INTO ONE REPORT (runs/<run>/REPORT.md).
 
-No computation: it only reads the files of stages 1-13 that exist and lays out, for every
+No computation: it only reads the files of stages 1-14 that exist and lays out, for every
 professor comment, the table or figure that answers it. Open REPORT.md in VS Code (Ctrl+Shift+V)
 or any Markdown viewer; figure links are relative, so keep the run folder together.
 """
@@ -26,7 +26,7 @@ def md_table(df, digits=4, max_rows=40):
 
 
 def main():
-    st = Stage(14, 'report', ['Everything in one place for the meeting'])
+    st = Stage(15, 'report', ['Everything in one place for the meeting'])
     run, s = st.run_dir, st.settings
     seed, main_split = s['split_seeds'][0], s['main_split']
     tasks = task_list(s)
@@ -54,7 +54,27 @@ def main():
         if (run / path).exists():
             out.extend([f'![{caption}]({path.replace(" ", "%20")})', f'*{caption}*', ''])
 
-    section('0. Headline results of the main models (official test, 95% confidence intervals)',
+    section('0. Final baseline model and the check of the baseline choice (stage 14)',
+            'one baseline model, tuned; the final model is refit on train + validation after tuning')
+    out.append('XGBoost and a decision tree tuned by the same block-grouped CV, each trained on TRAIN only and on '
+               'TRAIN + VALIDATION, for every split seed. Official test, mean and std over seeds:\n')
+    table('14_final_model/comparison_summary.csv',
+          ['task', 'model', 'macro_f1_mean', 'macro_f1_std', 'macro_f1_seed_ci95_low', 'macro_f1_seed_ci95_high', 'mcc_mean',
+           'benign_false_alarm_rate_mean', 'attack_detection_rate_mean', 'internal_test_macro_f1_mean', 'model_KB_mean'])
+    out.append(f'**Bootstrap 95% intervals, seed {seed}:**\n')
+    table('14_final_model/bootstrap_ci_first_seed.csv', query="metric in ['macro_f1', 'mcc', 'benign_false_alarm_rate']", max_rows=40)
+    out.append(f'**McNemar tests, seed {seed} (A vs B on the same official-test rows):**\n')
+    table('14_final_model/mcnemar_first_seed.csv', ['task', 'model_A', 'model_B', 'only_A_correct', 'only_B_correct',
+                                                    'accuracy_A_minus_B_pp', 'p_value'])
+    p = run / '14_final_model/decision_tree_best_params.json'
+    if p.exists():
+        out.extend(['**Decision-tree settings chosen by CV:**\n',
+                    md_table(pd.DataFrame(read_json(p)).T.reset_index().rename(columns={'index': 'task'})), ''])
+    out.append(f'**Per-class F1 on the official test, seed {seed}:**\n')
+    table('14_final_model/per_class_f1_first_seed_wide.csv', max_rows=40)
+    figure('14_final_model/final_model_comparison.png', 'Official-test macro-F1 per seed: XGBoost vs decision tree, train only vs train + validation')
+
+    section('0b. Statistics of the stage-6 models trained on TRAIN only (official test, 95% confidence intervals)',
             'confidence intervals and spread over split seeds')
     table('08_statistics/headline_results_with_ci.csv',
           ['task', 'metric', 'value', 'ci95_low', 'ci95_high', 'seed_mean', 'seed_std', 'seed_ci95_low', 'seed_ci95_high'], max_rows=30)

@@ -1,0 +1,13 @@
+task,model_A,model_B,only_A_correct,only_B_correct,statistic,p_value,test,accuracy_A_minus_B_pp
+binary,"xgboost, train + validation","xgboost, train only",544,220,136.5562827225131,1.5077873006815693e-31,chi-square (continuity corrected),0.020072086047306925
+binary,"xgboost, train + validation","decision_tree, train + validation",2244,408,1269.6926847662141,4.359995321728041e-278,chi-square (continuity corrected),0.11374182093469853
+binary,"xgboost, train only","decision_tree, train only",3387,440,2267.811863078129,0.0,chi-square (continuity corrected),0.18256925179440664
+binary,"decision_tree, train + validation","decision_tree, train only",2200,765,693.5433389544688,7.581528456701764e-153,chi-square (continuity corrected),0.08889951690701503
+category,"xgboost, train + validation","xgboost, train only",1627,1583,0.57601246105919,0.44787956722638456,chi-square (continuity corrected),0.0027258388459294736
+category,"xgboost, train + validation","decision_tree, train + validation",1970,2393,40.81686912674765,1.6718368529803246e-10,chi-square (continuity corrected),-0.02620522345063714
+category,"xgboost, train only","decision_tree, train only",2425,1999,40.82843580470163,1.6619708240513067e-10,chi-square (continuity corrected),0.026391076099230304
+category,"decision_tree, train + validation","decision_tree, train only",1756,863,303.8045055364643,4.885565584372388e-68,chi-square (continuity corrected),0.055322138395796916
+attack_type,"xgboost, train + validation","xgboost, train only",4929,949,2693.508166042872,0.0,chi-square (continuity corrected),0.24656451379089228
+attack_type,"xgboost, train + validation","decision_tree, train + validation",4637,4590,0.22932697518153247,0.6320233158608506,chi-square (continuity corrected),0.002911691494522639
+attack_type,"xgboost, train only","decision_tree, train only",5757,7974,357.63280168960745,9.226547963170485e-80,chi-square (continuity corrected),-0.13734510730513128
+attack_type,"decision_tree, train + validation","decision_tree, train only",3684,1968,520.3865888181175,3.486859387542998e-115,chi-square (continuity corrected),0.10630771499123837

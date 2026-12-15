@@ -69,10 +69,11 @@ Since run_04 (Dec 2026) the pipeline is the **XGBoost baseline** of the thesis, 
 | 11 | edge | size, RAM, 1-thread latency, latency by batch size and threads, throughput, complexity, light models (selection evidence only), edge bundle | lightweight, edge deployable |
 | 12 | paper_reproduction | CICIoMT2024 paper protocol (LR, AdaBoost, RF, DNN) and Mezina & Nurmi 2025 protocol (resampling, QuantileTransformer, their tuned RF/DT/MLP/k-NN/LR), next to the published numbers | regenerate the authors' results |
 | 13 | literature | papers on CICIoMT2024 and their other datasets; per-class comparison, exact same label only | which papers use this dataset; exact attack classes; papers testing other datasets |
-| 14 | report | `runs/<run>/REPORT.md` with all tables and figures | everything for the meeting |
+| 14 | final_model | XGBoost refit on train + validation after tuning (the final baseline model); a decision tree tuned by the same block-grouped CV, both over 3 seeds, with McNemar tests and per-class F1 | one baseline, tuned; is XGBoost the right choice |
+| 15 | report | `runs/<run>/REPORT.md` with all tables and figures | everything for the meeting |
 
 A quick test of all stages on a small pool: point the environment variable `IOMT_SETTINGS` to a copy of
-`settings.json` with smaller numbers (and a `run_name` of its own), then `python run.py 3-14`.
+`settings.json` with smaller numbers (and a `run_name` of its own), then `python run.py 3-15`.
 
 ## 3. Where the code is
 

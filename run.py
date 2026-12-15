@@ -30,7 +30,8 @@ STAGES = [
     (11, 'edge', 's11_edge', 'Model size, latency, threads / batch sizes, edge bundle'),
     (12, 'paper_reproduction', 's12_paper_reproduction', 'Repeat published protocols (Dadkhah 2024, Mezina 2025)'),
     (13, 'literature', 's13_literature', 'Exact-class comparison with papers'),
-    (14, 'report', 's14_report', 'Write REPORT.md with everything'),
+    (14, 'final_model', 's14_final_model', 'Refit on train + validation; tuned decision tree vs XGBoost, 3 seeds'),
+    (15, 'report', 's15_report', 'Write REPORT.md with everything'),
 ]
 
 
