@@ -1,0 +1,13 @@
+{
+  "stage": 9,
+  "name": "sanity",
+  "seconds": 65.0,
+  "finished": "2026-12-15 20:45:30",
+  "summary": {
+    "leakage_group": [
+      "IAT",
+      "Number",
+      "Weight"
+    ]
+  }
+}

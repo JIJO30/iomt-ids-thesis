@@ -1,0 +1,6 @@
+dropped_feature,kept_partner,pearson_r
+Rate,Srate,1.0
+IPv,LLC,1.0
+ARP,LLC,-0.9999999999999736
+Magnitue,AVG,0.9827393283871119
+Tot size,AVG,0.9739572025988319

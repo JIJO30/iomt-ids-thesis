@@ -11,7 +11,7 @@ This page is updated at the end of every working session. Newest entries come fi
 | # | Task (from the proposal) | Status | Where |
 |---|---|---|---|
 | 1 | Literature review and dataset study | In progress | [literature/](literature/), dataset study in stages 1 to 3 |
-| 2 | Pre-processing and baseline model, tuned | In progress: run_04 running | [README](README.md), [run_04 report](runs/run_04/REPORT.md) |
+| 2 | Pre-processing and baseline model, tuned | Baseline run done (run_04); final training choice open | [README](README.md), [run_04 report](runs/run_04/REPORT.md) |
 | 3 | Proposed hybrid deep-learning model: design, training, first evaluation | Not started | |
 | 4 | Edge deployment on a real device | Not started (latency on a PC is measured in stage 11) | `edge/` |
 | 5 | Analysis and comparison | Not started | |
@@ -37,7 +37,31 @@ This page is updated at the end of every working session. Newest entries come fi
 - **Tuning (block-grouped 5-fold CV):** depth 6 and learning rate 0.3 for all three tasks; settings
   within 0.2 points of the best CV macro-F1 count as a tie and the smallest model wins. The 19-class
   model is about 1.9 MB, against 12.5 MB in run_03.
-- run_04 launched; results will be added here when it finishes.
+- **run_04 results (official test, main model, 95% bootstrap interval; 3-seed mean and std).**
+  The 19-class model (1.6 MB, 836 trees) is 7 times smaller than in run_03; the binary model is 123 KB.
+
+  | Task | Macro-F1 | 3 seeds | MCC | Benign false alarms | Attacks detected |
+  |---|---|---|---|---|---|
+  | Binary | 0.976 [0.975, 0.977] | 0.976 ± 0.001 | 0.953 | 7.6% | 99.96% |
+  | 6 categories | 0.888 [0.886, 0.891] | 0.880 ± 0.007 | 0.992 | 10.4% | 99.99% |
+  | 19 classes | 0.848 [0.844, 0.851] | 0.844 ± 0.022 | 0.989 | 11.2% | 99.99% |
+
+- **Why the 19-class score is lower than run_03 (0.914).** With the same tuned settings, a random split
+  gives 0.901 and the block split 0.844: block training covers fewer stretches of the capture. Most of
+  the gap is one pair of classes: 75% of MQTT-DDoS-Publish_Flood rows are predicted as
+  MQTT-DoS-Publish_Flood (recall 0.24). With more training blocks (block 2-way, 85% of the pool)
+  that recall rises to 0.93 and the 19-class score to 0.870. The rest of the gap comes from the smaller
+  model and the different pool. The other weak spot is benign traffic labelled ARP_Spoofing (9% of
+  benign rows), which is most of the 19-class false alarms.
+- **Internal test still overstates the official test** by 5 to 9 points on the multi-class tasks, even with
+  blocks: the official test is a separate capture, so the gap is a distribution shift, not neighbour leakage.
+- **Binary threshold chosen on validation:** a threshold set for at most 1% validation false alarms gives
+  2.0% false alarms on the official test (down from 7.6%) while still detecting 99.83% of attacks.
+- **Leakage check:** without IAT, Number and Weight the 19-class score falls to 0.651 and the binary
+  to 0.949 (McNemar p < 0.001). Removing the 5 correlated features changes almost nothing (0.841).
+- **Edge (this PC, one thread, one row at a time):** 0.14 ms (binary) to 0.22 ms (19 classes), 5 to 12 MB of
+  model memory. A decision tree scored 0.866 on 19 classes in this one-seed check, above XGBoost's 0.848;
+  this needs a multi-seed comparison before the baseline choice is final.
 - This repository created.
 
 ### 2026-11-10 to 2026-11-11: run_02 and run_03
@@ -61,7 +85,7 @@ This page is updated at the end of every working session. Newest entries come fi
 
 | Run | Date | Split protocol | Official test macro-F1, 19 classes | Official test macro-F1, binary | Report |
 |---|---|---|---|---|---|
-| run_04 | 2026-12-15 | **block** 70/15/15 (main), block 70/20/10, block 2-way, random 70/15/15; 3 seeds | running | running | [REPORT](runs/run_04/REPORT.md) |
+| run_04 | 2026-12-15 | **block** 70/15/15 (main), block 70/20/10, block 2-way, random 70/15/15; 3 seeds | 0.844 (block); 0.901 (random) | 0.976 (block); 0.978 (random) | [REPORT](runs/run_04/REPORT.md) |
 | run_03 | 2026-11-11 | random 70/15/15, 70/20/10, 2-way; 3 seeds | 0.914 | 0.981 | [results](runs/run_03/07_evaluate/) |
 | run_02 | 2026-11-10 | random 70/15/15, 70/20/10, 2-way; 3 seeds | 0.899 | 0.985 | [REPORT](runs/run_02/REPORT.md) |
 | run_01 | 2026-11-07 | random 70/15/15, 70/20/10, 2-way; 1 seed | 0.881 | 0.971 | [REPORT](runs/run_01/REPORT.md) |
@@ -91,7 +115,9 @@ Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the arc
 | Per-class comparison only on the exact same class | 13 | In progress |
 
 ## Next steps
-- Review the run_04 results and add the headline numbers above.
+- Decide how the final baseline model is trained: on the 70% training blocks only, or refit on all
+  training and validation blocks after tuning (the 2-way variant, trained on 85% of the blocks, scored 2.6 points higher on 19 classes).
+- Compare XGBoost with a decision tree over 3 seeds under the block protocol.
 - Fill the per-class results of the remaining papers in `literature/` (task 1).
 - Select, build and train the proposed hybrid model (task 3).
 - External datasets once CICIoMT2024 is complete.

@@ -1,0 +1,10 @@
+{
+  "suspects": [
+    "IAT"
+  ],
+  "removed_group": [
+    "IAT",
+    "Number",
+    "Weight"
+  ]
+}

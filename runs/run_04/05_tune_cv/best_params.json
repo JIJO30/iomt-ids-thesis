@@ -1,0 +1,29 @@
+{
+  "binary": {
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "min_child_weight": 5,
+    "cv_macro_f1_mean": 0.9447886300304594,
+    "cv_macro_f1_std": 0.02181805280726237,
+    "cv_rounds_median": 30,
+    "config": 7
+  },
+  "category": {
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "min_child_weight": 1,
+    "cv_macro_f1_mean": 0.9533834880663914,
+    "cv_macro_f1_std": 0.005350049048152283,
+    "cv_rounds_median": 52,
+    "config": 6
+  },
+  "attack_type": {
+    "max_depth": 6,
+    "learning_rate": 0.3,
+    "min_child_weight": 1,
+    "cv_macro_f1_mean": 0.9518455409435166,
+    "cv_macro_f1_std": 0.00764615008100534,
+    "cv_rounds_median": 38,
+    "config": 6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "stage": 1,
+  "name": "inspect",
+  "seconds": 5.9,
+  "finished": "2026-12-15 20:19:14",
+  "summary": {
+    "train_rows": 7160831,
+    "test_rows": 1614182,
+    "classes": 19,
+    "features": 45,
+    "imbalance_ratio": 2210.7513513513513
+  }
+}

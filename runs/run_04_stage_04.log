@@ -1,0 +1,60 @@
+﻿
+============================================================
+  STAGE 4: FEATURES
+============================================================
+Professor comments answered in this stage:
+  - Feature reduction should be done only when the features are strongly correlated
+  - Feature reduction is a complicated task (every proposal is tested on validation data)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\04_features
+
+Threshold |r| >= 0.95 (computed on 214,519 training rows)
+
+--- Proposed removals (strongly correlated with a kept partner) ---
+  dropped_feature kept_partner  pearson_r
+0            Rate        Srate     1.0000
+1             IPv          LLC     1.0000
+2             ARP          LLC    -1.0000
+3             Std       Radius     1.0000
+4          Weight       Number     0.9999
+5             IAT       Number     0.9989
+6        Magnitue          AVG     0.9827
+7        Tot size          AVG     0.9740
+8      Covariance       Radius     0.9723
+
+Validation macro-F1 with all 45 features: binary 0.9556, attack_type 0.9405
+  Rate        r=+1.0000 with Srate    -> binary +0.47 pp, attack_type +0.32 pp  => removed
+  IPv         r=+1.0000 with LLC      -> binary +0.64 pp, attack_type -0.08 pp  => removed
+  ARP         r=-1.0000 with LLC      -> binary +0.35 pp, attack_type +0.14 pp  => removed
+  Std         r=+1.0000 with Radius   -> binary -0.36 pp, attack_type +0.34 pp  => KEPT (removal loses information)
+  Weight      r=+0.9999 with Number   -> binary -0.21 pp, attack_type +0.37 pp  => KEPT (removal loses information)
+  IAT         r=+0.9989 with Number   -> binary -4.38 pp, attack_type -13.93 pp  => KEPT (removal loses information)
+  Magnitue    r=+0.9827 with AVG      -> binary +0.25 pp, attack_type +0.52 pp  => removed
+  Tot size    r=+0.9740 with AVG      -> binary +0.46 pp, attack_type +0.00 pp  => removed
+  Covariance  r=+0.9723 with Radius   -> binary -0.34 pp, attack_type +0.09 pp  => KEPT (removal loses information)
+
+--- Decision for every strongly correlated feature ---
+      feature kept_partner  pearson_r  binary_macro_f1_change_pp  attack_type_macro_f1_change_pp                          decision
+0        Rate        Srate     1.0000                     0.4692                          0.3188                           removed
+1         IPv          LLC     1.0000                     0.6363                         -0.0784                           removed
+2         ARP          LLC    -1.0000                     0.3535                          0.1410                           removed
+3         Std       Radius     1.0000                    -0.3619                          0.3411  KEPT (removal loses information)
+4      Weight       Number     0.9999                    -0.2052                          0.3732  KEPT (removal loses information)
+5         IAT       Number     0.9989                    -4.3789                        -13.9318  KEPT (removal loses information)
+6    Magnitue          AVG     0.9827                     0.2545                          0.5169                           removed
+7    Tot size          AVG     0.9740                     0.4594                          0.0017                           removed
+8  Covariance       Radius     0.9723                    -0.3412                          0.0918  KEPT (removal loses information)
+
+Kept 40 of 45 features.
+Constant on training rows (reported only, NOT removed by the correlation rule): ['Drate']
+Leakage-check feature set: without ['IAT', 'Number', 'Weight'] (suspects ['IAT'] and features with |r| >= 0.95 to them)
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\04_features:
+   correlation_matrix_train.csv
+   reduction_decisions.csv
+   removed_features.csv
+   feature_sets.json
+   leakage_group.json
+   reduction_details.json
+   correlation_heatmap.png
+
+Stage 4 finished in 0.8 min.

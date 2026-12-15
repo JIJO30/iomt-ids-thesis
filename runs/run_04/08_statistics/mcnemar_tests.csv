@@ -1,0 +1,16 @@
+task,model_A_main,model_B,only_A_correct,only_B_correct,statistic,p_value,test,accuracy_A_minus_B_pp
+binary,binary__block_70_15_15__seed42__all,binary__block_70_15_15__seed42__correlation_reduced,260,277,0.4767225325884544,0.48991063726130935,chi-square (continuity corrected),-0.0010531650086575972
+binary,binary__block_70_15_15__seed42__all,binary__block_70_15_15__seed42__without_leakage_suspects,4313,472,3081.6300940438873,0.0,chi-square (continuity corrected),0.23795334107306054
+binary,binary__block_70_15_15__seed42__all,binary__block_70_20_10__seed42__all,687,359,102.22657743785851,4.9521040418773365e-24,chi-square (continuity corrected),0.020319889578745975
+binary,binary__block_70_15_15__seed42__all,binary__block_two_way__seed42__all,389,692,84.37002775208141,4.1032125534602886e-20,chi-square (continuity corrected),-0.018771117507199175
+binary,binary__block_70_15_15__seed42__all,binary__random_70_15_15__seed42__all,437,736,75.70673486786019,3.2908326650301406e-18,chi-square (continuity corrected),-0.018523313975749023
+category,category__block_70_15_15__seed42__all,category__block_70_15_15__seed42__correlation_reduced,412,270,29.151026392961878,6.695026676588805e-08,chi-square (continuity corrected),0.0087970253664027
+category,category__block_70_15_15__seed42__all,category__block_70_15_15__seed42__without_leakage_suspects,414119,857,411553.08769904764,0.0,chi-square (continuity corrected),25.601945753328927
+category,category__block_70_15_15__seed42__all,category__block_70_20_10__seed42__all,223,396,47.793214862681744,4.736283578869324e-12,chi-square (continuity corrected),-0.010717502735135831
+category,category__block_70_15_15__seed42__all,category__block_two_way__seed42__all,629,1624,438.54238792720815,2.2473978633233868e-97,chi-square (continuity corrected),-0.061641128447720295
+category,category__block_70_15_15__seed42__all,category__random_70_15_15__seed42__all,662,2528,1090.3526645768025,4.127493447430091e-239,chi-square (continuity corrected),-0.11560034742055247
+attack_type,attack_type__block_70_15_15__seed42__all,attack_type__block_70_15_15__seed42__correlation_reduced,1477,778,216.0549889135255,6.560331869544284e-49,chi-square (continuity corrected),0.043303667120553335
+attack_type,attack_type__block_70_15_15__seed42__all,attack_type__block_70_15_15__seed42__without_leakage_suspects,424521,969,421620.8362147171,0.0,chi-square (continuity corrected),26.239420337979237
+attack_type,attack_type__block_70_15_15__seed42__all,attack_type__block_70_20_10__seed42__all,885,608,51.022103148024115,9.1331716833321e-13,chi-square (continuity corrected),0.017160394552784286
+attack_type,attack_type__block_70_15_15__seed42__all,attack_type__block_two_way__seed42__all,1087,7129,4441.782010710808,0.0,chi-square (continuity corrected),-0.3743072342524023
+attack_type,attack_type__block_70_15_15__seed42__all,attack_type__random_70_15_15__seed42__all,1434,5974,2781.1178455723543,0.0,chi-square (continuity corrected),-0.281257008193625

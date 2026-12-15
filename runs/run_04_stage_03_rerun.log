@@ -1,0 +1,164 @@
+﻿
+============================================================
+  STAGE 3: SPLIT
+============================================================
+Professor comments answered in this stage:
+  - What is the data split and what are its effects
+  - 70/15/15 or 70/20/10 train/test/validation
+  - Stratification
+  - Cross validation can be done if only 2 split is followed
+  - "Too good to be true": neighbouring (time-ordered) rows are kept out of the test
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\03_split
+
+--- Blocks of consecutive rows per class (de-duplicated official train) ---
+                      label     rows  block_rows  gap_rows  blocks  rows_lost_to_gaps
+0              ARP_Spoofing    16010         320        16      51               1610
+1                    Benign   192732         400        20     482              19280
+2   MQTT-DDoS-Connect_Flood   173036         400        20     433              17320
+3   MQTT-DDoS-Publish_Flood    27623         400        20      70               2783
+4    MQTT-DoS-Connect_Flood    12773         255        12      51               1223
+5    MQTT-DoS-Publish_Flood    44376         400        20     111               4440
+6       MQTT-Malformed_Data     5130         102         5      51                510
+7             Recon-OS_Scan    14214         284        14      51               1414
+8          Recon-Ping_Sweep      689          13         0      53                  0
+9           Recon-Port_Scan    73885         400        20     185               7400
+10            Recon-VulScan     2032          40         2      51                204
+11         TCP_IP-DDoS-ICMP   210258         400        20     526              21040
+12          TCP_IP-DDoS-SYN   577649         400        20    1445              57800
+13          TCP_IP-DDoS-TCP   248267         400        20     621              24840
+14          TCP_IP-DDoS-UDP  1635956         400        20    4090             163600
+15          TCP_IP-DoS-ICMP   145313         400        20     364              14560
+16           TCP_IP-DoS-SYN   347035         400        20     868              34720
+17           TCP_IP-DoS-TCP   221181         400        20     553              22120
+18           TCP_IP-DoS-UDP   566921         400        20    1418              56720
+
+
+Experiment pool: 307,852 of 4,515,080 unique official-train rows in 1,033 whole blocks (cap 20000 rows per class)
+
+--- Split block_70_15_15 (seed 42): rows per class ---
+part                     test  train  validation  total
+label                                                  
+ARP_Spoofing             2016  10080        2304  14400
+Benign                   2880  14040        3240  20160
+MQTT-DDoS-Connect_Flood  2880  14040        3240  20160
+MQTT-DDoS-Publish_Flood  2880  14040        3240  20160
+MQTT-DoS-Connect_Flood   1617   8085        1848  11550
+MQTT-DoS-Publish_Flood   2880  14040        3240  20160
+MQTT-Malformed_Data       664   3220         736   4620
+Recon-OS_Scan            1792   8960        2048  12800
+Recon-Ping_Sweep          104    481         104    689
+Recon-Port_Scan          2880  13925        3240  20045
+Recon-VulScan             288   1288         252   1828
+TCP_IP-DDoS-ICMP         2880  14040        3240  20160
+TCP_IP-DDoS-SYN          2880  14040        3240  20160
+TCP_IP-DDoS-TCP          2880  14040        3240  20160
+TCP_IP-DDoS-UDP          2880  14040        3240  20160
+TCP_IP-DoS-ICMP          2880  14040        3240  20160
+TCP_IP-DoS-SYN           2880  14040        3240  20160
+TCP_IP-DoS-TCP           2880  14040        3240  20160
+TCP_IP-DoS-UDP           2880  14040        3240  20160
+
+
+--- Split block_70_20_10 (seed 42): rows per class ---
+part                     test  train  validation  total
+label                                                  
+ARP_Spoofing             2880  10080        1440  14400
+Benign                   3960  14040        2160  20160
+MQTT-DDoS-Connect_Flood  3960  14040        2160  20160
+MQTT-DDoS-Publish_Flood  3960  14040        2160  20160
+MQTT-DoS-Connect_Flood   2310   8085        1155  11550
+MQTT-DoS-Publish_Flood   3960  14040        2160  20160
+MQTT-Malformed_Data       940   3220         460   4620
+Recon-OS_Scan            2560   8960        1280  12800
+Recon-Ping_Sweep          143    481          65    689
+Recon-Port_Scan          3960  13925        2160  20045
+Recon-VulScan             360   1288         180   1828
+TCP_IP-DDoS-ICMP         3960  14040        2160  20160
+TCP_IP-DDoS-SYN          3960  14040        2160  20160
+TCP_IP-DDoS-TCP          3960  14040        2160  20160
+TCP_IP-DDoS-UDP          3960  14040        2160  20160
+TCP_IP-DoS-ICMP          3960  14040        2160  20160
+TCP_IP-DoS-SYN           3960  14040        2160  20160
+TCP_IP-DoS-TCP           3960  14040        2160  20160
+TCP_IP-DoS-UDP           3960  14040        2160  20160
+
+
+--- Split block_two_way (seed 42): rows per class ---
+part                     test  train  total
+label                                      
+ARP_Spoofing             2016  12384  14400
+Benign                   2880  17280  20160
+MQTT-DDoS-Connect_Flood  2880  17280  20160
+MQTT-DDoS-Publish_Flood  2880  17280  20160
+MQTT-DoS-Connect_Flood   1617   9933  11550
+MQTT-DoS-Publish_Flood   2880  17280  20160
+MQTT-Malformed_Data       664   3956   4620
+Recon-OS_Scan            1792  11008  12800
+Recon-Ping_Sweep          104    585    689
+Recon-Port_Scan          2880  17165  20045
+Recon-VulScan             288   1540   1828
+TCP_IP-DDoS-ICMP         2880  17280  20160
+TCP_IP-DDoS-SYN          2880  17280  20160
+TCP_IP-DDoS-TCP          2880  17280  20160
+TCP_IP-DDoS-UDP          2880  17280  20160
+TCP_IP-DoS-ICMP          2880  17280  20160
+TCP_IP-DoS-SYN           2880  17280  20160
+TCP_IP-DoS-TCP           2880  17280  20160
+TCP_IP-DoS-UDP           2880  17280  20160
+
+
+--- Split random_70_15_15 (seed 42): rows per class ---
+part                     test  train  validation  total
+label                                                  
+ARP_Spoofing             2160  10080        2160  14400
+Benign                   3024  14112        3024  20160
+MQTT-DDoS-Connect_Flood  3024  14112        3024  20160
+MQTT-DDoS-Publish_Flood  3024  14112        3024  20160
+MQTT-DoS-Connect_Flood   1733   8084        1733  11550
+MQTT-DoS-Publish_Flood   3024  14112        3024  20160
+MQTT-Malformed_Data       693   3234         693   4620
+Recon-OS_Scan            1920   8960        1920  12800
+Recon-Ping_Sweep          103    483         103    689
+Recon-Port_Scan          3007  14031        3007  20045
+Recon-VulScan             274   1280         274   1828
+TCP_IP-DDoS-ICMP         3024  14112        3024  20160
+TCP_IP-DDoS-SYN          3024  14112        3024  20160
+TCP_IP-DDoS-TCP          3024  14112        3024  20160
+TCP_IP-DDoS-UDP          3024  14112        3024  20160
+TCP_IP-DoS-ICMP          3024  14112        3024  20160
+TCP_IP-DoS-SYN           3024  14112        3024  20160
+TCP_IP-DoS-TCP           3024  14112        3024  20160
+TCP_IP-DoS-UDP           3024  14112        3024  20160
+
+
+--- Part sizes and stratification check (largest difference between a part's class share and the pool share) ---
+             split  test_%_of_pool  train_%_of_pool  validation_%_of_pool  largest_class_share_difference_pp
+0   block_70_15_15         14.2700          69.6800               16.0500                             0.0875
+1   block_70_20_10         19.7100          69.6800               10.6100                             0.2685
+2    block_two_way         14.2700          85.7300                   NaN                             0.0875
+3  random_70_15_15         15.0000          70.0000               15.0000                             0.0011
+
+
+--- Neighbour leakage: % of TEST rows with a TRAIN row within +-window rows in capture order (mean, std over seeds) ---
+             split  window_rows     mean    std
+0   block_70_15_15            1   0.0258 0.0035
+1   block_70_15_15           10   0.3444 0.0124
+2   block_70_20_10            1   0.0258 0.0041
+3   block_70_20_10           10   0.3346 0.0142
+4    block_two_way            1   0.0326 0.0035
+5    block_two_way           10   0.4119 0.0171
+6  random_70_15_15            1  90.9004 0.1364
+7  random_70_15_15           10 100.0000 0.0000
+
+Read: random splits put a training neighbour next to almost every test row; block splits only at block edges.
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\03_split:
+   blocks_per_class.csv
+   splits.npz
+   split_class_counts.csv
+   stratification_check.csv
+   neighbour_leakage.csv
+   split_block_70_15_15.png
+   block_vs_random_example.png
+
+Stage 3 finished in 0.0 min.

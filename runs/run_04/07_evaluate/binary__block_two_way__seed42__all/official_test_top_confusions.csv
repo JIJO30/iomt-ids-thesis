@@ -1,0 +1,3 @@
+actual,predicted_as,rows,share_of_actual_%
+Benign,Attack,2227,5.921769883266413
+Attack,Benign,867,0.05499262642119785

@@ -1,0 +1,930 @@
+﻿
+============================================================
+  STAGE 5: TUNE CV
+============================================================
+Professor comments answered in this stage:
+  - Hyperparameters of the model and how can I tune it
+  - Is cross validation happening? (yes: here)
+  - Cross validation can be done if only 2 split is followed
+  - R squared CV for the binary classifier, on training and validation folds
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\05_tune_cv
+
+CV data: 70,081 rows of the block_two_way TRAIN part (at most 4000 per class), folds grouped by block (StratifiedGroupKFold)
+8 hyperparameter combinations x 5 folds x 3 tasks = 120 fits
+
+python.exe : E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: 
+UserWarning: The y_prob values do not sum to one. Make sure to pass probabilities.
+At line:1 char:438
++ ... \iomt_ids'; & 'E:\Thesis Work\XGBoost_Baseline\.venv\Scripts\python.e ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (E:\Thesis Work\... probabilities.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9463  rounds 119  (0.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9232  rounds 92  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9313  rounds 136  (0.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9492  rounds 625  (1.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9519  rounds 730  (1.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9424  rounds 111  (0.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9276  rounds 96  (0.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9402  rounds 174  (0.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9601  rounds 826  (1.5s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9558  rounds 431  (0.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9455  rounds 37  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9236  rounds 36  (0.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9348  rounds 46  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9505  rounds 311  (0.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9582  rounds 200  (0.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9350  rounds 23  (0.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9071  rounds 21  (0.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9492  rounds 68  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9576  rounds 340  (0.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9563  rounds 243  (0.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9515  rounds 69  (0.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9206  rounds 42  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9453  rounds 74  (0.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9520  rounds 270  (0.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9589  rounds 269  (0.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9450  rounds 58  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9213  rounds 48  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9408  rounds 68  (0.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9543  rounds 368  (1.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9588  rounds 303  (0.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9500  rounds 21  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9234  rounds 16  (0.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9461  rounds 24  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9538  rounds 117  (0.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9588  rounds 109  (0.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9559  rounds 22  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9067  rounds 15  (0.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9460  rounds 30  (0.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9580  rounds 198  (0.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9573  rounds 99  (0.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9470  rounds 157  (1.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9422  rounds 156  (1.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9499  rounds 253  (2.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9584  rounds 381  (3.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9572  rounds 431  (4.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9472  rounds 202  (2.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9395  rounds 130  (1.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9500  rounds 197  (2.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9585  rounds 393  (3.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9578  rounds 495  (4.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9456  rounds 59  (0.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9393  rounds 39  (0.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9493  rounds 59  (0.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9596  rounds 149  (1.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9577  rounds 139  (1.5s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9479  rounds 69  (0.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9466  rounds 49  (0.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9504  rounds 75  (1.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9575  rounds 115  (1.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9590  rounds 179  (1.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9489  rounds 70  (1.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9503  rounds 181  (3.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9529  rounds 87  (2.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9574  rounds 128  (2.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9611  rounds 205  (3.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9469  rounds 69  (1.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9479  rounds 117  (2.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9541  rounds 99  (1.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9613  rounds 227  (3.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9591  rounds 206  (3.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9460  rounds 21  (0.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9513  rounds 62  (1.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9525  rounds 25  (0.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9580  rounds 57  (1.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9591  rounds 52  (1.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9475  rounds 24  (0.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9505  rounds 178  (2.5s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9539  rounds 31  (1.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9584  rounds 71  (1.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9607  rounds 79  (1.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9406  rounds 210  (7.4s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9539  rounds 494  (14.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9527  rounds 174  (6.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9634  rounds 235  (8.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9521  rounds 335  (10.5s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9411  rounds 195  (6.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9542  rounds 562  (15.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9531  rounds 237  (7.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9626  rounds 241  (8.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9528  rounds 332  (10.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9388  rounds 59  (2.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9530  rounds 141  (4.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9539  rounds 70  (2.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9627  rounds 84  (3.5s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9523  rounds 104  (4.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9377  rounds 50  (2.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9539  rounds 175  (6.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9545  rounds 97  (4.6s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9607  rounds 68  (4.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9522  rounds 104  (5.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9405  rounds 87  (7.5s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9540  rounds 214  (11.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9534  rounds 109  (7.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9580  rounds 117  (6.9s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9525  rounds 120  (8.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9380  rounds 89  (6.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9547  rounds 345  (19.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9530  rounds 114  (8.1s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9593  rounds 115  (6.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9550  rounds 188  (10.2s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9395  rounds 29  (3.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9511  rounds 72  (4.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9555  rounds 30  (3.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9600  rounds 45  (3.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9531  rounds 38  (3.3s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9350  rounds 26  (2.7s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9528  rounds 134  (7.5s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9537  rounds 31  (2.8s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9596  rounds 40  (3.0s)
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+E:\Thesis Work\XGBoost_Baseline\.venv\Lib\site-packages\sklearn\metrics\_classification.py:304: UserWarning: The 
+y_prob values do not sum to one. Make sure to pass probabilities.
+  warnings.warn(
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9536  rounds 40  (3.2s)
+
+binary: best mean CV macro-F1 0.9464; 4 setting(s) within 0.002 -> the smallest of them is chosen
+
+--- binary: CV results (5 folds), best first ---
+    config  max_depth  learning_rate  min_child_weight  cv_macro_f1_mean  cv_macro_f1_std  train_macro_f1_mean  cv_logloss_mean  rounds_mean  model_KB_mean  train_r2_probability_mean  cv_r2_probability_mean  cv_r2_probability_std  cv_r2_hard_mean
+14       6          6         0.3000                 1            0.9464           0.0137               0.9813           0.0364      57.4000       131.8834                     0.9415                  0.8310                 0.0519           0.7803
+12       4          6         0.1000                 1            0.9456           0.0148               0.9810           0.0363     144.8000       326.5273                     0.9392                  0.8310                 0.0510           0.7778
+9        1          3         0.1000                 5            0.9452           0.0130               0.9677           0.0332     327.6000       343.7660                     0.8994                  0.8278                 0.0417           0.7686
+15       7          6         0.3000                 5            0.9448           0.0218               0.9802           0.0347      72.8000       130.0861                     0.9376                  0.8344                 0.0644           0.7759
+13       5          6         0.1000                 5            0.9440           0.0146               0.9769           0.0342     169.0000       309.4904                     0.9292                  0.8325                 0.0534           0.7685
+10       2          3         0.3000                 1            0.9425           0.0136               0.9710           0.0375     126.0000       137.6312                     0.9110                  0.8199                 0.0371           0.7587
+11       3          3         0.3000                 5            0.9411           0.0210               0.9678           0.0362     139.0000       147.1102                     0.8940                  0.8136                 0.0667           0.7533
+8        0          3         0.1000                 1            0.9404           0.0125               0.9679           0.0389     340.4000       367.3217                     0.9016                  0.8140                 0.0394           0.7492
+
+Selected for binary: {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5, 'cv_macro_f1_mean': 0.9447886300304594, 'cv_macro_f1_std': 0.02181805280726237, 'cv_rounds_median': 30, 'config': 7}
+
+category: best mean CV macro-F1 0.9542; 5 setting(s) within 0.002 -> the smallest of them is chosen
+
+--- category: CV results (5 folds), best first ---
+    config  max_depth  learning_rate  min_child_weight  cv_macro_f1_mean  cv_macro_f1_std  train_macro_f1_mean  cv_logloss_mean  rounds_mean  model_KB_mean
+23       7          6         0.3000                 5            0.9542           0.0054               0.9895           0.0721      76.6000       781.1357
+20       4          6         0.1000                 1            0.9541           0.0051               0.9875           0.0694     134.2000      1770.9887
+21       5          6         0.1000                 5            0.9539           0.0065               0.9858           0.0688     143.6000      1554.2109
+22       6          6         0.3000                 1            0.9534           0.0054               0.9871           0.0704      43.4000       583.6652
+19       3          3         0.3000                 5            0.9523           0.0056               0.9775           0.0711      97.4000       598.2908
+16       0          3         0.1000                 1            0.9509           0.0069               0.9772           0.0715     275.6000      1768.0287
+17       1          3         0.1000                 5            0.9506           0.0079               0.9763           0.0705     283.4000      1738.7164
+18       2          3         0.3000                 1            0.9503           0.0085               0.9760           0.0734      89.0000       572.3510
+
+Selected for category: {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1, 'cv_macro_f1_mean': 0.9533834880663914, 'cv_macro_f1_std': 0.005350049048152283, 'cv_rounds_median': 52, 'config': 6}
+
+attack_type: best mean CV macro-F1 0.9528; 8 setting(s) within 0.002 -> the smallest of them is chosen
+
+--- attack_type: CV results (5 folds), best first ---
+   config  max_depth  learning_rate  min_child_weight  cv_macro_f1_mean  cv_macro_f1_std  train_macro_f1_mean  cv_logloss_mean  rounds_mean  model_KB_mean
+1       1          3         0.1000                 5            0.9528           0.0077               0.9765           0.1135     313.4000      5288.2174
+0       0          3         0.1000                 1            0.9525           0.0081               0.9769           0.1137     289.6000      5225.7512
+2       2          3         0.3000                 1            0.9521           0.0086               0.9769           0.1152      91.6000      1657.8258
+5       5          6         0.1000                 5            0.9520           0.0082               0.9832           0.1136     170.2000      4061.1344
+6       6          6         0.3000                 1            0.9518           0.0076               0.9849           0.1170      42.8000      1251.6051
+3       3          3         0.3000                 5            0.9518           0.0085               0.9760           0.1169      98.8000      1667.1199
+4       4          6         0.1000                 1            0.9517           0.0066               0.9847           0.1145     129.4000      3817.0334
+7       7          6         0.3000                 5            0.9509           0.0093               0.9817           0.1183      54.2000      1286.0732
+
+Selected for attack_type: {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1, 'cv_macro_f1_mean': 0.9518455409435166, 'cv_macro_f1_std': 0.00764615008100534, 'cv_rounds_median': 38, 'config': 6}
+
+--- Binary classifier: R-squared per fold (selected hyperparameters) ---
+    fold  train_r2_probability  cv_r2_probability  train_r2_hard  cv_r2_hard  cv_macro_f1
+35     1                0.9224             0.8654         0.8997      0.8159       0.9559
+36     2                0.8738             0.7218         0.8276      0.6278       0.9067
+37     3                0.9311             0.8419         0.9001      0.7654       0.9460
+38     4                0.9860             0.8798         0.9858      0.8359       0.9580
+39     5                0.9748             0.8632         0.9698      0.8344       0.9573
+
+
+--- Binary R-squared CV: mean and standard deviation over folds ---
+      train_r2_probability  cv_r2_probability  train_r2_hard  cv_r2_hard  cv_macro_f1
+mean                0.9376             0.8344         0.9166      0.7759       0.9448
+std                 0.0449             0.0644         0.0634      0.0875       0.0218
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\05_tune_cv:
+   cv_folds.csv
+   cv_summary.csv
+   best_params.json
+   binary_r2_per_fold.csv
+   cv_hyperparameters.png
+   binary_r2_per_fold.png
+
+Stage 5 finished in 7.1 min.

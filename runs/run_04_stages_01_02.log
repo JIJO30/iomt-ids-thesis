@@ -1,0 +1,294 @@
+﻿
+============================================================
+  STAGE 1: INSPECT
+============================================================
+Professor comments answered in this stage:
+  - What is the data and how imbalanced is it (needed for split, stratification, balancing)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\01_inspect
+
+Dataset: CICIoMT2024 (WiFi and MQTT)
+Folder : E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\Dataset\WiFI_and_MQTT\attacks\CSV
+Features (45): Header_Length, Protocol Type, Duration, Rate, Srate, Drate, fin_flag_number, syn_flag_number, rst_flag_number, psh_flag_number, ack_flag_number, ece_flag_number, cwr_flag_number, ack_count, syn_count, fin_count, rst_count, HTTP, HTTPS, DNS, Telnet, SMTP, SSH, IRC, TCP, UDP, DHCP, ARP, ICMP, IGMP, IPv, LLC, Tot sum, Min, Max, AVG, Std, Tot size, IAT, Number, Magnitue, Radius, Covariance, Variance, Weight
+  counted train ARP_Spoofing_train.pcap.csv                       16,047 rows
+  counted train Benign_train.pcap.csv                            192,732 rows
+  counted train MQTT-DDoS-Connect_Flood_train.pcap.csv           173,036 rows
+  counted train MQTT-DDoS-Publish_Flood_train.pcap.csv            27,623 rows
+  counted train MQTT-DoS-Connect_Flood_train.pcap.csv             12,773 rows
+  counted train MQTT-DoS-Publish_Flood_train.pcap.csv             44,376 rows
+  counted train MQTT-Malformed_Data_train.pcap.csv                 5,130 rows
+  counted train Recon-OS_Scan_train.pcap.csv                      16,832 rows
+  counted train Recon-Ping_Sweep_train.pcap.csv                      740 rows
+  counted train Recon-Port_Scan_train.pcap.csv                    83,981 rows
+  counted train Recon-VulScan_train.pcap.csv                       2,173 rows
+  counted train TCP_IP-DDoS-ICMP1_train.pcap.csv                 194,938 rows
+  counted train TCP_IP-DDoS-ICMP2_train.pcap.csv                 194,818 rows
+  counted train TCP_IP-DDoS-ICMP3_train.pcap.csv                 189,710 rows
+  counted train TCP_IP-DDoS-ICMP4_train.pcap.csv                 192,741 rows
+  counted train TCP_IP-DDoS-ICMP5_train.pcap.csv                 195,032 rows
+  counted train TCP_IP-DDoS-ICMP6_train.pcap.csv                 190,875 rows
+  counted train TCP_IP-DDoS-ICMP7_train.pcap.csv                 186,022 rows
+  counted train TCP_IP-DDoS-ICMP8_train.pcap.csv                 193,340 rows
+  counted train TCP_IP-DDoS-SYN1_train.pcap.csv                  199,390 rows
+  counted train TCP_IP-DDoS-SYN2_train.pcap.csv                  203,669 rows
+  counted train TCP_IP-DDoS-SYN3_train.pcap.csv                  202,023 rows
+  counted train TCP_IP-DDoS-SYN4_train.pcap.csv                  196,880 rows
+  counted train TCP_IP-DDoS-TCP1_train.pcap.csv                  202,311 rows
+  counted train TCP_IP-DDoS-TCP2_train.pcap.csv                  197,081 rows
+  counted train TCP_IP-DDoS-TCP3_train.pcap.csv                  204,075 rows
+  counted train TCP_IP-DDoS-TCP4_train.pcap.csv                  200,998 rows
+  counted train TCP_IP-DDoS-UDP1_train.pcap.csv                  206,170 rows
+  counted train TCP_IP-DDoS-UDP2_train.pcap.csv                  207,295 rows
+  counted train TCP_IP-DDoS-UDP3_train.pcap.csv                  206,604 rows
+  counted train TCP_IP-DDoS-UDP4_train.pcap.csv                  206,343 rows
+  counted train TCP_IP-DDoS-UDP5_train.pcap.csv                  205,507 rows
+  counted train TCP_IP-DDoS-UDP6_train.pcap.csv                  202,247 rows
+  counted train TCP_IP-DDoS-UDP7_train.pcap.csv                  197,685 rows
+  counted train TCP_IP-DDoS-UDP8_train.pcap.csv                  204,105 rows
+  counted train TCP_IP-DoS-ICMP1_train.pcap.csv                  104,507 rows
+  counted train TCP_IP-DoS-ICMP2_train.pcap.csv                   96,977 rows
+  counted train TCP_IP-DoS-ICMP3_train.pcap.csv                  108,686 rows
+  counted train TCP_IP-DoS-ICMP4_train.pcap.csv                  106,122 rows
+  counted train TCP_IP-DoS-SYN1_train.pcap.csv                   111,431 rows
+  counted train TCP_IP-DoS-SYN2_train.pcap.csv                   111,647 rows
+  counted train TCP_IP-DoS-SYN3_train.pcap.csv                   108,190 rows
+  counted train TCP_IP-DoS-SYN4_train.pcap.csv                   110,635 rows
+  counted train TCP_IP-DoS-TCP1_train.pcap.csv                    95,407 rows
+  counted train TCP_IP-DoS-TCP2_train.pcap.csv                    95,521 rows
+  counted train TCP_IP-DoS-TCP3_train.pcap.csv                    95,968 rows
+  counted train TCP_IP-DoS-TCP4_train.pcap.csv                    93,488 rows
+  counted train TCP_IP-DoS-UDP1_train.pcap.csv                   137,011 rows
+  counted train TCP_IP-DoS-UDP2_train.pcap.csv                   140,492 rows
+  counted train TCP_IP-DoS-UDP3_train.pcap.csv                   146,146 rows
+  counted train TCP_IP-DoS-UDP4_train.pcap.csv                   143,301 rows
+  counted test  ARP_Spoofing_test.pcap.csv                         1,744 rows
+  counted test  Benign_test.pcap.csv                              37,607 rows
+  counted test  MQTT-DDoS-Connect_Flood_test.pcap.csv             41,916 rows
+  counted test  MQTT-DDoS-Publish_Flood_test.pcap.csv              8,416 rows
+  counted test  MQTT-DoS-Connect_Flood_test.pcap.csv               3,131 rows
+  counted test  MQTT-DoS-Publish_Flood_test.pcap.csv               8,505 rows
+  counted test  MQTT-Malformed_Data_test.pcap.csv                  1,747 rows
+  counted test  Recon-OS_Scan_test.pcap.csv                        3,834 rows
+  counted test  Recon-Ping_Sweep_test.pcap.csv                       186 rows
+  counted test  Recon-Port_Scan_test.pcap.csv                     22,622 rows
+  counted test  Recon-VulScan_test.pcap.csv                        1,034 rows
+  counted test  TCP_IP-DDoS-ICMP1_test.pcap.csv                  154,007 rows
+  counted test  TCP_IP-DDoS-ICMP2_test.pcap.csv                  195,692 rows
+  counted test  TCP_IP-DDoS-SYN_test.pcap.csv                    172,397 rows
+  counted test  TCP_IP-DDoS-TCP_test.pcap.csv                    182,598 rows
+  counted test  TCP_IP-DDoS-UDP1_test.pcap.csv                   205,654 rows
+  counted test  TCP_IP-DDoS-UDP2_test.pcap.csv                   156,416 rows
+  counted test  TCP_IP-DoS-ICMP_test.pcap.csv                     98,432 rows
+  counted test  TCP_IP-DoS-SYN_test.pcap.csv                      98,595 rows
+  counted test  TCP_IP-DoS-TCP_test.pcap.csv                      82,096 rows
+  counted test  TCP_IP-DoS-UDP_test.pcap.csv                     137,553 rows
+
+--- Rows per class (official files) ---
+part                       test    train  train_share_%  test_share_%  category
+label                                                                          
+TCP_IP-DDoS-UDP          362070  1635956        22.8459       22.4306      DDoS
+TCP_IP-DDoS-ICMP         349699  1537476        21.4706       21.6642      DDoS
+TCP_IP-DDoS-TCP          182598   804465        11.2342       11.3121      DDoS
+TCP_IP-DDoS-SYN          172397   801962        11.1993       10.6801      DDoS
+TCP_IP-DoS-UDP           137553   566950         7.9174        8.5215       DoS
+TCP_IP-DoS-SYN            98595   441903         6.1711        6.1080       DoS
+TCP_IP-DoS-ICMP           98432   416292         5.8135        6.0979       DoS
+TCP_IP-DoS-TCP            82096   380384         5.3120        5.0859       DoS
+Benign                    37607   192732         2.6915        2.3298    Benign
+MQTT-DDoS-Connect_Flood   41916   173036         2.4164        2.5967      MQTT
+Recon-Port_Scan           22622    83981         1.1728        1.4015     Recon
+MQTT-DoS-Publish_Flood     8505    44376         0.6197        0.5269      MQTT
+MQTT-DDoS-Publish_Flood    8416    27623         0.3858        0.5214      MQTT
+Recon-OS_Scan              3834    16832         0.2351        0.2375     Recon
+ARP_Spoofing               1744    16047         0.2241        0.1080  Spoofing
+MQTT-DoS-Connect_Flood     3131    12773         0.1784        0.1940      MQTT
+MQTT-Malformed_Data        1747     5130         0.0716        0.1082      MQTT
+Recon-VulScan              1034     2173         0.0303        0.0641     Recon
+Recon-Ping_Sweep            186      740         0.0103        0.0115     Recon
+
+Imbalance: largest train class has 1,635,956 rows, smallest 740 -> ratio 2,211 : 1
+
+--- Feature quality on a sample (139,451 rows: first 2,000 of every file) ---
+                dtype_in_file  missing_in_sample  infinite_in_sample  distinct_values_in_sample      min        median            max
+Header_Length         float64                  0                   0                      56084   0.0000      112.0000   9308826.0000
+Protocol Type         float64                  0                   0                        299   0.0000        6.0000        17.0000
+Duration              float64                  0                   0                       1542   0.0000       64.0000       255.0000
+Rate                  float64                  0                   0                      89734   0.0000       57.8532    840825.7659
+Srate                 float64                  0                   0                      89734   0.0000       57.8532    840825.7659
+Drate                 float64                  0                   0                          1   0.0000        0.0000         0.0000
+fin_flag_number       float64                  0                   0                         80   0.0000        0.0000         1.0000
+syn_flag_number       float64                  0                   0                        116   0.0000        0.0000         1.0000
+rst_flag_number       float64                  0                   0                        116   0.0000        0.0000         1.0000
+psh_flag_number       float64                  0                   0                        128   0.0000        0.0000         1.0000
+ack_flag_number       float64                  0                   0                        120   0.0000        0.0000         1.0000
+ece_flag_number       float64                  0                   0                          3   0.0000        0.0000         0.1000
+cwr_flag_number       float64                  0                   0                          3   0.0000        0.0000         0.1000
+ack_count             float64                  0                   0                        246   0.0000        0.0000         4.5000
+syn_count             float64                  0                   0                        466   0.0000        0.0000         7.7000
+fin_count             float64                  0                   0                       1278   0.0000        0.0000        34.4900
+rst_count             float64                  0                   0                      14209   0.0000        0.0000      9548.5000
+HTTP                  float64                  0                   0                         15   0.0000        0.0000         1.0000
+HTTPS                 float64                  0                   0                         74   0.0000        0.0000         1.0000
+DNS                   float64                  0                   0                         11   0.0000        0.0000         0.5000
+Telnet                float64                  0                   0                          3   0.0000        0.0000         0.1000
+SMTP                  float64                  0                   0                          3   0.0000        0.0000         0.1000
+SSH                   float64                  0                   0                         11   0.0000        0.0000         1.0000
+IRC                   float64                  0                   0                          3   0.0000        0.0000         0.1000
+TCP                   float64                  0                   0                         85   0.0000        0.9900         1.0000
+UDP                   float64                  0                   0                         79   0.0000        0.0000         1.0000
+DHCP                  float64                  0                   0                          3   0.0000        0.0000         0.2000
+ARP                   float64                  0                   0                         20   0.0000        0.0000         1.0000
+ICMP                  float64                  0                   0                         72   0.0000        0.0000         1.0000
+IGMP                  float64                  0                   0                          7   0.0000        0.0000         0.4000
+IPv                   float64                  0                   0                         20   0.0000        1.0000         1.0000
+LLC                   float64                  0                   0                         20   0.0000        1.0000         1.0000
+Tot sum               float64                  0                   0                      26284 135.0000      567.0000     23207.8000
+Min                   float64                  0                   0                       6095  42.0000       54.0000      1514.0000
+Max                   float64                  0                   0                      12904  42.0000       54.0000      1514.0000
+AVG                   float64                  0                   0                      39850  42.0000       54.0000      1514.0000
+Std                   float64                  0                   0                      38066   0.0000        0.0000       710.5353
+Tot size              float64                  0                   0                      10619  42.0000       54.0000      1514.0000
+IAT                   float64                  0                   0                     136295   0.0000 84696009.3013 169470399.0505
+Number                float64                  0                   0                         55   1.5000        9.5000        13.5000
+Magnitue              float64                  0                   0                      39558   9.1652       10.3923        55.0273
+Radius                float64                  0                   0                      37539   0.0000        0.0000      1004.7087
+Covariance            float64                  0                   0                      37601   0.0000        0.0000    504738.0508
+Variance              float64                  0                   0                        132   0.0000        0.0000         1.0000
+Weight                float64                  0                   0                         57   2.5000      141.5500       244.6000
+
+Constant in the sample (carry no information there): ['Drate']
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\01_inspect:
+   files.csv
+   rows_per_class.csv
+   feature_quality_sample.csv
+   class_sizes.png
+
+Stage 1 finished in 0.1 min.
+
+============================================================
+  STAGE 2: PREPARE
+============================================================
+Professor comments answered in this stage:
+  - "The result itself is too good to be true": duplicates and train/test overlap are measured here
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\02_prepare
+
+Reading official TRAIN files ...
+  train  1/51  ARP_Spoofing_train.pcap.csv                   ARP_Spoofing                   16,047 rows
+  train  2/51  Benign_train.pcap.csv                         Benign                        192,732 rows
+  train  3/51  MQTT-DDoS-Connect_Flood_train.pcap.csv        MQTT-DDoS-Connect_Flood       173,036 rows
+  train  4/51  MQTT-DDoS-Publish_Flood_train.pcap.csv        MQTT-DDoS-Publish_Flood        27,623 rows
+  train  5/51  MQTT-DoS-Connect_Flood_train.pcap.csv         MQTT-DoS-Connect_Flood         12,773 rows
+  train  6/51  MQTT-DoS-Publish_Flood_train.pcap.csv         MQTT-DoS-Publish_Flood         44,376 rows
+  train  7/51  MQTT-Malformed_Data_train.pcap.csv            MQTT-Malformed_Data             5,130 rows
+  train  8/51  Recon-OS_Scan_train.pcap.csv                  Recon-OS_Scan                  16,832 rows
+  train  9/51  Recon-Ping_Sweep_train.pcap.csv               Recon-Ping_Sweep                  740 rows
+  train 10/51  Recon-Port_Scan_train.pcap.csv                Recon-Port_Scan                83,981 rows
+  train 11/51  Recon-VulScan_train.pcap.csv                  Recon-VulScan                   2,173 rows
+  train 12/51  TCP_IP-DDoS-ICMP1_train.pcap.csv              TCP_IP-DDoS-ICMP              194,938 rows
+  train 13/51  TCP_IP-DDoS-ICMP2_train.pcap.csv              TCP_IP-DDoS-ICMP              194,818 rows
+  train 14/51  TCP_IP-DDoS-ICMP3_train.pcap.csv              TCP_IP-DDoS-ICMP              189,710 rows
+  train 15/51  TCP_IP-DDoS-ICMP4_train.pcap.csv              TCP_IP-DDoS-ICMP              192,741 rows
+  train 16/51  TCP_IP-DDoS-ICMP5_train.pcap.csv              TCP_IP-DDoS-ICMP              195,032 rows
+  train 17/51  TCP_IP-DDoS-ICMP6_train.pcap.csv              TCP_IP-DDoS-ICMP              190,875 rows
+  train 18/51  TCP_IP-DDoS-ICMP7_train.pcap.csv              TCP_IP-DDoS-ICMP              186,022 rows
+  train 19/51  TCP_IP-DDoS-ICMP8_train.pcap.csv              TCP_IP-DDoS-ICMP              193,340 rows
+  train 20/51  TCP_IP-DDoS-SYN1_train.pcap.csv               TCP_IP-DDoS-SYN               199,390 rows
+  train 21/51  TCP_IP-DDoS-SYN2_train.pcap.csv               TCP_IP-DDoS-SYN               203,669 rows
+  train 22/51  TCP_IP-DDoS-SYN3_train.pcap.csv               TCP_IP-DDoS-SYN               202,023 rows
+  train 23/51  TCP_IP-DDoS-SYN4_train.pcap.csv               TCP_IP-DDoS-SYN               196,880 rows
+  train 24/51  TCP_IP-DDoS-TCP1_train.pcap.csv               TCP_IP-DDoS-TCP               202,311 rows
+  train 25/51  TCP_IP-DDoS-TCP2_train.pcap.csv               TCP_IP-DDoS-TCP               197,081 rows
+  train 26/51  TCP_IP-DDoS-TCP3_train.pcap.csv               TCP_IP-DDoS-TCP               204,075 rows
+  train 27/51  TCP_IP-DDoS-TCP4_train.pcap.csv               TCP_IP-DDoS-TCP               200,998 rows
+  train 28/51  TCP_IP-DDoS-UDP1_train.pcap.csv               TCP_IP-DDoS-UDP               206,170 rows
+  train 29/51  TCP_IP-DDoS-UDP2_train.pcap.csv               TCP_IP-DDoS-UDP               207,295 rows
+  train 30/51  TCP_IP-DDoS-UDP3_train.pcap.csv               TCP_IP-DDoS-UDP               206,604 rows
+  train 31/51  TCP_IP-DDoS-UDP4_train.pcap.csv               TCP_IP-DDoS-UDP               206,343 rows
+  train 32/51  TCP_IP-DDoS-UDP5_train.pcap.csv               TCP_IP-DDoS-UDP               205,507 rows
+  train 33/51  TCP_IP-DDoS-UDP6_train.pcap.csv               TCP_IP-DDoS-UDP               202,247 rows
+  train 34/51  TCP_IP-DDoS-UDP7_train.pcap.csv               TCP_IP-DDoS-UDP               197,685 rows
+  train 35/51  TCP_IP-DDoS-UDP8_train.pcap.csv               TCP_IP-DDoS-UDP               204,105 rows
+  train 36/51  TCP_IP-DoS-ICMP1_train.pcap.csv               TCP_IP-DoS-ICMP               104,507 rows
+  train 37/51  TCP_IP-DoS-ICMP2_train.pcap.csv               TCP_IP-DoS-ICMP                96,977 rows
+  train 38/51  TCP_IP-DoS-ICMP3_train.pcap.csv               TCP_IP-DoS-ICMP               108,686 rows
+  train 39/51  TCP_IP-DoS-ICMP4_train.pcap.csv               TCP_IP-DoS-ICMP               106,122 rows
+  train 40/51  TCP_IP-DoS-SYN1_train.pcap.csv                TCP_IP-DoS-SYN                111,431 rows
+  train 41/51  TCP_IP-DoS-SYN2_train.pcap.csv                TCP_IP-DoS-SYN                111,647 rows
+  train 42/51  TCP_IP-DoS-SYN3_train.pcap.csv                TCP_IP-DoS-SYN                108,190 rows
+  train 43/51  TCP_IP-DoS-SYN4_train.pcap.csv                TCP_IP-DoS-SYN                110,635 rows
+  train 44/51  TCP_IP-DoS-TCP1_train.pcap.csv                TCP_IP-DoS-TCP                 95,407 rows
+  train 45/51  TCP_IP-DoS-TCP2_train.pcap.csv                TCP_IP-DoS-TCP                 95,521 rows
+  train 46/51  TCP_IP-DoS-TCP3_train.pcap.csv                TCP_IP-DoS-TCP                 95,968 rows
+  train 47/51  TCP_IP-DoS-TCP4_train.pcap.csv                TCP_IP-DoS-TCP                 93,488 rows
+  train 48/51  TCP_IP-DoS-UDP1_train.pcap.csv                TCP_IP-DoS-UDP                137,011 rows
+  train 49/51  TCP_IP-DoS-UDP2_train.pcap.csv                TCP_IP-DoS-UDP                140,492 rows
+  train 50/51  TCP_IP-DoS-UDP3_train.pcap.csv                TCP_IP-DoS-UDP                146,146 rows
+  train 51/51  TCP_IP-DoS-UDP4_train.pcap.csv                TCP_IP-DoS-UDP                143,301 rows
+
+Reading official TEST files ...
+  test  1/21  ARP_Spoofing_test.pcap.csv                    ARP_Spoofing                    1,744 rows
+  test  2/21  Benign_test.pcap.csv                          Benign                         37,607 rows
+  test  3/21  MQTT-DDoS-Connect_Flood_test.pcap.csv         MQTT-DDoS-Connect_Flood        41,916 rows
+  test  4/21  MQTT-DDoS-Publish_Flood_test.pcap.csv         MQTT-DDoS-Publish_Flood         8,416 rows
+  test  5/21  MQTT-DoS-Connect_Flood_test.pcap.csv          MQTT-DoS-Connect_Flood          3,131 rows
+  test  6/21  MQTT-DoS-Publish_Flood_test.pcap.csv          MQTT-DoS-Publish_Flood          8,505 rows
+  test  7/21  MQTT-Malformed_Data_test.pcap.csv             MQTT-Malformed_Data             1,747 rows
+  test  8/21  Recon-OS_Scan_test.pcap.csv                   Recon-OS_Scan                   3,834 rows
+  test  9/21  Recon-Ping_Sweep_test.pcap.csv                Recon-Ping_Sweep                  186 rows
+  test 10/21  Recon-Port_Scan_test.pcap.csv                 Recon-Port_Scan                22,622 rows
+  test 11/21  Recon-VulScan_test.pcap.csv                   Recon-VulScan                   1,034 rows
+  test 12/21  TCP_IP-DDoS-ICMP1_test.pcap.csv               TCP_IP-DDoS-ICMP              154,007 rows
+  test 13/21  TCP_IP-DDoS-ICMP2_test.pcap.csv               TCP_IP-DDoS-ICMP              195,692 rows
+  test 14/21  TCP_IP-DDoS-SYN_test.pcap.csv                 TCP_IP-DDoS-SYN               172,397 rows
+  test 15/21  TCP_IP-DDoS-TCP_test.pcap.csv                 TCP_IP-DDoS-TCP               182,598 rows
+  test 16/21  TCP_IP-DDoS-UDP1_test.pcap.csv                TCP_IP-DDoS-UDP               205,654 rows
+  test 17/21  TCP_IP-DDoS-UDP2_test.pcap.csv                TCP_IP-DDoS-UDP               156,416 rows
+  test 18/21  TCP_IP-DoS-ICMP_test.pcap.csv                 TCP_IP-DoS-ICMP                98,432 rows
+  test 19/21  TCP_IP-DoS-SYN_test.pcap.csv                  TCP_IP-DoS-SYN                 98,595 rows
+  test 20/21  TCP_IP-DoS-TCP_test.pcap.csv                  TCP_IP-DoS-TCP                 82,096 rows
+  test 21/21  TCP_IP-DoS-UDP_test.pcap.csv                  TCP_IP-DoS-UDP                137,553 rows
+
+Fingerprinting rows ...
+
+--- Duplicates and train/test overlap per class ---
+                         train_rows  train_unique_kept  train_duplicate_%  train_conflicting_label_rows  test_rows  test_rows_also_in_train_%
+label                                                                                                                                        
+ARP_Spoofing                  16047              16010             0.2306                             0       1744                     0.0000
+Benign                       192732             192732             0.0000                             0      37607                     0.0000
+MQTT-DDoS-Connect_Flood      173036             173036             0.0000                             0      41916                     0.0000
+MQTT-DDoS-Publish_Flood       27623              27623             0.0000                             0       8416                     0.0000
+MQTT-DoS-Connect_Flood        12773              12773             0.0000                             0       3131                     0.0000
+MQTT-DoS-Publish_Flood        44376              44376             0.0000                             0       8505                     0.0000
+MQTT-Malformed_Data            5130               5130             0.0000                             0       1747                     0.0000
+Recon-OS_Scan                 16832              14214            15.5537                             0       3834                     0.0000
+Recon-Ping_Sweep                740                689             6.8919                             0        186                     0.0000
+Recon-Port_Scan               83981              73885            12.0218                             0      22622                     3.2844
+Recon-VulScan                  2173               2032             6.4887                             0       1034                     0.0000
+TCP_IP-DDoS-ICMP            1537476             210258            86.3245                             0     349699                     1.2511
+TCP_IP-DDoS-SYN              801962             577649            27.9705                             0     172397                     0.0168
+TCP_IP-DDoS-TCP              804465             248267            69.1389                             0     182598                     3.2175
+TCP_IP-DDoS-UDP             1635956            1635956             0.0000                             0     362070                     0.0000
+TCP_IP-DoS-ICMP              416292             145313            65.0935                             0      98432                     2.2950
+TCP_IP-DoS-SYN               441903             347035            21.4681                             0      98595                     0.0010
+TCP_IP-DoS-TCP               380384             221181            41.8532                             0      82096                     0.3057
+TCP_IP-DoS-UDP               566950             566921             0.0051                             0     137553                     0.0000
+
+  train_rows                               7,160,831
+  train_unique_rows_kept                   4,515,080
+  train_duplicate_rows_removed             2,645,751
+  train_conflicting_label_rows_removed     0
+  test_rows                                1,614,182
+  test_rows_seen_in_train                  13,533
+  test_rows_seen_in_train_%                0.84
+  missing_values_train                     0
+  missing_values_test                      0
+
+Saving cleaned arrays (this can take a minute) ...
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_04\02_prepare:
+   duplicates_per_class.csv
+   train_unique.npz
+   test_all.npz
+   prepared_meta.json
+
+Stage 2 finished in 0.7 min.
