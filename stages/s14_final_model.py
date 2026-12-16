@@ -13,6 +13,7 @@ B. Baseline check: XGBoost vs a decision tree.
    mean CV macro-F1 count as a tie and the smallest model wins). Both are then trained for every split
    seed, on TRAIN only and on TRAIN + VALIDATION, and scored on the official test and on the internal
    TEST blocks. (In run_04, an untuned decision tree with one seed scored above XGBoost on 19 classes.)
+   Part B runs only when settings.final_model.decision_tree_check is true (off in the XGBoost-only scope).
 Statistics: mean and std over seeds with a t-interval, bootstrap 95% intervals on the first seed,
 McNemar tests between the models on the first seed, per-class F1 on the first seed.
 """
@@ -117,7 +118,9 @@ def main():
     best_x = read_json(st.needs(5, 'tune_cv') / 'best_params.json')
     models_csv = pd.read_csv(trained / 'models.csv').set_index('model_id')
     balanced = s['class_weighting']['main_model'] == 'balanced'
-    best_t = tune_tree(st, d, balanced)
+    with_tree = s.get('final_model', {}).get('decision_tree_check', True)
+    best_t = tune_tree(st, d, balanced) if with_tree else None
+    pairs = PAIRS if with_tree else [(XGB_REFIT, XGB_TRAIN)]
 
     rows, per_class, ci_rows, mc_rows = [], [], [], []
     for seed in seeds:
@@ -131,9 +134,9 @@ def main():
             mid = f'{task}__{main_split}__seed{seed}__all'
             rounds = int(models_csv.loc[mid, 'rounds_kept'])
             xparams = {key: best_x[task][key] for key in s['xgboost_grid']}
-            tparams = {key: best_t[task][key] for key in s['decision_tree_grid'] if not key.startswith('_')}
+            tparams = {key: best_t[task][key] for key in s['decision_tree_grid'] if not key.startswith('_')} if with_tree else None
             print(f'\n{task}, seed {seed}: {len(ytr):,} train + {len(yv):,} validation rows; XGBoost {xparams}, '
-                  f'{rounds} rounds; decision tree {tparams}', flush=True)
+                  f'{rounds} rounds' + (f'; decision tree {tparams}' if with_tree else ''), flush=True)
             fitted = {}
 
             # XGBoost on TRAIN only: the stage-6 model itself
@@ -152,7 +155,7 @@ def main():
                                  {**booster_complexity(refit), 'model_bytes': len(refit.save_raw('ubj')),
                                   'train_rows': len(ytv), 'fit_seconds': secs})
             # decision tree, both ways
-            for name, (X, y) in [(DT_TRAIN, (Xtr, ytr)), (DT_REFIT, (Xtv, ytv))]:
+            for name, (X, y) in ([(DT_TRAIN, (Xtr, ytr)), (DT_REFIT, (Xtv, ytv))] if with_tree else []):
                 t = tree(tparams, balanced, seed)
                 t0 = time.perf_counter()
                 t.fit(X, y)
@@ -175,7 +178,8 @@ def main():
                     ci, _ = bootstrap_cm(cm, s['statistics']['bootstrap'], seed, b)
                     ci_rows.append(ci[ci.metric.isin(SCORES)].assign(task=task, model=name))
                 del po
-            for a, bb in PAIRS:
+            del Xtv, ytv
+            for a, bb in pairs:
                 if seed == seeds[0]:
                     mc_rows.append({'task': task, 'model_A': a, 'model_B': bb, **mcnemar(preds[a] == yo, preds[bb] == yo)})
 
@@ -209,7 +213,7 @@ def main():
     show(wide[wide.task == tasks[-1]], f'{tasks[-1]}: per-class F1 on the official test (seed {seeds[0]})')
 
     import matplotlib.pyplot as plt
-    order = [XGB_TRAIN, XGB_REFIT, DT_TRAIN, DT_REFIT]
+    order = [XGB_TRAIN, XGB_REFIT] + ([DT_TRAIN, DT_REFIT] if with_tree else [])
     fig, axes = plt.subplots(1, len(tasks), figsize=(5 * len(tasks), 4), squeeze=False)
     for ax, task in zip(axes[0], tasks):
         for i, name in enumerate(order):

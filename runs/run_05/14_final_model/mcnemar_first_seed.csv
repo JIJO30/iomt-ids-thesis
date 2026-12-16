@@ -1,0 +1,4 @@
+task,model_A,model_B,only_A_correct,only_B_correct,statistic,p_value,test,accuracy_A_minus_B_pp
+binary,"xgboost, train + validation","xgboost, train only",186,893,461.94253938832253,1.81619745444332e-102,chi-square (continuity corrected),-0.04379927418345364
+category,"xgboost, train + validation","xgboost, train only",614,596,0.23884297520661157,0.6250430306819688,chi-square (continuity corrected),0.0011151158915145842
+attack_type,"xgboost, train + validation","xgboost, train only",1239,1518,28.031918752266957,1.1933086495780226e-07,chi-square (continuity corrected),-0.017284296318509362

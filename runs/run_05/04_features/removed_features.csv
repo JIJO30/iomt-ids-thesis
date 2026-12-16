@@ -1,0 +1,8 @@
+dropped_feature,kept_partner,pearson_r
+Rate,Srate,1.0
+IPv,LLC,1.0
+ARP,LLC,-0.9999999999999943
+Std,Radius,0.9999726376162278
+Weight,Number,0.9997839588038078
+AVG,Tot size,0.9802088441465147
+UDP,Protocol Type,0.9769029985804333

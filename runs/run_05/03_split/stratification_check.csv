@@ -1,0 +1,5 @@
+split,test_%_of_pool,train_%_of_pool,validation_%_of_pool,largest_class_share_difference_pp
+block_70_15_15,14.98,70.04,14.98,0.1297563230080956
+block_70_20_10,20.02,70.04,9.95,0.29037864597723506
+block_two_way,14.98,85.02,,0.07482865357858332
+random_70_15_15,15.0,70.0,15.0,9.711584080529523e-05

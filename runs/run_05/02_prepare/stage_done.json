@@ -1,0 +1,17 @@
+{
+  "stage": 2,
+  "name": "prepare",
+  "seconds": 46.3,
+  "finished": "2026-12-15 22:52:54",
+  "summary": {
+    "train_rows": 7160831,
+    "train_unique_rows_kept": 4515080,
+    "train_duplicate_rows_removed": 2645751,
+    "train_conflicting_label_rows_removed": 0,
+    "test_rows": 1614182,
+    "test_rows_seen_in_train": 13533,
+    "test_rows_seen_in_train_%": 0.8383812977718745,
+    "missing_values_train": 0,
+    "missing_values_test": 0
+  }
+}

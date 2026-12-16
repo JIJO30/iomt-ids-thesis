@@ -34,6 +34,15 @@ def main():
            f'Dataset: {st.data_cfg["name"]}. Baseline model: XGBoost (class-weighted). Main protocol: `{main_split}` '
            '(whole blocks of consecutive rows, stratified), tuned by block-grouped cross-validation, headline numbers on '
            'the untouched OFFICIAL TEST files. All numbers are produced by the stage scripts; paths are relative to this folder.', '']
+    skip = s.get('skip_stages', [])
+    pool_cap = s['experiment_pool']['max_rows_per_class']
+    out.append(f'**Data used:** {"the ENTIRE de-duplicated official train (every row of every class)" if pool_cap is None else f"at most {pool_cap:,} rows per class"} '
+               f'for train / validation / internal test; '
+               f'{"a random subset of the official test (debug setting)" if s.get("debug", {}).get("official_test_rows") else "every row of the official test files"}. '
+               f'Hyperparameter CV uses up to {s["cv"]["tuning_rows_per_class"]:,} rows per class of the CV TRAIN part.')
+    if skip:
+        out.append(f'\n**Stages skipped in this run (settings.skip_stages):** {", ".join(map(str, skip))}.')
+    out.append('')
 
     def section(title, comment):
         out.extend(['', f'## {title}', f'*Professor comment / purpose: {comment}*', ''])
@@ -54,10 +63,11 @@ def main():
         if (run / path).exists():
             out.extend([f'![{caption}]({path.replace(" ", "%20")})', f'*{caption}*', ''])
 
-    section('0. Final baseline model and the check of the baseline choice (stage 14)',
+    with_tree = s.get('final_model', {}).get('decision_tree_check', True)
+    section('0. Final baseline model' + (' and the check of the baseline choice' if with_tree else '') + ' (stage 14)',
             'one baseline model, tuned; the final model is refit on train + validation after tuning')
-    out.append('XGBoost and a decision tree tuned by the same block-grouped CV, each trained on TRAIN only and on '
-               'TRAIN + VALIDATION, for every split seed. Official test, mean and std over seeds:\n')
+    out.append(('XGBoost and a decision tree tuned by the same block-grouped CV, each' if with_tree else 'XGBoost')
+               + ' trained on TRAIN only and on TRAIN + VALIDATION, for every split seed. Official test, mean and std over seeds:\n')
     table('14_final_model/comparison_summary.csv',
           ['task', 'model', 'macro_f1_mean', 'macro_f1_std', 'macro_f1_seed_ci95_low', 'macro_f1_seed_ci95_high', 'mcc_mean',
            'benign_false_alarm_rate_mean', 'attack_detection_rate_mean', 'internal_test_macro_f1_mean', 'model_KB_mean'])
@@ -72,8 +82,21 @@ def main():
                     md_table(pd.DataFrame(read_json(p)).T.reset_index().rename(columns={'index': 'task'})), ''])
     out.append(f'**Per-class F1 on the official test, seed {seed}:**\n')
     table('14_final_model/per_class_f1_first_seed_wide.csv', max_rows=40)
-    figure('14_final_model/final_model_comparison.png', 'Official-test macro-F1 per seed: XGBoost vs decision tree, train only vs train + validation')
+    figure('14_final_model/final_model_comparison.png', 'Official-test macro-F1 per seed, train only vs train + validation'
+           + (', XGBoost vs decision tree' if with_tree else ''))
 
+    proposed_model_section(out, section, table, figure, seed, skip)
+    baseline_sections(out, section, table, figure, run, s, seed, main_split, tasks, skip)
+
+    report = run / 'REPORT.md'
+    report.write_text('\n'.join(out) + '\n', encoding='utf-8')
+    st.files.append(str(report))
+    st.done()
+
+
+def proposed_model_section(out, section, table, figure, seed, skip):
+    if set(range(15, 19)) <= set(skip):
+        return
     section('P. Proposed model: CNN-GRU over consecutive flows (stages 15-18)',
             'proposed hybrid model vs the baseline and the reproduced reference model (research-plan task 3)')
     out.append('The proposed model classifies each flow from itself and the flows recorded just before it in the same '
@@ -104,6 +127,8 @@ def main():
     out.append('**Windows: raw rows of the pool per class:**\n')
     table('15_windows/windows_per_class.csv')
 
+
+def baseline_sections(out, section, table, figure, run, s, seed, main_split, tasks, skip):
     section('0b. Statistics of the stage-6 models trained on TRAIN only (official test, 95% confidence intervals)',
             'confidence intervals and spread over split seeds')
     table('08_statistics/headline_results_with_ci.csv',
@@ -198,19 +223,15 @@ def main():
     table('11_edge/xgboost_latency_by_batch_and_threads.csv', max_rows=40)
     figure('11_edge/size_vs_accuracy.png', 'Model size vs official-test macro-F1')
 
-    section('12. Reproducing published results', 'regenerate the results of the authors')
-    table('12_paper_reproduction/reproduced_results.csv')
-    table('12_paper_reproduction/reproduced_vs_reported.csv')
+    if 12 not in skip:
+        section('12. Reproducing published results', 'regenerate the results of the authors')
+        table('12_paper_reproduction/reproduced_results.csv')
+        table('12_paper_reproduction/reproduced_vs_reported.csv')
 
     section('13. Papers on this dataset and exact-class comparison',
-            'which papers predict attack types on this dataset; compare only the exact same class; papers that also test other datasets')
+            'which papers predict attack types on this dataset; compare only the exact same class')
     table('13_literature/papers_on_this_dataset.csv')
     table('13_literature/exact_class_comparison.csv', max_rows=120)
-
-    report = run / 'REPORT.md'
-    report.write_text('\n'.join(out) + '\n', encoding='utf-8')
-    st.files.append(str(report))
-    st.done()
 
 
 if __name__ == '__main__':

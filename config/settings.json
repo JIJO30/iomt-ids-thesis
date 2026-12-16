@@ -1,9 +1,12 @@
 {
   "_help": "Edit values here, not in the code. Every stage reads this file. Change run_name to keep old results.",
 
-  "run_name": "run_04",
+  "run_name": "run_05",
   "dataset": "ciciomt2024",
   "seed": 42,
+
+  "skip_stages": [12, 15, 16, 17, 18],
+  "_help_skip_stages": "Stages run.py leaves out. run_05 scope (decided 2026-12-15): the XGBoost baseline only, on the entire dataset. Paused: 12 paper reproduction (other models), 15-18 deep learning. Empty list = run everything.",
 
   "tasks": {
     "binary": "Benign vs Attack (2 classes)",
@@ -17,8 +20,8 @@
   },
 
   "experiment_pool": {
-    "_help": "Rows used for training experiments, drawn from the de-duplicated OFFICIAL TRAIN files as whole contiguous BLOCKS (see blocks). Small classes are kept whole. null = use every row (slow).",
-    "max_rows_per_class": 20000
+    "_help": "Rows used for training experiments, drawn from the de-duplicated OFFICIAL TRAIN files as whole contiguous BLOCKS (see blocks). Small classes are kept whole. null = use every row (run_05: the entire dataset; runs 1-4 used 20000).",
+    "max_rows_per_class": null
   },
 
   "blocks": {
@@ -48,8 +51,8 @@
 
   "cv": {
     "folds": 5,
-    "tuning_rows_per_class": 4000,
-    "_help_tuning": "CV runs on a per-class subsample of the cv_split TRAIN part. With block splits the folds are GROUPED by block (StratifiedGroupKFold), so rows of one block never sit in both the fitting and the scoring fold.",
+    "tuning_rows_per_class": 20000,
+    "_help_tuning": "CV runs on a per-class subsample of the cv_split TRAIN part (run_05: up to 20000 rows per class, small classes whole; 8 settings x 5 folds x 3 tasks on all 3.8 M rows would take many hours on this CPU, as the GPU cannot be used by this XGBoost build). The tuned settings are then trained, validated and tested on every row. With block splits the folds are GROUPED by block (StratifiedGroupKFold), so rows of one block never sit in both the fitting and the scoring fold.",
     "tie_tolerance": 0.002,
     "_help_tie": "Hyperparameter settings whose mean CV macro-F1 is within tie_tolerance (0.2 percentage points, the same tolerance as feature reduction) of the best are treated as equal, and the SMALLEST model among them is chosen (lightweight goal)."
   },
@@ -69,6 +72,11 @@
   "max_boost_rounds": 1000,
   "early_stopping_rounds": 30,
   "n_jobs": -1,
+
+  "final_model": {
+    "decision_tree_check": false,
+    "_help": "Stage 14 refits XGBoost on train + validation. decision_tree_check = also tune and train the decision tree that checked the baseline choice (done in run_04; off in the XGBoost-only scope)."
+  },
 
   "decision_tree_grid": {
     "_help": "Stage 14: the decision tree that checks the baseline choice is tuned with the same block-grouped CV, rows, folds, class weighting and tie rule as XGBoost in stage 5. null = no depth limit.",
@@ -116,7 +124,9 @@
 
   "balance": {
     "tasks": ["binary", "attack_type"],
-    "strategies": ["natural", "capped", "undersample_equal", "oversample_equal", "class_weight"]
+    "strategies": ["natural", "capped", "undersample_equal", "class_weight"],
+    "capped_rows_per_class": 20000,
+    "_help": "natural = every TRAIN row, unweighted; capped = large classes cut to capped_rows_per_class rows (the reduced classes of runs 1-4); undersample_equal = every class cut to the smallest; class_weight = every TRAIN row, weighted (main model). oversample_equal (copying rows up to the largest class) is left out on the entire dataset: about 22 M rows, more than this PC's memory; class_weight gives each class the same total influence without copies."
   },
 
   "edge": {
@@ -125,8 +135,8 @@
     "batch_size": 1024,
     "batch_sizes": [1, 64, 1024],
     "thread_counts": [1, 4],
-    "light_models": ["decision_tree", "random_forest_small", "logistic_regression", "mlp_small"],
-    "_help_light_models": "Not baselines: shown only as the evidence for choosing XGBoost as the single baseline."
+    "light_models": [],
+    "_help_light_models": "Not baselines: shown only as the evidence for choosing XGBoost as the single baseline (run_04 used decision_tree, random_forest_small, logistic_regression, mlp_small). Empty in the XGBoost-only scope."
   },
 
   "paper_reproduction": {

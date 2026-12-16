@@ -1,0 +1,11 @@
+{
+  "stage": 4,
+  "name": "features",
+  "seconds": 146.7,
+  "finished": "2026-12-15 22:55:39",
+  "summary": {
+    "kept": 38,
+    "removed": 7,
+    "proposed": 10
+  }
+}

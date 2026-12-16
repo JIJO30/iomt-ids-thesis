@@ -2,7 +2,8 @@
 
 Code and results of an MSc thesis, *Enabling IoMT Security on Edge Nodes via Intelligent Traffic
 Classification*. **Progress, dated updates and an index of all runs: [PROGRESS.md](PROGRESS.md).**
-Latest full report: [runs/run_04/REPORT.md](runs/run_04/REPORT.md).
+Latest full report: [runs/run_05/REPORT.md](runs/run_05/REPORT.md) (XGBoost baseline on the entire dataset).
+The previous run with the deep-learning stages: [runs/run_04/REPORT.md](runs/run_04/REPORT.md).
 
 A stage-by-stage pipeline that you run yourself, one stage at a time, and inspect between stages.
 Every stage prints what it does, which professor comment it answers, its results, and the files it wrote.
@@ -56,6 +57,14 @@ before running again.
 Since run_04 (Dec 2026) the pipeline is the **XGBoost baseline** of the thesis, with a time-order-safe
 (block) protocol and the full set of statistics. Code used for run_01 to run_03 is kept in
 `archive/code_used_for_run_01-03` (old numbering: sanity was stage 8 ... report stage 13).
+
+**Current scope (run_05, from 16 Dec 2026): the XGBoost baseline only, on the entire dataset.** Every
+de-duplicated official-train row is used for train / validation / internal test (`experiment_pool.max_rows_per_class: null`),
+and every official-test row for the headline numbers. Stages listed in `settings.json -> skip_stages`
+(12 paper reproduction with other models, 15-18 deep learning) are paused: `run.py` skips them, and
+their code stays in the repository. The comparison models of stages 11 and 14 are switched off in
+`edge.light_models` and `final_model.decision_tree_check`. Stage 6 resumes after an interruption:
+models already saved with the same tuned settings are reused.
 
 | # | Stage | What you see | Professor comments |
 |---|---|---|---|

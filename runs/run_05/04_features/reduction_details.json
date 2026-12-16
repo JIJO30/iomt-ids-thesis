@@ -1,0 +1,93 @@
+{
+  "threshold": 0.95,
+  "tolerance": 0.002,
+  "baseline_validation_macro_f1": {
+    "binary": 0.9904094633624918,
+    "attack_type": 0.8952304671239517
+  },
+  "decisions": [
+    {
+      "feature": "Rate",
+      "kept_partner": "Srate",
+      "pearson_r": 1.0,
+      "binary_macro_f1_change_pp": -0.01719326168606594,
+      "attack_type_macro_f1_change_pp": 0.2234120670859041,
+      "decision": "removed"
+    },
+    {
+      "feature": "IPv",
+      "kept_partner": "LLC",
+      "pearson_r": 1.0,
+      "binary_macro_f1_change_pp": 0.02723579602486037,
+      "attack_type_macro_f1_change_pp": -0.1558157708169694,
+      "decision": "removed"
+    },
+    {
+      "feature": "ARP",
+      "kept_partner": "LLC",
+      "pearson_r": -0.9999999999999943,
+      "binary_macro_f1_change_pp": -0.00671088248762608,
+      "attack_type_macro_f1_change_pp": -0.1571833065062922,
+      "decision": "removed"
+    },
+    {
+      "feature": "Std",
+      "kept_partner": "Radius",
+      "pearson_r": 0.9999726376162278,
+      "binary_macro_f1_change_pp": 0.01984610660673569,
+      "attack_type_macro_f1_change_pp": -0.04878274800593774,
+      "decision": "removed"
+    },
+    {
+      "feature": "Weight",
+      "kept_partner": "Number",
+      "pearson_r": 0.9997839588038078,
+      "binary_macro_f1_change_pp": 0.023218054937712562,
+      "attack_type_macro_f1_change_pp": -0.0680675939939035,
+      "decision": "removed"
+    },
+    {
+      "feature": "IAT",
+      "kept_partner": "Number",
+      "pearson_r": 0.9982871124747928,
+      "binary_macro_f1_change_pp": -0.9325308015811551,
+      "attack_type_macro_f1_change_pp": -14.541025174874655,
+      "decision": "KEPT (removal loses information)"
+    },
+    {
+      "feature": "AVG",
+      "kept_partner": "Tot size",
+      "pearson_r": 0.9802088441465147,
+      "binary_macro_f1_change_pp": 0.007124831103300089,
+      "attack_type_macro_f1_change_pp": -0.14306846472745827,
+      "decision": "removed"
+    },
+    {
+      "feature": "UDP",
+      "kept_partner": "Protocol Type",
+      "pearson_r": 0.9769029985804333,
+      "binary_macro_f1_change_pp": 0.013339878305029806,
+      "attack_type_macro_f1_change_pp": -0.052002352396873786,
+      "decision": "removed"
+    },
+    {
+      "feature": "Magnitue",
+      "kept_partner": "Tot size",
+      "pearson_r": 0.9610098183725677,
+      "binary_macro_f1_change_pp": -0.015825422164783554,
+      "attack_type_macro_f1_change_pp": -0.3106341532182144,
+      "decision": "KEPT (removal loses information)"
+    },
+    {
+      "feature": "Covariance",
+      "kept_partner": "Radius",
+      "pearson_r": 0.9606255176256701,
+      "binary_macro_f1_change_pp": -0.001194783363356322,
+      "attack_type_macro_f1_change_pp": -0.2132960731812572,
+      "decision": "KEPT (removal loses information)"
+    }
+  ],
+  "constant_on_train": [
+    "Drate"
+  ]
+}

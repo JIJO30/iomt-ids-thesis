@@ -11,13 +11,76 @@ This page is updated at the end of every working session. Newest entries come fi
 | # | Task (from the proposal) | Status | Where |
 |---|---|---|---|
 | 1 | Literature review and dataset study | In progress | [literature/](literature/), dataset study in stages 1 to 3 |
-| 2 | Pre-processing and baseline model, tuned | Done: XGBoost confirmed, final model refit on train + validation (run_04) | [README](README.md), [run_04 report](runs/run_04/REPORT.md) |
-| 3 | Proposed hybrid deep-learning model: design, training, first evaluation | First evaluation done: below the baseline; IAT leakage found; protocol decision open | stages 15 to 18, [run_04 report](runs/run_04/REPORT.md) |
+| 2 | Pre-processing and baseline model, tuned | Done: XGBoost trained, validated and tested on the entire dataset (run_05) | [README](README.md), [run_05 report](runs/run_05/REPORT.md) |
+| 3 | Proposed hybrid deep-learning model: design, training, first evaluation | Paused since 16 Dec (baseline first). First evaluation in run_04: below the baseline; IAT leakage found | stages 15 to 18, [run_04 report](runs/run_04/REPORT.md) |
 | 4 | Edge deployment on a real device | Not started (latency on a PC is measured in stage 11) | `edge/` |
 | 5 | Analysis and comparison | Not started | |
 | 6 | Thesis writing | Not started | |
 
 ## Updates
+
+### 2026-12-16: XGBoost baseline on the entire dataset (run_05)
+- **Scope (decided 16 Dec):** only the XGBoost baseline, trained, validated and tested on the whole
+  dataset, answering every supervisor comment except testing on other datasets. Paused: deep learning
+  (stages 15 to 18), paper reproduction with other models (12), and the comparison models of stages 11 and 14.
+- **Data:** every de-duplicated official-train row (4.5 M; 3.0 M in the training blocks, against 0.21 M
+  in run_04) and every official-test row (1.6 M). Same block protocol and 3 split seeds as run_04.
+- **Compromises, all CPU-bound** (this XGBoost build needs CUDA 13 and the laptop driver supports 12.7):
+  - hyperparameter CV uses up to 20,000 rows per class (block-grouped 5-fold, 120 fits, 35 min)
+  - the oversampling arm of the balancing study is dropped (about 22 M rows)
+  - training, testing and statistics took 4.1 hours
+- **Official test, final model (refit on train + validation), mean ± std over 3 seeds:**
+
+  | Task | Macro-F1 | run_04 | MCC | Benign false alarms | Attacks detected |
+  |---|---|---|---|---|---|
+  | Binary | 0.986 ± 0.002 | 0.977 | 0.972 | 2.5% | 99.93% |
+  | 6 categories | 0.924 ± 0.004 | 0.885 | 0.996 | 4.3% | 99.96% |
+  | 19 classes | 0.928 ± 0.008 | 0.857 | 0.995 | 5.4% | 99.97% |
+
+  Trained on train only: 0.988, 0.920 and 0.916. Refitting on train + validation helps the 19-class model
+  (+1.2 points, std 0.022 down to 0.008). It costs the binary model 0.2 points (false alarms 1.8% to 2.5%).
+- **More data is the main gain.** The learning curve (19 classes, official test) rises from 0.73 (1% of
+  the training rows) to 0.87 (25%), 0.929 (50%) and 0.935 (100%). The MQTT DoS vs DDoS publish floods,
+  the main error in run_04 (recall 0.24), are now at F1 0.995.
+- **Remaining weak classes (19 classes, seed 42):**
+  - ARP_Spoofing, F1 0.59: 3% of benign rows are labelled as it, which is most of the benign false alarms
+  - Recon-VulScan, F1 0.68: 17% of its rows are taken for benign
+  - Recon-Ping_Sweep 0.80 and Recon-OS_Scan 0.82: OS scan is confused with port scan
+- **Too good to be true?**
+  - With shuffled labels the model is at chance level (19 classes 0.020).
+  - Internal test now overstates the official test by only 0.4 to 2.7 points (5 to 9 in run_04).
+  - A random split still inflates the internal test (0.950 against 0.925 with blocks). On the official test it
+    is level with the block split for seed 42 (0.938 against 0.935; McNemar p = 0.19).
+  - 70/15/15 and 70/20/10 give the same model (McNemar p = 0.23 to 1.0).
+  - Without IAT, Number and Weight the 19-class score is 0.690 and the binary 0.969, so the IAT question
+    stays open.
+- **Class balancing (seed 42, 19 classes, official test):**
+  - class weights 0.935
+  - capped at 20,000 rows per class 0.892
+  - undersampled to equal size 0.815
+  - natural (unweighted) 0.774
+
+  Unweighted training is unstable on the full data: validation loss jumps from 0.23 at round 8 to 2.96 at
+  round 60. Without early stopping it never beats 0.79
+  ([check](runs/run_05/10_balance/natural_rounds_check.csv)), so the lead of class weighting is real.
+  For the binary task all strategies are within 2 points. Undersampling there gives 0.0% false alarms but
+  misses 0.14% of attacks.
+- **Binary threshold:** the default 0.5 is already best. At 0.5 validation false alarms are only 0.2%, so
+  the false-alarm-target thresholds now loosen the model (1% target: 3.2% false alarms on the official test).
+- **Features:** removing the 7 correlated features costs 0.4 points on 19 classes, 0.4 on binary, and
+  gains 0.2 on 6 categories, so the main model keeps all features.
+- **Size and speed (this PC, one row at a time):**
+
+  | Task | Size | Time per row |
+  |---|---|---|
+  | Binary | 0.9 MB | 0.15 ms |
+  | 6 categories | 3.6 MB | 0.29 ms |
+  | 19 classes | 9.8 MB (26 MB of RAM) | 0.84 ms |
+
+  The 19-class model is 6 times larger than in run_04 (229 rounds instead of 44), the price of the extra accuracy.
+- **Exact-class comparison** (Gueriani 2025, 6 families): within 2 points on Benign, DDoS, DoS, MQTT and
+  Recon. Spoofing is 0.62 against their 1.00, but they evaluate on their own balanced sample, not the
+  official test files.
 
 ### 2026-12-15 (night): first results of the proposed model, and a leakage finding
 - **Built stages 15 to 18:**
@@ -145,19 +208,21 @@ This page is updated at the end of every working session. Newest entries come fi
 
 | Run | Date | Split protocol | Official test macro-F1, 19 classes | Official test macro-F1, binary | Report |
 |---|---|---|---|---|---|
+| run_05 | 2026-12-16 | as run_04, on the **entire** dataset (3.0 M training rows); XGBoost only | 0.928 (final model); 0.916 (block, train only); 0.938 (random) | 0.986 (final model); 0.988 (block, train only); 0.987 (random) | [REPORT](runs/run_05/REPORT.md) |
 | run_04 | 2026-12-15 | **block** 70/15/15 (main), block 70/20/10, block 2-way, random 70/15/15; 3 seeds | 0.857 (final model); 0.844 (block, train only); 0.901 (random) | 0.977 (final model); 0.976 (block, train only); 0.978 (random) | [REPORT](runs/run_04/REPORT.md) |
 | run_03 | 2026-11-11 | random 70/15/15, 70/20/10, 2-way; 3 seeds | 0.914 | 0.981 | [results](runs/run_03/07_evaluate/) |
 | run_02 | 2026-11-10 | random 70/15/15, 70/20/10, 2-way; 3 seeds | 0.899 | 0.985 | [REPORT](runs/run_02/REPORT.md) |
 | run_01 | 2026-11-07 | random 70/15/15, 70/20/10, 2-way; 1 seed | 0.881 | 0.971 | [REPORT](runs/run_01/REPORT.md) |
 
-Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the archived code.
+Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the archived code. Runs 1 to 4
+used at most 20,000 rows per class (run_04: 214,519 training rows).
 
 ## Supervisor's comments and where they are answered
 
-| Comment | Where (stage, run_04 report section) | Status |
+| Comment | Where (stage, run_05 report section) | Status |
 |---|---|---|
-| Works on multiple datasets; general purpose | `config/datasets/`; planned after CICIoMT2024 is finished | Planned |
-| Lightweight | 5 (smallest model among ties), 11, 14 | Done |
+| Works on multiple datasets; general purpose | `config/datasets/` | Set aside for now (decided 16 Dec) |
+| Lightweight | 5 (smallest model among ties), 11, 14 | Done; the full-data models are larger (see 2026-12-16) |
 | Edge deployable (main goal) | 11 (PC); real device in task 4 | Partly |
 | Reduce features only when strongly correlated | 4 | Done |
 | Confusion matrix | 7 | Done |
@@ -165,8 +230,8 @@ Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the arc
 | Data split and its effects; 70/15/15 vs 70/20/10 | 3, 7 | Done |
 | Stratification | 3 | Done |
 | Loss function; loss vs rounds | 6 | Done |
-| Regenerate a paper's results | 12 | Done |
-| Test on an external dataset | after CICIoMT2024 | Planned |
+| Regenerate a paper's results | 12 (run_04 report) | Done in run_04; paused in run_05 (other models) |
+| Test on an external dataset | | Set aside for now (decided 16 Dec) |
 | Cross-validation only with a 2-way split; is CV happening | 5 | Done |
 | Results too good to be true | 2, 3, 9 | Done |
 | R-squared CV for the binary classifier | 5 | Done |
@@ -176,8 +241,8 @@ Values are for the 70/15/15 split, averaged over seeds. Runs 1 to 3 used the arc
 
 ## Next steps
 - Fill the per-class results of the remaining papers in `literature/` (task 1).
-- Decide whether IAT, Number and Weight are treated as leakage and removed for every model (baseline and
-  proposed), and test window models on mixed traffic streams, so the comparison measures real traffic
-  properties.
-- Improve the proposed model under that protocol (task 3).
-- External datasets once CICIoMT2024 is complete.
+- Decide whether IAT, Number and Weight are treated as leakage (without them the full-data 19-class
+  model scores 0.690 instead of 0.935).
+- The full-data 19-class model is 9.8 MB; a smaller variant (fewer rounds or a size limit) may be needed
+  for the edge device (task 4).
+- Task 3 (proposed model) resumes when the baseline is signed off. Other datasets are set aside for now.

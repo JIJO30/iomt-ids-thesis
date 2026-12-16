@@ -1,0 +1,20 @@
+{
+  "stage": 14,
+  "name": "final_model",
+  "seconds": 1822.1,
+  "finished": "2026-12-16 04:15:28",
+  "summary": {
+    "binary": {
+      "xgboost, train only": 0.9878,
+      "xgboost, train + validation": 0.986
+    },
+    "category": {
+      "xgboost, train only": 0.9197,
+      "xgboost, train + validation": 0.9236
+    },
+    "attack_type": {
+      "xgboost, train only": 0.9157,
+      "xgboost, train + validation": 0.9275
+    }
+  }
+}

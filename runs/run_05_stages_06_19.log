@@ -1,0 +1,1634 @@
+﻿
+============================================================
+  STAGE 6: TRAIN
+============================================================
+Professor comments answered in this stage:
+  - Generate graphs between classification losses and number of rounds
+  - Loss function
+  - Change the data split and compare the result (models for each split)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\06_train
+
+Training binary__block_70_15_15__seed42__all: 3,032,644 train rows, 648,809 validation rows, 2 classes, class weighting = balanced ...
+  kept 282 rounds (282 trees), 905 KB, 53.3s, train loss 0.0016, validation loss 0.00400586963048304
+
+Training binary__block_70_20_10__seed42__all: 3,032,644 train rows, 430,639 validation rows, 2 classes, class weighting = balanced ...
+  kept 280 rounds (280 trees), 899 KB, 50.4s, train loss 0.0016, validation loss 0.00464910546083055
+
+Training binary__block_two_way__seed42__all: 3,681,453 train rows, 0 validation rows, 2 classes, class weighting = balanced ...
+  kept 150 rounds (150 trees), 477 KB, 29.9s, train loss 0.0029, validation loss None
+
+Training binary__random_70_15_15__seed42__all: 3,031,111 train rows, 649,524 validation rows, 2 classes, class weighting = balanced ...
+  kept 437 rounds (437 trees), 1394 KB, 78.2s, train loss 0.0010, validation loss 0.0033145537808168
+
+Training binary__block_70_15_15__seed42__correlation_reduced: 3,032,644 train rows, 648,809 validation rows, 2 classes, class weighting = balanced ...
+  kept 328 rounds (328 trees), 1056 KB, 53.7s, train loss 0.0014, validation loss 0.00408610335184687
+
+Training binary__block_70_15_15__seed42__without_leakage_suspects: 3,032,644 train rows, 648,809 validation rows, 2 classes, class weighting = balanced ...
+  kept 287 rounds (287 trees), 1028 KB, 50.5s, train loss 0.0042, validation loss 0.007872809871871
+
+Training category__block_70_15_15__seed42__all: 3,032,644 train rows, 648,809 validation rows, 6 classes, class weighting = balanced ...
+  kept 209 rounds (1254 trees), 3591 KB, 178.0s, train loss 0.0016, validation loss 0.00613367083075076
+
+Training category__block_70_20_10__seed42__all: 3,032,644 train rows, 430,639 validation rows, 6 classes, class weighting = balanced ...
+  kept 210 rounds (1260 trees), 3605 KB, 174.2s, train loss 0.0016, validation loss 0.00671399884354761
+
+Training category__block_two_way__seed42__all: 3,681,453 train rows, 0 validation rows, 6 classes, class weighting = balanced ...
+  kept 66 rounds (396 trees), 1215 KB, 58.9s, train loss 0.0047, validation loss None
+
+Training category__random_70_15_15__seed42__all: 3,031,111 train rows, 649,524 validation rows, 6 classes, class weighting = balanced ...
+  kept 258 rounds (1548 trees), 4448 KB, 212.2s, train loss 0.0013, validation loss 0.00426446482578741
+
+Training category__block_70_15_15__seed42__correlation_reduced: 3,032,644 train rows, 648,809 validation rows, 6 classes, class weighting = balanced ...
+  kept 197 rounds (1182 trees), 3409 KB, 156.9s, train loss 0.0017, validation loss 0.00594081193084637
+
+Training category__block_70_15_15__seed42__without_leakage_suspects: 3,032,644 train rows, 648,809 validation rows, 6 classes, class weighting = balanced ...
+  kept 608 rounds (3648 trees), 12526 KB, 462.7s, train loss 0.3158, validation loss 0.33643933402999654
+
+Training attack_type__block_70_15_15__seed42__all: 3,032,644 train rows, 648,809 validation rows, 19 classes, class weighting = balanced ...
+  kept 229 rounds (4351 trees), 9847 KB, 561.2s, train loss 0.0039, validation loss 0.01269033568971576
+
+Training attack_type__block_70_20_10__seed42__all: 3,032,644 train rows, 430,639 validation rows, 19 classes, class weighting = balanced ...
+  kept 230 rounds (4370 trees), 9889 KB, 564.5s, train loss 0.0039, validation loss 0.01282196729683378
+
+Training attack_type__block_two_way__seed42__all: 3,681,453 train rows, 0 validation rows, 19 classes, class weighting = balanced ...
+  kept 61 rounds (1159 trees), 2937 KB, 161.4s, train loss 0.0090, validation loss None
+
+Training attack_type__random_70_15_15__seed42__all: 3,031,111 train rows, 649,524 validation rows, 19 classes, class weighting = balanced ...
+  kept 273 rounds (5187 trees), 11561 KB, 640.6s, train loss 0.0036, validation loss 0.00839014240858319
+
+Training attack_type__block_70_15_15__seed42__correlation_reduced: 3,032,644 train rows, 648,809 validation rows, 19 classes, class weighting = balanced ...
+  kept 185 rounds (3515 trees), 8128 KB, 431.8s, train loss 0.0044, validation loss 0.01228563839501785
+
+Training attack_type__block_70_15_15__seed42__without_leakage_suspects: 3,032,644 train rows, 648,809 validation rows, 19 classes, class weighting = balanced ...
+  kept 334 rounds (6346 trees), 19700 KB, 774.8s, train loss 0.3305, validation loss 0.36569601115143197
+
+Training binary__block_70_15_15__seed7__all: 3,031,038 train rows, 650,704 validation rows, 2 classes, class weighting = balanced ...
+  kept 332 rounds (332 trees), 1054 KB, 59.4s, train loss 0.0016, validation loss 0.00330743253021242
+
+Training binary__block_70_20_10__seed7__all: 3,031,038 train rows, 432,807 validation rows, 2 classes, class weighting = balanced ...
+  kept 371 rounds (371 trees), 1174 KB, 63.7s, train loss 0.0014, validation loss 0.00311771247745959
+
+Training binary__block_two_way__seed7__all: 3,681,742 train rows, 0 validation rows, 2 classes, class weighting = balanced ...
+  kept 150 rounds (150 trees), 492 KB, 28.7s, train loss 0.0028, validation loss None
+
+Training binary__random_70_15_15__seed7__all: 3,031,111 train rows, 649,524 validation rows, 2 classes, class weighting = balanced ...
+  kept 407 rounds (407 trees), 1310 KB, 74.4s, train loss 0.0011, validation loss 0.00326306312932966
+
+Training category__block_70_15_15__seed7__all: 3,031,038 train rows, 650,704 validation rows, 6 classes, class weighting = balanced ...
+  kept 127 rounds (762 trees), 2253 KB, 127.8s, train loss 0.0028, validation loss 0.00631700706872897
+
+Training category__block_70_20_10__seed7__all: 3,031,038 train rows, 432,807 validation rows, 6 classes, class weighting = balanced ...
+  kept 127 rounds (762 trees), 2253 KB, 113.4s, train loss 0.0028, validation loss 0.00700143749726614
+
+Training category__block_two_way__seed7__all: 3,681,742 train rows, 0 validation rows, 6 classes, class weighting = balanced ...
+  kept 66 rounds (396 trees), 1208 KB, 59.8s, train loss 0.0047, validation loss None
+
+Training category__random_70_15_15__seed7__all: 3,031,111 train rows, 649,524 validation rows, 6 classes, class weighting = balanced ...
+  kept 266 rounds (1596 trees), 4600 KB, 216.4s, train loss 0.0013, validation loss 0.00425548322191576
+
+Training attack_type__block_70_15_15__seed7__all: 3,031,038 train rows, 650,704 validation rows, 19 classes, class weighting = balanced ...
+  kept 144 rounds (2736 trees), 6358 KB, 389.3s, train loss 0.0055, validation loss 0.01142531834747838
+
+Training attack_type__block_70_20_10__seed7__all: 3,031,038 train rows, 432,807 validation rows, 19 classes, class weighting = balanced ...
+  kept 146 rounds (2774 trees), 6442 KB, 387.1s, train loss 0.0054, validation loss 0.01135909449182844
+
+Training attack_type__block_two_way__seed7__all: 3,681,742 train rows, 0 validation rows, 19 classes, class weighting = balanced ...
+  kept 61 rounds (1159 trees), 2923 KB, 161.2s, train loss 0.0091, validation loss None
+
+Training attack_type__random_70_15_15__seed7__all: 3,031,111 train rows, 649,524 validation rows, 19 classes, class weighting = balanced ...
+  kept 271 rounds (5149 trees), 11602 KB, 637.2s, train loss 0.0036, validation loss 0.00839120954576962
+
+Training binary__block_70_15_15__seed2024__all: 3,032,135 train rows, 649,091 validation rows, 2 classes, class weighting = balanced ...
+  kept 188 rounds (188 trees), 596 KB, 37.5s, train loss 0.0020, validation loss 0.00568166411696379
+
+Training binary__block_70_20_10__seed2024__all: 3,032,135 train rows, 432,154 validation rows, 2 classes, class weighting = balanced ...
+  kept 127 rounds (127 trees), 403 KB, 27.5s, train loss 0.0026, validation loss 0.00744582457995771
+
+Training binary__block_two_way__seed2024__all: 3,681,226 train rows, 0 validation rows, 2 classes, class weighting = balanced ...
+  kept 150 rounds (150 trees), 473 KB, 28.4s, train loss 0.0026, validation loss None
+
+Training binary__random_70_15_15__seed2024__all: 3,031,111 train rows, 649,524 validation rows, 2 classes, class weighting = balanced ...
+  kept 398 rounds (398 trees), 1264 KB, 69.3s, train loss 0.0012, validation loss 0.00320795333105935
+
+Training category__block_70_15_15__seed2024__all: 3,032,135 train rows, 649,091 validation rows, 6 classes, class weighting = balanced ...
+  kept 135 rounds (810 trees), 2366 KB, 121.0s, train loss 0.0022, validation loss 0.00650817503382933
+
+Training category__block_70_20_10__seed2024__all: 3,032,135 train rows, 432,154 validation rows, 6 classes, class weighting = balanced ...
+  kept 99 rounds (594 trees), 1752 KB, 93.3s, train loss 0.0030, validation loss 0.00780150253954649
+
+Training category__block_two_way__seed2024__all: 3,681,226 train rows, 0 validation rows, 6 classes, class weighting = balanced ...
+  kept 66 rounds (396 trees), 1197 KB, 58.0s, train loss 0.0042, validation loss None
+
+Training category__random_70_15_15__seed2024__all: 3,031,111 train rows, 649,524 validation rows, 6 classes, class weighting = balanced ...
+  kept 295 rounds (1770 trees), 5098 KB, 237.9s, train loss 0.0011, validation loss 0.00430572985164266
+
+Training attack_type__block_70_15_15__seed2024__all: 3,032,135 train rows, 649,091 validation rows, 19 classes, class weighting = balanced ...
+  kept 172 rounds (3268 trees), 7419 KB, 430.1s, train loss 0.0046, validation loss 0.01070244749554673
+
+Training attack_type__block_70_20_10__seed2024__all: 3,032,135 train rows, 432,154 validation rows, 19 classes, class weighting = balanced ...
+  kept 172 rounds (3268 trees), 7419 KB, 439.1s, train loss 0.0046, validation loss 0.01310450951016812
+
+Training attack_type__block_two_way__seed2024__all: 3,681,226 train rows, 0 validation rows, 19 classes, class weighting = balanced ...
+  kept 61 rounds (1159 trees), 2933 KB, 158.9s, train loss 0.0087, validation loss None
+
+Training attack_type__random_70_15_15__seed2024__all: 3,031,111 train rows, 649,524 validation rows, 19 classes, class weighting = balanced ...
+  kept 260 rounds (4940 trees), 11097 KB, 639.4s, train loss 0.0038, validation loss 0.00847625413121159
+
+--- Trained models ---
+                                                         model_id         task            split               feature_set loss_function  rounds_kept  trees  split_nodes  leaves  max_tree_depth  mean_leaf_depth  comparisons_per_row_upper_bound  model_bytes  fit_seconds  train_rows  validation_rows  final_train_loss  final_validation_loss
+0                             binary__block_70_15_15__seed42__all       binary   block_70_15_15                       all       logloss          282    282        10744   11026               6           5.6229                             1692       926908      53.2900     3032644           648809            0.0016                 0.0040
+1                             binary__block_70_20_10__seed42__all       binary   block_70_20_10                       all       logloss          280    280        10675   10955               6           5.6241                             1680       920828      50.3500     3032644           430639            0.0016                 0.0046
+2                              binary__block_two_way__seed42__all       binary    block_two_way                       all       logloss          150    150         5645    5795               6           5.6411                              900       488554      29.8900     3681453                0            0.0029                    NaN
+3                            binary__random_70_15_15__seed42__all       binary  random_70_15_15                       all       logloss          437    437        16518   16955               6           5.6232                             2622      1427126      78.2100     3031111           649524            0.0010                 0.0033
+4             binary__block_70_15_15__seed42__correlation_reduced       binary   block_70_15_15       correlation_reduced       logloss          328    328        12543   12871               6           5.6330                             1968      1081173      53.6800     3032644           648809            0.0014                 0.0041
+5        binary__block_70_15_15__seed42__without_leakage_suspects       binary   block_70_15_15  without_leakage_suspects       logloss          287    287        12536   12823               6           5.7199                             1722      1052270      50.5200     3032644           648809            0.0042                 0.0079
+6                           category__block_70_15_15__seed42__all     category   block_70_15_15                       all      mlogloss          209   1254        41306   42560               6           5.5410                             7524      3676911     177.9900     3032644           648809            0.0016                 0.0061
+7                           category__block_70_20_10__seed42__all     category   block_70_20_10                       all      mlogloss          210   1260        41463   42723               6           5.5400                             7560      3691736     174.1900     3032644           430639            0.0016                 0.0067
+8                            category__block_two_way__seed42__all     category    block_two_way                       all      mlogloss           66    396        14258   14654               6           5.5974                             2376      1244201      58.8800     3681453                0            0.0047                    NaN
+9                          category__random_70_15_15__seed42__all     category  random_70_15_15                       all      mlogloss          258   1548        51232   52780               6           5.5432                             9288      4555218     212.2200     3031111           649524            0.0013                 0.0043
+10          category__block_70_15_15__seed42__correlation_reduced     category   block_70_15_15       correlation_reduced      mlogloss          197   1182        39299   40481               6           5.5509                             7092      3490641     156.8700     3032644           648809            0.0017                 0.0059
+11     category__block_70_15_15__seed42__without_leakage_suspects     category   block_70_15_15  without_leakage_suspects      mlogloss          608   3648       151501  155149               6           5.6966                            21888     12826403     462.6700     3032644           648809            0.3158                 0.3364
+12                       attack_type__block_70_15_15__seed42__all  attack_type   block_70_15_15                       all      mlogloss          229   4351       104052  108403               6           5.3489                            26106     10083356     561.1900     3032644           648809            0.0039                 0.0127
+13                       attack_type__block_70_20_10__seed42__all  attack_type   block_70_20_10                       all      mlogloss          230   4370       104487  108857               6           5.3489                            26220     10126066     564.4700     3032644           430639            0.0039                 0.0128
+14                        attack_type__block_two_way__seed42__all  attack_type    block_two_way                       all      mlogloss           61   1159        32430   33589               6           5.3807                             6954      3007307     161.3600     3681453                0            0.0090                    NaN
+15                      attack_type__random_70_15_15__seed42__all  attack_type  random_70_15_15                       all      mlogloss          273   5187       121367  126554               6           5.3430                            31122     11838522     640.6300     3031111           649524            0.0036                 0.0084
+16       attack_type__block_70_15_15__seed42__correlation_reduced  attack_type   block_70_15_15       correlation_reduced      mlogloss          185   3515        86659   90174               6           5.3602                            21090      8322950     431.8200     3032644           648809            0.0044                 0.0123
+17  attack_type__block_70_15_15__seed42__without_leakage_suspects  attack_type   block_70_15_15  without_leakage_suspects      mlogloss          334   6346       232119  238465               6           5.6560                            38076     20172466     774.8300     3032644           648809            0.3305                 0.3657
+18                             binary__block_70_15_15__seed7__all       binary   block_70_15_15                       all       logloss          332    332        12475   12807               6           5.6293                             1992      1079322      59.4000     3031038           650704            0.0016                 0.0033
+19                             binary__block_70_20_10__seed7__all       binary   block_70_20_10                       all       logloss          371    371        13881   14252               6           5.6252                             2226      1201997      63.7300     3031038           432807            0.0014                 0.0031
+20                              binary__block_two_way__seed7__all       binary    block_two_way                       all       logloss          150    150         5866    6016               6           5.6587                              900       503589      28.7300     3681742                0            0.0028                    NaN
+21                            binary__random_70_15_15__seed7__all       binary  random_70_15_15                       all       logloss          407    407        15563   15970               6           5.6294                             2442      1341364      74.3700     3031111           649524            0.0011                 0.0033
+22                           category__block_70_15_15__seed7__all     category   block_70_15_15                       all      mlogloss          127    762        26168   26930               6           5.5731                             4572      2307238     127.7700     3031038           650704            0.0028                 0.0063
+23                           category__block_70_20_10__seed7__all     category   block_70_20_10                       all      mlogloss          127    762        26168   26930               6           5.5731                             4572      2307238     113.4200     3031038           432807            0.0028                 0.0070
+24                            category__block_two_way__seed7__all     category    block_two_way                       all      mlogloss           66    396        14155   14551               6           5.5943                             2376      1237190      59.7900     3681742                0            0.0047                    NaN
+25                          category__random_70_15_15__seed7__all     category  random_70_15_15                       all      mlogloss          266   1596        53033   54629               6           5.5415                             9576      4710902     216.4400     3031111           649524            0.0013                 0.0043
+26                        attack_type__block_70_15_15__seed7__all  attack_type   block_70_15_15                       all      mlogloss          144   2736        67919   70655               6           5.3526                            16416      6510296     389.2700     3031038           650704            0.0055                 0.0114
+27                        attack_type__block_70_20_10__seed7__all  attack_type   block_70_20_10                       all      mlogloss          146   2774        68809   71583               6           5.3532                            16644      6597076     387.1000     3031038           432807            0.0054                 0.0114
+28                         attack_type__block_two_way__seed7__all  attack_type    block_two_way                       all      mlogloss           61   1159        32221   33380               6           5.3846                             6954      2993100     161.2400     3681742                0            0.0091                    NaN
+29                       attack_type__random_70_15_15__seed7__all  attack_type  random_70_15_15                       all      mlogloss          271   5149       122375  127524               6           5.3553                            30894     11880789     637.1700     3031111           649524            0.0036                 0.0084
+30                          binary__block_70_15_15__seed2024__all       binary   block_70_15_15                       all       logloss          188    188         7045    7233               6           5.6133                             1128       610126      37.4900     3032135           649091            0.0020                 0.0057
+31                          binary__block_70_20_10__seed2024__all       binary   block_70_20_10                       all       logloss          127    127         4770    4897               6           5.6169                              762       413088      27.5500     3032135           432154            0.0026                 0.0074
+32                           binary__block_two_way__seed2024__all       binary    block_two_way                       all       logloss          150    150         5577    5727               6           5.6146                              900       483927      28.4500     3681226                0            0.0026                    NaN
+33                         binary__random_70_15_15__seed2024__all       binary  random_70_15_15                       all       logloss          398    398        14969   15367               6           5.6168                             2388      1294722      69.3300     3031111           649524            0.0012                 0.0032
+34                        category__block_70_15_15__seed2024__all     category   block_70_15_15                       all      mlogloss          135    810        27375   28185               6           5.5569                             4860      2422499     121.0200     3032135           649091            0.0022                 0.0065
+35                        category__block_70_20_10__seed2024__all     category   block_70_20_10                       all      mlogloss           99    594        20323   20917               6           5.5630                             3564      1793561      93.3000     3032135           432154            0.0030                 0.0078
+36                         category__block_two_way__seed2024__all     category    block_two_way                       all      mlogloss           66    396        13986   14382               6           5.5853                             2376      1225705      57.9700     3681226                0            0.0042                    NaN
+37                       category__random_70_15_15__seed2024__all     category  random_70_15_15                       all      mlogloss          295   1770        58749   60519               6           5.5422                            10620      5219945     237.8700     3031111           649524            0.0011                 0.0043
+38                     attack_type__block_70_15_15__seed2024__all  attack_type   block_70_15_15                       all      mlogloss          172   3268        78494   81762               6           5.3362                            19608      7596998     430.1100     3032135           649091            0.0046                 0.0107
+39                     attack_type__block_70_20_10__seed2024__all  attack_type   block_70_20_10                       all      mlogloss          172   3268        78494   81762               6           5.3362                            19608      7596998     439.1300     3032135           432154            0.0046                 0.0131
+40                      attack_type__block_two_way__seed2024__all  attack_type    block_two_way                       all      mlogloss           61   1159        32367   33526               6           5.3797                             6954      3003026     158.8900     3681226                0            0.0087                    NaN
+41                    attack_type__random_70_15_15__seed2024__all  attack_type  random_70_15_15                       all      mlogloss          260   4940       116896  121836               6           5.3412                            29640     11363785     639.4500     3031111           649524            0.0038                 0.0085
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\06_train:
+   models/binary__block_70_15_15__seed42__all/loss_by_round.csv
+   models/binary__block_70_15_15__seed42__all/loss_curve.png
+   models/binary__block_70_15_15__seed42__all/meta.json
+   models/binary__block_70_20_10__seed42__all/loss_by_round.csv
+   models/binary__block_70_20_10__seed42__all/loss_curve.png
+   models/binary__block_70_20_10__seed42__all/meta.json
+   models/binary__block_two_way__seed42__all/loss_by_round.csv
+   models/binary__block_two_way__seed42__all/loss_curve.png
+   models/binary__block_two_way__seed42__all/meta.json
+   models/binary__random_70_15_15__seed42__all/loss_by_round.csv
+   models/binary__random_70_15_15__seed42__all/loss_curve.png
+   models/binary__random_70_15_15__seed42__all/meta.json
+   models/binary__block_70_15_15__seed42__correlation_reduced/loss_by_round.csv
+   models/binary__block_70_15_15__seed42__correlation_reduced/loss_curve.png
+   models/binary__block_70_15_15__seed42__correlation_reduced/meta.json
+   models/binary__block_70_15_15__seed42__without_leakage_suspects/loss_by_round.csv
+   models/binary__block_70_15_15__seed42__without_leakage_suspects/loss_curve.png
+   models/binary__block_70_15_15__seed42__without_leakage_suspects/meta.json
+   models/category__block_70_15_15__seed42__all/loss_by_round.csv
+   models/category__block_70_15_15__seed42__all/loss_curve.png
+   models/category__block_70_15_15__seed42__all/meta.json
+   models/category__block_70_20_10__seed42__all/loss_by_round.csv
+   models/category__block_70_20_10__seed42__all/loss_curve.png
+   models/category__block_70_20_10__seed42__all/meta.json
+   models/category__block_two_way__seed42__all/loss_by_round.csv
+   models/category__block_two_way__seed42__all/loss_curve.png
+   models/category__block_two_way__seed42__all/meta.json
+   models/category__random_70_15_15__seed42__all/loss_by_round.csv
+   models/category__random_70_15_15__seed42__all/loss_curve.png
+   models/category__random_70_15_15__seed42__all/meta.json
+   models/category__block_70_15_15__seed42__correlation_reduced/loss_by_round.csv
+   models/category__block_70_15_15__seed42__correlation_reduced/loss_curve.png
+   models/category__block_70_15_15__seed42__correlation_reduced/meta.json
+   models/category__block_70_15_15__seed42__without_leakage_suspects/loss_by_round.csv
+   models/category__block_70_15_15__seed42__without_leakage_suspects/loss_curve.png
+   models/category__block_70_15_15__seed42__without_leakage_suspects/meta.json
+   models/attack_type__block_70_15_15__seed42__all/loss_by_round.csv
+   models/attack_type__block_70_15_15__seed42__all/loss_curve.png
+   models/attack_type__block_70_15_15__seed42__all/meta.json
+   models/attack_type__block_70_20_10__seed42__all/loss_by_round.csv
+   models/attack_type__block_70_20_10__seed42__all/loss_curve.png
+   models/attack_type__block_70_20_10__seed42__all/meta.json
+   models/attack_type__block_two_way__seed42__all/loss_by_round.csv
+   models/attack_type__block_two_way__seed42__all/loss_curve.png
+   models/attack_type__block_two_way__seed42__all/meta.json
+   models/attack_type__random_70_15_15__seed42__all/loss_by_round.csv
+   models/attack_type__random_70_15_15__seed42__all/loss_curve.png
+   models/attack_type__random_70_15_15__seed42__all/meta.json
+   models/attack_type__block_70_15_15__seed42__correlation_reduced/loss_by_round.csv
+   models/attack_type__block_70_15_15__seed42__correlation_reduced/loss_curve.png
+   models/attack_type__block_70_15_15__seed42__correlation_reduced/meta.json
+   models/attack_type__block_70_15_15__seed42__without_leakage_suspects/loss_by_round.csv
+   models/attack_type__block_70_15_15__seed42__without_leakage_suspects/loss_curve.png
+   models/attack_type__block_70_15_15__seed42__without_leakage_suspects/meta.json
+   models/binary__block_70_15_15__seed7__all/loss_by_round.csv
+   models/binary__block_70_15_15__seed7__all/loss_curve.png
+   models/binary__block_70_15_15__seed7__all/meta.json
+   models/binary__block_70_20_10__seed7__all/loss_by_round.csv
+   models/binary__block_70_20_10__seed7__all/loss_curve.png
+   models/binary__block_70_20_10__seed7__all/meta.json
+   models/binary__block_two_way__seed7__all/loss_by_round.csv
+   models/binary__block_two_way__seed7__all/loss_curve.png
+   models/binary__block_two_way__seed7__all/meta.json
+   models/binary__random_70_15_15__seed7__all/loss_by_round.csv
+   models/binary__random_70_15_15__seed7__all/loss_curve.png
+   models/binary__random_70_15_15__seed7__all/meta.json
+   models/category__block_70_15_15__seed7__all/loss_by_round.csv
+   models/category__block_70_15_15__seed7__all/loss_curve.png
+   models/category__block_70_15_15__seed7__all/meta.json
+   models/category__block_70_20_10__seed7__all/loss_by_round.csv
+   models/category__block_70_20_10__seed7__all/loss_curve.png
+   models/category__block_70_20_10__seed7__all/meta.json
+   models/category__block_two_way__seed7__all/loss_by_round.csv
+   models/category__block_two_way__seed7__all/loss_curve.png
+   models/category__block_two_way__seed7__all/meta.json
+   models/category__random_70_15_15__seed7__all/loss_by_round.csv
+   models/category__random_70_15_15__seed7__all/loss_curve.png
+   models/category__random_70_15_15__seed7__all/meta.json
+   models/attack_type__block_70_15_15__seed7__all/loss_by_round.csv
+   models/attack_type__block_70_15_15__seed7__all/loss_curve.png
+   models/attack_type__block_70_15_15__seed7__all/meta.json
+   models/attack_type__block_70_20_10__seed7__all/loss_by_round.csv
+   models/attack_type__block_70_20_10__seed7__all/loss_curve.png
+   models/attack_type__block_70_20_10__seed7__all/meta.json
+   models/attack_type__block_two_way__seed7__all/loss_by_round.csv
+   models/attack_type__block_two_way__seed7__all/loss_curve.png
+   models/attack_type__block_two_way__seed7__all/meta.json
+   models/attack_type__random_70_15_15__seed7__all/loss_by_round.csv
+   models/attack_type__random_70_15_15__seed7__all/loss_curve.png
+   models/attack_type__random_70_15_15__seed7__all/meta.json
+   models/binary__block_70_15_15__seed2024__all/loss_by_round.csv
+   models/binary__block_70_15_15__seed2024__all/loss_curve.png
+   models/binary__block_70_15_15__seed2024__all/meta.json
+   models/binary__block_70_20_10__seed2024__all/loss_by_round.csv
+   models/binary__block_70_20_10__seed2024__all/loss_curve.png
+   models/binary__block_70_20_10__seed2024__all/meta.json
+   models/binary__block_two_way__seed2024__all/loss_by_round.csv
+   models/binary__block_two_way__seed2024__all/loss_curve.png
+   models/binary__block_two_way__seed2024__all/meta.json
+   models/binary__random_70_15_15__seed2024__all/loss_by_round.csv
+   models/binary__random_70_15_15__seed2024__all/loss_curve.png
+   models/binary__random_70_15_15__seed2024__all/meta.json
+   models/category__block_70_15_15__seed2024__all/loss_by_round.csv
+   models/category__block_70_15_15__seed2024__all/loss_curve.png
+   models/category__block_70_15_15__seed2024__all/meta.json
+   models/category__block_70_20_10__seed2024__all/loss_by_round.csv
+   models/category__block_70_20_10__seed2024__all/loss_curve.png
+   models/category__block_70_20_10__seed2024__all/meta.json
+   models/category__block_two_way__seed2024__all/loss_by_round.csv
+   models/category__block_two_way__seed2024__all/loss_curve.png
+   models/category__block_two_way__seed2024__all/meta.json
+   models/category__random_70_15_15__seed2024__all/loss_by_round.csv
+   models/category__random_70_15_15__seed2024__all/loss_curve.png
+   models/category__random_70_15_15__seed2024__all/meta.json
+   models/attack_type__block_70_15_15__seed2024__all/loss_by_round.csv
+   models/attack_type__block_70_15_15__seed2024__all/loss_curve.png
+   models/attack_type__block_70_15_15__seed2024__all/meta.json
+   models/attack_type__block_70_20_10__seed2024__all/loss_by_round.csv
+   models/attack_type__block_70_20_10__seed2024__all/loss_curve.png
+   models/attack_type__block_70_20_10__seed2024__all/meta.json
+   models/attack_type__block_two_way__seed2024__all/loss_by_round.csv
+   models/attack_type__block_two_way__seed2024__all/loss_curve.png
+   models/attack_type__block_two_way__seed2024__all/meta.json
+   models/attack_type__random_70_15_15__seed2024__all/loss_by_round.csv
+   models/attack_type__random_70_15_15__seed2024__all/loss_curve.png
+   models/attack_type__random_70_15_15__seed2024__all/meta.json
+   models.csv
+   loss_comparison_binary.png
+   loss_comparison_category.png
+   loss_comparison_attack_type.png
+
+Stage 6 finished in 157.3 min.
+
+============================================================
+  STAGE 7: EVALUATE
+============================================================
+Professor comments answered in this stage:
+  - Confusion matrix
+  - What is the data split and what are its effects
+  - Change the data split and compare the result
+  - Feature reduction only when strongly correlated: does it change the results?
+  - Per-class precision, recall, accuracy
+  - The result is too good to be true (block vs random split)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\07_evaluate
+  evaluated binary__block_70_15_15__seed42__all
+  evaluated binary__block_70_20_10__seed42__all
+  evaluated binary__block_two_way__seed42__all
+  evaluated binary__random_70_15_15__seed42__all
+  evaluated binary__block_70_15_15__seed42__correlation_reduced
+  evaluated binary__block_70_15_15__seed42__without_leakage_suspects
+  evaluated category__block_70_15_15__seed42__all
+  evaluated category__block_70_20_10__seed42__all
+  evaluated category__block_two_way__seed42__all
+  evaluated category__random_70_15_15__seed42__all
+  evaluated category__block_70_15_15__seed42__correlation_reduced
+  evaluated category__block_70_15_15__seed42__without_leakage_suspects
+  evaluated attack_type__block_70_15_15__seed42__all
+  evaluated attack_type__block_70_20_10__seed42__all
+  evaluated attack_type__block_two_way__seed42__all
+  evaluated attack_type__random_70_15_15__seed42__all
+  evaluated attack_type__block_70_15_15__seed42__correlation_reduced
+  evaluated attack_type__block_70_15_15__seed42__without_leakage_suspects
+  evaluated binary__block_70_15_15__seed7__all
+  evaluated binary__block_70_20_10__seed7__all
+  evaluated binary__block_two_way__seed7__all
+  evaluated binary__random_70_15_15__seed7__all
+  evaluated category__block_70_15_15__seed7__all
+  evaluated category__block_70_20_10__seed7__all
+  evaluated category__block_two_way__seed7__all
+  evaluated category__random_70_15_15__seed7__all
+  evaluated attack_type__block_70_15_15__seed7__all
+  evaluated attack_type__block_70_20_10__seed7__all
+  evaluated attack_type__block_two_way__seed7__all
+  evaluated attack_type__random_70_15_15__seed7__all
+  evaluated binary__block_70_15_15__seed2024__all
+  evaluated binary__block_70_20_10__seed2024__all
+  evaluated binary__block_two_way__seed2024__all
+  evaluated binary__random_70_15_15__seed2024__all
+  evaluated category__block_70_15_15__seed2024__all
+  evaluated category__block_70_20_10__seed2024__all
+  evaluated category__block_two_way__seed2024__all
+  evaluated category__random_70_15_15__seed2024__all
+  evaluated attack_type__block_70_15_15__seed2024__all
+  evaluated attack_type__block_70_20_10__seed2024__all
+  evaluated attack_type__block_two_way__seed2024__all
+  evaluated attack_type__random_70_15_15__seed2024__all
+
+--- Overall results ---
+                                                          model_id        partition     rows  accuracy  macro_f1    mcc  benign_false_alarm_rate  rounds
+0                              binary__block_70_15_15__seed42__all            train  3032644    0.9994    0.9964 0.9928                   0.0000     282
+1                              binary__block_70_15_15__seed42__all    internal_test   648706    0.9990    0.9937 0.9874                   0.0025     282
+2                              binary__block_70_15_15__seed42__all    official_test  1614182    0.9990    0.9896 0.9792                   0.0122     282
+3                              binary__block_70_15_15__seed42__all  official_unseen  1600649    0.9990    0.9896 0.9792                   0.0122     282
+4                              binary__block_70_20_10__seed42__all            train  3032644    0.9994    0.9964 0.9928                   0.0000     280
+5                              binary__block_70_20_10__seed42__all    internal_test   866876    0.9990    0.9940 0.9881                   0.0022     280
+6                              binary__block_70_20_10__seed42__all    official_test  1614182    0.9990    0.9895 0.9791                   0.0123     280
+7                              binary__block_70_20_10__seed42__all  official_unseen  1600649    0.9990    0.9895 0.9791                   0.0123     280
+8                               binary__block_two_way__seed42__all            train  3681453    0.9990    0.9939 0.9878                   0.0000     150
+9                               binary__block_two_way__seed42__all    internal_test   648706    0.9988    0.9929 0.9858                   0.0009     150
+10                              binary__block_two_way__seed42__all    official_test  1614182    0.9987    0.9855 0.9709                   0.0225     150
+11                              binary__block_two_way__seed42__all  official_unseen  1600649    0.9987    0.9855 0.9709                   0.0225     150
+12                            binary__random_70_15_15__seed42__all            train  3031111    0.9996    0.9977 0.9953                   0.0000     437
+13                            binary__random_70_15_15__seed42__all    internal_test   649524    0.9991    0.9945 0.9890                   0.0018     437
+14                            binary__random_70_15_15__seed42__all    official_test  1614182    0.9988    0.9867 0.9734                   0.0253     437
+15                            binary__random_70_15_15__seed42__all  official_unseen  1600649    0.9988    0.9867 0.9734                   0.0253     437
+16             binary__block_70_15_15__seed42__correlation_reduced            train  3032644    0.9995    0.9969 0.9938                   0.0000     328
+17             binary__block_70_15_15__seed42__correlation_reduced    internal_test   648706    0.9990    0.9937 0.9875                   0.0029     328
+18             binary__block_70_15_15__seed42__correlation_reduced    official_test  1614182    0.9987    0.9852 0.9704                   0.0295     328
+19             binary__block_70_15_15__seed42__correlation_reduced  official_unseen  1600649    0.9986    0.9852 0.9704                   0.0295     328
+20        binary__block_70_15_15__seed42__without_leakage_suspects            train  3032644    0.9985    0.9911 0.9823                   0.0000     287
+21        binary__block_70_15_15__seed42__without_leakage_suspects    internal_test   648706    0.9978    0.9867 0.9737                   0.0047     287
+22        binary__block_70_15_15__seed42__without_leakage_suspects    official_test  1614182    0.9972    0.9691 0.9382                   0.0609     287
+23        binary__block_70_15_15__seed42__without_leakage_suspects  official_unseen  1600649    0.9972    0.9691 0.9382                   0.0609     287
+24                           category__block_70_15_15__seed42__all            train  3032644    0.9995    0.9918 0.9991                   0.0061     209
+25                           category__block_70_15_15__seed42__all    internal_test   648706    0.9968    0.9375 0.9942                   0.0168     209
+26                           category__block_70_15_15__seed42__all    official_test  1614182    0.9979    0.9281 0.9958                   0.0373     209
+27                           category__block_70_15_15__seed42__all  official_unseen  1600649    0.9979    0.9281 0.9959                   0.0373     209
+28                           category__block_70_20_10__seed42__all            train  3032644    0.9995    0.9919 0.9991                   0.0061     210
+29                           category__block_70_20_10__seed42__all    internal_test   866876    0.9971    0.9474 0.9949                   0.0154     210
+30                           category__block_70_20_10__seed42__all    official_test  1614182    0.9979    0.9282 0.9958                   0.0372     210
+31                           category__block_70_20_10__seed42__all  official_unseen  1600649    0.9979    0.9281 0.9959                   0.0372     210
+32                            category__block_two_way__seed42__all            train  3681453    0.9981    0.9654 0.9966                   0.0260      66
+33                            category__block_two_way__seed42__all    internal_test   648706    0.9959    0.9240 0.9927                   0.0367      66
+34                            category__block_two_way__seed42__all    official_test  1614182    0.9970    0.9003 0.9939                   0.0750      66
+35                            category__block_two_way__seed42__all  official_unseen  1600649    0.9970    0.9002 0.9939                   0.0750      66
+36                          category__random_70_15_15__seed42__all            train  3031111    0.9997    0.9952 0.9994                   0.0035     258
+37                          category__random_70_15_15__seed42__all    internal_test   649524    0.9984    0.9741 0.9972                   0.0108     258
+38                          category__random_70_15_15__seed42__all    official_test  1614182    0.9972    0.9286 0.9944                   0.0406     258
+39                          category__random_70_15_15__seed42__all  official_unseen  1600649    0.9972    0.9286 0.9944                   0.0406     258
+40           category__block_70_15_15__seed42__correlation_reduced            train  3032644    0.9994    0.9908 0.9990                   0.0069     197
+41           category__block_70_15_15__seed42__correlation_reduced    internal_test   648706    0.9967    0.9367 0.9942                   0.0184     197
+42           category__block_70_15_15__seed42__correlation_reduced    official_test  1614182    0.9979    0.9302 0.9958                   0.0404     197
+43           category__block_70_15_15__seed42__correlation_reduced  official_unseen  1600649    0.9979    0.9301 0.9958                   0.0404     197
+44      category__block_70_15_15__seed42__without_leakage_suspects            train  3032644    0.8517    0.9326 0.7462                   0.0036     608
+45      category__block_70_15_15__seed42__without_leakage_suspects    internal_test   648706    0.8511    0.8583 0.7446                   0.0272     608
+46      category__block_70_15_15__seed42__without_leakage_suspects    official_test  1614182    0.6666    0.7594 0.4504                   0.0661     608
+47      category__block_70_15_15__seed42__without_leakage_suspects  official_unseen  1600649    0.6676    0.7596 0.4514                   0.0661     608
+48                        attack_type__block_70_15_15__seed42__all            train  3032644    0.9982    0.9814 0.9979                   0.0107     229
+49                        attack_type__block_70_15_15__seed42__all    internal_test   648706    0.9948    0.9290 0.9936                   0.0235     229
+50                        attack_type__block_70_15_15__seed42__all    official_test  1614182    0.9963    0.9346 0.9957                   0.0341     229
+51                        attack_type__block_70_15_15__seed42__all  official_unseen  1600649    0.9963    0.9346 0.9957                   0.0341     229
+52                        attack_type__block_70_20_10__seed42__all            train  3032644    0.9982    0.9814 0.9979                   0.0107     230
+53                        attack_type__block_70_20_10__seed42__all    internal_test   866876    0.9947    0.9290 0.9935                   0.0222     230
+54                        attack_type__block_70_20_10__seed42__all    official_test  1614182    0.9963    0.9346 0.9957                   0.0342     230
+55                        attack_type__block_70_20_10__seed42__all  official_unseen  1600649    0.9963    0.9346 0.9957                   0.0342     230
+56                         attack_type__block_two_way__seed42__all            train  3681453    0.9960    0.9388 0.9951                   0.0368      61
+57                         attack_type__block_two_way__seed42__all    internal_test   648706    0.9937    0.9068 0.9923                   0.0477      61
+58                         attack_type__block_two_way__seed42__all    official_test  1614182    0.9959    0.9143 0.9952                   0.0777      61
+59                         attack_type__block_two_way__seed42__all  official_unseen  1600649    0.9959    0.9143 0.9952                   0.0777      61
+60                       attack_type__random_70_15_15__seed42__all            train  3031111    0.9984    0.9837 0.9981                   0.0078     273
+61                       attack_type__random_70_15_15__seed42__all    internal_test   649524    0.9966    0.9529 0.9958                   0.0162     273
+62                       attack_type__random_70_15_15__seed42__all    official_test  1614182    0.9964    0.9376 0.9958                   0.0392     273
+63                       attack_type__random_70_15_15__seed42__all  official_unseen  1600649    0.9964    0.9375 0.9958                   0.0392     273
+64        attack_type__block_70_15_15__seed42__correlation_reduced            train  3032644    0.9980    0.9777 0.9975                   0.0140     185
+65        attack_type__block_70_15_15__seed42__correlation_reduced    internal_test   648706    0.9947    0.9295 0.9936                   0.0272     185
+66        attack_type__block_70_15_15__seed42__correlation_reduced    official_test  1614182    0.9961    0.9302 0.9955                   0.0477     185
+67        attack_type__block_70_15_15__seed42__correlation_reduced  official_unseen  1600649    0.9961    0.9302 0.9955                   0.0477     185
+68   attack_type__block_70_15_15__seed42__without_leakage_suspects            train  3032644    0.8439    0.8864 0.8142                   0.0255     334
+69   attack_type__block_70_15_15__seed42__without_leakage_suspects    internal_test   648706    0.8375    0.8059 0.8059                   0.0517     334
+70   attack_type__block_70_15_15__seed42__without_leakage_suspects    official_test  1614182    0.7098    0.6896 0.6756                   0.1088     334
+71   attack_type__block_70_15_15__seed42__without_leakage_suspects  official_unseen  1600649    0.7112    0.6905 0.6772                   0.1088     334
+72                              binary__block_70_15_15__seed7__all    internal_test   648417    0.9987    0.9923 0.9847                   0.0094     332
+73                              binary__block_70_15_15__seed7__all    official_test  1614182    0.9991    0.9899 0.9799                   0.0111     332
+74                              binary__block_70_15_15__seed7__all  official_unseen  1600649    0.9991    0.9899 0.9799                   0.0111     332
+75                              binary__block_70_20_10__seed7__all    internal_test   866314    0.9987    0.9920 0.9840                   0.0104     371
+76                              binary__block_70_20_10__seed7__all    official_test  1614182    0.9991    0.9899 0.9799                   0.0113     371
+77                              binary__block_70_20_10__seed7__all  official_unseen  1600649    0.9991    0.9899 0.9799                   0.0113     371
+78                               binary__block_two_way__seed7__all    internal_test   648417    0.9987    0.9924 0.9848                   0.0081     150
+79                               binary__block_two_way__seed7__all    official_test  1614182    0.9988    0.9873 0.9746                   0.0162     150
+80                               binary__block_two_way__seed7__all  official_unseen  1600649    0.9988    0.9873 0.9746                   0.0162     150
+81                             binary__random_70_15_15__seed7__all    internal_test   649524    0.9991    0.9943 0.9886                   0.0020     407
+82                             binary__random_70_15_15__seed7__all    official_test  1614182    0.9990    0.9886 0.9772                   0.0175     407
+83                             binary__random_70_15_15__seed7__all  official_unseen  1600649    0.9989    0.9886 0.9772                   0.0175     407
+84                            category__block_70_15_15__seed7__all    internal_test   648417    0.9977    0.9600 0.9959                   0.0241     127
+85                            category__block_70_15_15__seed7__all    official_test  1614182    0.9974    0.9259 0.9947                   0.0373     127
+86                            category__block_70_15_15__seed7__all  official_unseen  1600649    0.9974    0.9258 0.9947                   0.0373     127
+87                            category__block_70_20_10__seed7__all    internal_test   866314    0.9977    0.9620 0.9959                   0.0224     127
+88                            category__block_70_20_10__seed7__all    official_test  1614182    0.9974    0.9259 0.9947                   0.0373     127
+89                            category__block_70_20_10__seed7__all  official_unseen  1600649    0.9974    0.9258 0.9947                   0.0373     127
+90                             category__block_two_way__seed7__all    internal_test   648417    0.9973    0.9522 0.9952                   0.0307      66
+91                             category__block_two_way__seed7__all    official_test  1614182    0.9973    0.9156 0.9945                   0.0647      66
+92                             category__block_two_way__seed7__all  official_unseen  1600649    0.9973    0.9154 0.9945                   0.0647      66
+93                           category__random_70_15_15__seed7__all    internal_test   649524    0.9984    0.9745 0.9972                   0.0102     266
+94                           category__random_70_15_15__seed7__all    official_test  1614182    0.9780    0.9309 0.9571                   0.0272     266
+95                           category__random_70_15_15__seed7__all  official_unseen  1600649    0.9786    0.9311 0.9584                   0.0272     266
+96                         attack_type__block_70_15_15__seed7__all    internal_test   648417    0.9951    0.9338 0.9940                   0.0309     144
+97                         attack_type__block_70_15_15__seed7__all    official_test  1614182    0.9760    0.9207 0.9727                   0.0542     144
+98                         attack_type__block_70_15_15__seed7__all  official_unseen  1600649    0.9767    0.9209 0.9734                   0.0542     144
+99                         attack_type__block_70_20_10__seed7__all    internal_test   866314    0.9951    0.9295 0.9940                   0.0281     146
+100                        attack_type__block_70_20_10__seed7__all    official_test  1614182    0.9761    0.9210 0.9727                   0.0542     146
+101                        attack_type__block_70_20_10__seed7__all  official_unseen  1600649    0.9767    0.9212 0.9734                   0.0542     146
+102                         attack_type__block_two_way__seed7__all    internal_test   648417    0.9945    0.9169 0.9933                   0.0408      61
+103                         attack_type__block_two_way__seed7__all    official_test  1614182    0.9959    0.9132 0.9952                   0.0745      61
+104                         attack_type__block_two_way__seed7__all  official_unseen  1600649    0.9959    0.9132 0.9952                   0.0745      61
+105                       attack_type__random_70_15_15__seed7__all    internal_test   649524    0.9966    0.9505 0.9958                   0.0157     271
+106                       attack_type__random_70_15_15__seed7__all    official_test  1614182    0.9970    0.9368 0.9965                   0.0359     271
+107                       attack_type__random_70_15_15__seed7__all  official_unseen  1600649    0.9969    0.9367 0.9964                   0.0359     271
+108                          binary__block_70_15_15__seed2024__all    internal_test   648933    0.9981    0.9883 0.9766                   0.0122     188
+109                          binary__block_70_15_15__seed2024__all    official_test  1614182    0.9985    0.9840 0.9679                   0.0314     188
+110                          binary__block_70_15_15__seed2024__all  official_unseen  1600649    0.9985    0.9840 0.9679                   0.0314     188
+111                          binary__block_70_20_10__seed2024__all    internal_test   865870    0.9983    0.9896 0.9793                   0.0083     127
+112                          binary__block_70_20_10__seed2024__all    official_test  1614182    0.9984    0.9828 0.9657                   0.0331     127
+113                          binary__block_70_20_10__seed2024__all  official_unseen  1600649    0.9984    0.9828 0.9657                   0.0331     127
+114                           binary__block_two_way__seed2024__all    internal_test   648933    0.9980    0.9881 0.9764                   0.0112     150
+115                           binary__block_two_way__seed2024__all    official_test  1614182    0.9986    0.9843 0.9686                   0.0270     150
+116                           binary__block_two_way__seed2024__all  official_unseen  1600649    0.9986    0.9843 0.9686                   0.0270     150
+117                         binary__random_70_15_15__seed2024__all    internal_test   649524    0.9990    0.9942 0.9883                   0.0021     398
+118                         binary__random_70_15_15__seed2024__all    official_test  1614182    0.9987    0.9855 0.9711                   0.0290     398
+119                         binary__random_70_15_15__seed2024__all  official_unseen  1600649    0.9987    0.9855 0.9711                   0.0290     398
+120                        category__block_70_15_15__seed2024__all    internal_test   648933    0.9968    0.9420 0.9944                   0.0235     135
+121                        category__block_70_15_15__seed2024__all    official_test  1614182    0.9773    0.9050 0.9558                   0.0507     135
+122                        category__block_70_15_15__seed2024__all  official_unseen  1600649    0.9780    0.9052 0.9571                   0.0507     135
+123                        category__block_70_20_10__seed2024__all    internal_test   865870    0.9972    0.9520 0.9950                   0.0213      99
+124                        category__block_70_20_10__seed2024__all    official_test  1614182    0.9771    0.8987 0.9554                   0.0602      99
+125                        category__block_70_20_10__seed2024__all  official_unseen  1600649    0.9778    0.8989 0.9566                   0.0602      99
+126                         category__block_two_way__seed2024__all    internal_test   648933    0.9966    0.9365 0.9939                   0.0301      66
+127                         category__block_two_way__seed2024__all    official_test  1614182    0.9973    0.9103 0.9946                   0.0617      66
+128                         category__block_two_way__seed2024__all  official_unseen  1600649    0.9973    0.9102 0.9946                   0.0617      66
+129                       category__random_70_15_15__seed2024__all    internal_test   649524    0.9984    0.9758 0.9972                   0.0098     295
+130                       category__random_70_15_15__seed2024__all    official_test  1614182    0.9779    0.9268 0.9569                   0.0316     295
+131                       category__random_70_15_15__seed2024__all  official_unseen  1600649    0.9785    0.9270 0.9582                   0.0316     295
+132                     attack_type__block_70_15_15__seed2024__all    internal_test   648933    0.9952    0.9121 0.9941                   0.0297     172
+133                     attack_type__block_70_15_15__seed2024__all    official_test  1614182    0.9754    0.8919 0.9719                   0.0521     172
+134                     attack_type__block_70_15_15__seed2024__all  official_unseen  1600649    0.9760    0.8920 0.9726                   0.0521     172
+135                     attack_type__block_70_20_10__seed2024__all    internal_test   865870    0.9958    0.9252 0.9949                   0.0248     172
+136                     attack_type__block_70_20_10__seed2024__all    official_test  1614182    0.9754    0.8919 0.9719                   0.0521     172
+137                     attack_type__block_70_20_10__seed2024__all  official_unseen  1600649    0.9760    0.8920 0.9726                   0.0521     172
+138                      attack_type__block_two_way__seed2024__all    internal_test   648933    0.9941    0.8963 0.9928                   0.0455      61
+139                      attack_type__block_two_way__seed2024__all    official_test  1614182    0.9958    0.9143 0.9951                   0.0733      61
+140                      attack_type__block_two_way__seed2024__all  official_unseen  1600649    0.9957    0.9143 0.9950                   0.0733      61
+141                    attack_type__random_70_15_15__seed2024__all    internal_test   649524    0.9965    0.9479 0.9957                   0.0167     260
+142                    attack_type__random_70_15_15__seed2024__all    official_test  1614182    0.9970    0.9383 0.9965                   0.0480     260
+143                    attack_type__random_70_15_15__seed2024__all  official_unseen  1600649    0.9970    0.9383 0.9965                   0.0480     260
+
+
+--- Effect of the data split (all features; mean and std over 3 split seeds) ---
+           task      partition            split  macro_f1_mean  macro_f1_std  mcc_mean  mcc_std  accuracy_mean  accuracy_std  balanced_accuracy_mean  balanced_accuracy_std  benign_false_alarm_rate_mean  benign_false_alarm_rate_std  seeds
+0   attack_type  internal_test   block_70_15_15         0.9250        0.0114    0.9939   0.0003         0.9950        0.0002                  0.9475                 0.0136                        0.0280                       0.0040      3
+1   attack_type  internal_test   block_70_20_10         0.9279        0.0024    0.9942   0.0007         0.9952        0.0006                  0.9497                 0.0084                        0.0250                       0.0030      3
+2   attack_type  internal_test    block_two_way         0.9067        0.0103    0.9928   0.0005         0.9941        0.0004                  0.9549                 0.0111                        0.0446                       0.0035      3
+3   attack_type  internal_test  random_70_15_15         0.9504        0.0025    0.9958   0.0001         0.9966        0.0001                  0.9628                 0.0017                        0.0162                       0.0005      3
+4   attack_type  official_test   block_70_15_15         0.9157        0.0218    0.9801   0.0135         0.9826        0.0119                  0.9251                 0.0222                        0.0468                       0.0111      3
+5   attack_type  official_test   block_70_20_10         0.9158        0.0218    0.9801   0.0135         0.9826        0.0119                  0.9251                 0.0223                        0.0468                       0.0110      3
+6   attack_type  official_test    block_two_way         0.9140        0.0006    0.9952   0.0001         0.9958        0.0001                  0.9434                 0.0016                        0.0752                       0.0023      3
+7   attack_type  official_test  random_70_15_15         0.9376        0.0008    0.9962   0.0004         0.9968        0.0003                  0.9421                 0.0032                        0.0410                       0.0063      3
+8        binary  internal_test   block_70_15_15         0.9914        0.0028    0.9829   0.0056         0.9986        0.0005                  0.9954                 0.0026                        0.0080                       0.0050      3
+9        binary  internal_test   block_70_20_10         0.9919        0.0022    0.9838   0.0044         0.9986        0.0004                  0.9960                 0.0022                        0.0070                       0.0042      3
+10       binary  internal_test    block_two_way         0.9911        0.0026    0.9823   0.0052         0.9985        0.0004                  0.9960                 0.0027                        0.0068                       0.0053      3
+11       binary  internal_test  random_70_15_15         0.9943        0.0002    0.9886   0.0003         0.9991        0.0000                  0.9986                 0.0001                        0.0019                       0.0002      3
+12       binary  official_test   block_70_15_15         0.9878        0.0033    0.9757   0.0067         0.9989        0.0003                  0.9905                 0.0057                        0.0183                       0.0114      3
+13       binary  official_test   block_70_20_10         0.9874        0.0040    0.9749   0.0080         0.9989        0.0004                  0.9902                 0.0062                        0.0189                       0.0123      3
+14       binary  official_test    block_two_way         0.9857        0.0015    0.9714   0.0030         0.9987        0.0001                  0.9886                 0.0027                        0.0219                       0.0054      3
+15       binary  official_test  random_70_15_15         0.9869        0.0015    0.9739   0.0031         0.9988        0.0001                  0.9877                 0.0029                        0.0239                       0.0059      3
+16     category  internal_test   block_70_15_15         0.9465        0.0119    0.9948   0.0009         0.9971        0.0005                  0.9626                 0.0169                        0.0215                       0.0041      3
+17     category  internal_test   block_70_20_10         0.9538        0.0074    0.9953   0.0006         0.9973        0.0003                  0.9682                 0.0084                        0.0197                       0.0038      3
+18     category  internal_test    block_two_way         0.9376        0.0141    0.9940   0.0013         0.9966        0.0007                  0.9658                 0.0137                        0.0325                       0.0036      3
+19     category  internal_test  random_70_15_15         0.9748        0.0009    0.9972   0.0000         0.9984        0.0000                  0.9797                 0.0008                        0.0103                       0.0005      3
+20     category  official_test   block_70_15_15         0.9197        0.0128    0.9821   0.0228         0.9909        0.0117                  0.9620                 0.0088                        0.0417                       0.0077      3
+21     category  official_test   block_70_20_10         0.9176        0.0164    0.9820   0.0230         0.9908        0.0119                  0.9623                 0.0081                        0.0449                       0.0133      3
+22     category  official_test    block_two_way         0.9087        0.0078    0.9943   0.0004         0.9972        0.0002                  0.9699                 0.0043                        0.0671                       0.0070      3
+23     category  official_test  random_70_15_15         0.9288        0.0021    0.9695   0.0216         0.9844        0.0111                  0.9659                 0.0036                        0.0331                       0.0068      3
+
+Read: if the difference between splits is smaller than the std across seeds, the split choice does not matter.
+
+--- Macro-F1: own internal test vs official test, by split (mean over seeds). Random splits inflate the internal test ---
+partition         task            split  internal_test  official_test  internal_minus_official_pp
+0          attack_type   block_70_15_15         0.9250         0.9157                      0.9253
+1          attack_type   block_70_20_10         0.9279         0.9158                      1.2045
+2          attack_type    block_two_way         0.9067         0.9140                     -0.7303
+3          attack_type  random_70_15_15         0.9504         0.9376                      1.2880
+4               binary   block_70_15_15         0.9914         0.9878                      0.3609
+5               binary   block_70_20_10         0.9919         0.9874                      0.4436
+6               binary    block_two_way         0.9911         0.9857                      0.5440
+7               binary  random_70_15_15         0.9943         0.9869                      0.7373
+8             category   block_70_15_15         0.9465         0.9197                      2.6839
+9             category   block_70_20_10         0.9538         0.9176                      3.6226
+10            category    block_two_way         0.9376         0.9087                      2.8880
+11            category  random_70_15_15         0.9748         0.9288                      4.6031
+
+
+--- Macro-F1 on training rows vs test rows (first seed): a large gap means overfitting ---
+partition         task            split  internal_test  official_test  train
+0          attack_type   block_70_15_15         0.9290         0.9346 0.9814
+1          attack_type   block_70_20_10         0.9290         0.9346 0.9814
+2          attack_type    block_two_way         0.9068         0.9143 0.9388
+3          attack_type  random_70_15_15         0.9529         0.9376 0.9837
+4               binary   block_70_15_15         0.9937         0.9896 0.9964
+5               binary   block_70_20_10         0.9940         0.9895 0.9964
+6               binary    block_two_way         0.9929         0.9855 0.9939
+7               binary  random_70_15_15         0.9945         0.9867 0.9977
+8             category   block_70_15_15         0.9375         0.9281 0.9918
+9             category   block_70_20_10         0.9474         0.9282 0.9919
+10            category    block_two_way         0.9240         0.9003 0.9654
+11            category  random_70_15_15         0.9741         0.9286 0.9952
+
+
+--- Effect of the feature set (block_70_15_15, first seed) ---
+                          accuracy                                              macro_f1                                                 mcc                                                model_bytes                                             
+feature_set                    all correlation_reduced without_leakage_suspects      all correlation_reduced without_leakage_suspects    all correlation_reduced without_leakage_suspects           all correlation_reduced without_leakage_suspects
+task        partition                                                                                                                                                                                                                               
+attack_type internal_test   0.9948              0.9947                   0.8375   0.9290              0.9295                   0.8059 0.9936              0.9936                   0.8059 10083356.0000        8322950.0000            20172466.0000
+            official_test   0.9963              0.9961                   0.7098   0.9346              0.9302                   0.6896 0.9957              0.9955                   0.6756 10083356.0000        8322950.0000            20172466.0000
+binary      internal_test   0.9990              0.9990                   0.9978   0.9937              0.9937                   0.9867 0.9874              0.9875                   0.9737   926908.0000        1081173.0000             1052270.0000
+            official_test   0.9990              0.9987                   0.9972   0.9896              0.9852                   0.9691 0.9792              0.9704                   0.9382   926908.0000        1081173.0000             1052270.0000
+category    internal_test   0.9968              0.9967                   0.8511   0.9375              0.9367                   0.8583 0.9942              0.9942                   0.7446  3676911.0000        3490641.0000            12826403.0000
+            official_test   0.9979              0.9979                   0.6666   0.9281              0.9302                   0.7594 0.9958              0.9958                   0.4504  3676911.0000        3490641.0000            12826403.0000
+
+
+--- binary: per-class results on the OFFICIAL TEST (main model) ---
+    label  support  precision  recall     f1  specificity  miss_rate  roc_auc  average_precision
+0  Benign    37607     0.9716  0.9878 0.9796       0.9993     0.0122   1.0000             0.9984
+1  Attack  1576575     0.9997  0.9993 0.9995       0.9878     0.0007   1.0000             1.0000
+
+
+--- binary: most frequent confusions on the official test (main model) ---
+   actual predicted_as  rows  share_of_actual_%
+0  Attack       Benign  1086             0.0689
+1  Benign       Attack   459             1.2205
+
+
+--- category: per-class results on the OFFICIAL TEST (main model) ---
+      label  support  precision  recall     f1  specificity  miss_rate  roc_auc  average_precision
+0    Benign    37607     0.9829  0.9627 0.9727       0.9996     0.0373   1.0000             0.9981
+1  Spoofing     1744     0.4817  0.8526 0.6156       0.9990     0.1474   0.9996             0.8457
+2     Recon    27676     0.9902  0.9773 0.9837       0.9998     0.0227   1.0000             0.9983
+3      MQTT    63715     0.9997  0.9966 0.9982       1.0000     0.0034   1.0000             1.0000
+4       DoS   416676     0.9991  0.9990 0.9990       0.9997     0.0010   1.0000             0.9999
+5      DDoS  1066764     0.9996  0.9996 0.9996       0.9992     0.0004   1.0000             1.0000
+
+
+--- category: most frequent confusions on the official test (main model) ---
+     actual predicted_as  rows  share_of_actual_%
+0    Benign     Spoofing  1264             3.3611
+1       DoS         DDoS   424             0.1018
+2      DDoS          DoS   375             0.0352
+3     Recon       Benign   373             1.3477
+4     Recon     Spoofing   246             0.8889
+5  Spoofing       Benign   146             8.3716
+6    Benign        Recon   134             0.3563
+7  Spoofing        Recon   109             6.2500
+8      MQTT       Benign   108             0.1695
+9      MQTT     Spoofing    87             0.1365
+
+
+--- attack_type: per-class results on the OFFICIAL TEST (main model) ---
+                      label  support  precision  recall     f1  specificity  miss_rate  roc_auc  average_precision
+0              ARP_Spoofing     1744     0.4810  0.7712 0.5925       0.9991     0.2288   0.9994             0.7651
+1                    Benign    37607     0.9866  0.9659 0.9761       0.9997     0.0341   1.0000             0.9988
+2   MQTT-DDoS-Connect_Flood    41916     0.9999  1.0000 0.9999       1.0000     0.0000   1.0000             1.0000
+3   MQTT-DDoS-Publish_Flood     8416     0.9998  0.9894 0.9946       1.0000     0.0106   1.0000             0.9987
+4    MQTT-DoS-Connect_Flood     3131     1.0000  0.9987 0.9994       1.0000     0.0013   1.0000             0.9999
+5    MQTT-DoS-Publish_Flood     8505     0.9909  1.0000 0.9954       1.0000     0.0000   1.0000             1.0000
+6       MQTT-Malformed_Data     1747     0.9665  0.9256 0.9456       1.0000     0.0744   1.0000             0.9802
+7             Recon-OS_Scan     3834     0.7920  0.8511 0.8205       0.9995     0.1489   0.9995             0.9000
+8          Recon-Ping_Sweep      186     0.7846  0.8226 0.8031       1.0000     0.1774   0.9999             0.8782
+9           Recon-Port_Scan    22622     0.9627  0.9636 0.9632       0.9995     0.0364   0.9999             0.9954
+10            Recon-VulScan     1034     0.7760  0.6064 0.6808       0.9999     0.3936   0.9924             0.6705
+11         TCP_IP-DDoS-ICMP   349699     0.9991  0.9977 0.9984       0.9997     0.0023   1.0000             0.9999
+12          TCP_IP-DDoS-SYN   172397     0.9993  0.9979 0.9986       0.9999     0.0021   1.0000             1.0000
+13          TCP_IP-DDoS-TCP   182598     0.9989  0.9989 0.9989       0.9999     0.0011   1.0000             1.0000
+14          TCP_IP-DDoS-UDP   362070     0.9998  0.9991 0.9994       0.9999     0.0009   1.0000             1.0000
+15          TCP_IP-DoS-ICMP    98432     0.9917  0.9967 0.9942       0.9995     0.0033   0.9999             0.9991
+16           TCP_IP-DoS-SYN    98595     0.9991  0.9994 0.9992       0.9999     0.0006   1.0000             1.0000
+17           TCP_IP-DoS-TCP    82096     0.9983  0.9998 0.9991       0.9999     0.0002   1.0000             1.0000
+18           TCP_IP-DoS-UDP   137553     0.9990  0.9994 0.9992       0.9999     0.0006   1.0000             1.0000
+
+
+--- attack_type: most frequent confusions on the official test (main model) ---
+             actual      predicted_as  rows  share_of_actual_%
+0            Benign      ARP_Spoofing  1135             3.0181
+1  TCP_IP-DDoS-ICMP   TCP_IP-DoS-ICMP   803             0.2296
+2   Recon-Port_Scan     Recon-OS_Scan   647             2.8600
+3     Recon-OS_Scan   Recon-Port_Scan   364             9.4940
+4   TCP_IP-DDoS-SYN   Recon-Port_Scan   253             0.1468
+5   TCP_IP-DDoS-UDP  TCP_IP-DDoS-ICMP   202             0.0558
+6   TCP_IP-DoS-ICMP   TCP_IP-DDoS-TCP   193             0.1961
+7     Recon-VulScan            Benign   176            17.0213
+8      ARP_Spoofing   Recon-Port_Scan   155             8.8876
+9   TCP_IP-DDoS-TCP    TCP_IP-DoS-TCP   139             0.0761
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\07_evaluate:
+   binary__block_70_15_15__seed42__all/train_per_class.csv
+   binary__block_70_15_15__seed42__all/train_confusion_counts.csv
+   binary__block_70_15_15__seed42__all/internal_test_per_class.csv
+   binary__block_70_15_15__seed42__all/internal_test_confusion_counts.csv
+   binary__block_70_15_15__seed42__all/internal_test_confusion.png
+   binary__block_70_15_15__seed42__all/official_test_per_class.csv
+   binary__block_70_15_15__seed42__all/official_test_confusion_counts.csv
+   binary__block_70_15_15__seed42__all/official_test_confusion.png
+   binary__block_70_15_15__seed42__all/official_test_top_confusions.csv
+   binary__block_70_15_15__seed42__all/official_unseen_per_class.csv
+   binary__block_70_15_15__seed42__all/official_unseen_confusion_counts.csv
+   binary__block_70_20_10__seed42__all/train_per_class.csv
+   binary__block_70_20_10__seed42__all/train_confusion_counts.csv
+   binary__block_70_20_10__seed42__all/internal_test_per_class.csv
+   binary__block_70_20_10__seed42__all/internal_test_confusion_counts.csv
+   binary__block_70_20_10__seed42__all/internal_test_confusion.png
+   binary__block_70_20_10__seed42__all/official_test_per_class.csv
+   binary__block_70_20_10__seed42__all/official_test_confusion_counts.csv
+   binary__block_70_20_10__seed42__all/official_test_confusion.png
+   binary__block_70_20_10__seed42__all/official_test_top_confusions.csv
+   binary__block_70_20_10__seed42__all/official_unseen_per_class.csv
+   binary__block_70_20_10__seed42__all/official_unseen_confusion_counts.csv
+   binary__block_two_way__seed42__all/train_per_class.csv
+   binary__block_two_way__seed42__all/train_confusion_counts.csv
+   binary__block_two_way__seed42__all/internal_test_per_class.csv
+   binary__block_two_way__seed42__all/internal_test_confusion_counts.csv
+   binary__block_two_way__seed42__all/internal_test_confusion.png
+   binary__block_two_way__seed42__all/official_test_per_class.csv
+   binary__block_two_way__seed42__all/official_test_confusion_counts.csv
+   binary__block_two_way__seed42__all/official_test_confusion.png
+   binary__block_two_way__seed42__all/official_test_top_confusions.csv
+   binary__block_two_way__seed42__all/official_unseen_per_class.csv
+   binary__block_two_way__seed42__all/official_unseen_confusion_counts.csv
+   binary__random_70_15_15__seed42__all/train_per_class.csv
+   binary__random_70_15_15__seed42__all/train_confusion_counts.csv
+   binary__random_70_15_15__seed42__all/internal_test_per_class.csv
+   binary__random_70_15_15__seed42__all/internal_test_confusion_counts.csv
+   binary__random_70_15_15__seed42__all/internal_test_confusion.png
+   binary__random_70_15_15__seed42__all/official_test_per_class.csv
+   binary__random_70_15_15__seed42__all/official_test_confusion_counts.csv
+   binary__random_70_15_15__seed42__all/official_test_confusion.png
+   binary__random_70_15_15__seed42__all/official_test_top_confusions.csv
+   binary__random_70_15_15__seed42__all/official_unseen_per_class.csv
+   binary__random_70_15_15__seed42__all/official_unseen_confusion_counts.csv
+   binary__block_70_15_15__seed42__correlation_reduced/train_per_class.csv
+   binary__block_70_15_15__seed42__correlation_reduced/train_confusion_counts.csv
+   binary__block_70_15_15__seed42__correlation_reduced/internal_test_per_class.csv
+   binary__block_70_15_15__seed42__correlation_reduced/internal_test_confusion_counts.csv
+   binary__block_70_15_15__seed42__correlation_reduced/internal_test_confusion.png
+   binary__block_70_15_15__seed42__correlation_reduced/official_test_per_class.csv
+   binary__block_70_15_15__seed42__correlation_reduced/official_test_confusion_counts.csv
+   binary__block_70_15_15__seed42__correlation_reduced/official_test_confusion.png
+   binary__block_70_15_15__seed42__correlation_reduced/official_test_top_confusions.csv
+   binary__block_70_15_15__seed42__correlation_reduced/official_unseen_per_class.csv
+   binary__block_70_15_15__seed42__correlation_reduced/official_unseen_confusion_counts.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/train_per_class.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/train_confusion_counts.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/internal_test_per_class.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/internal_test_confusion_counts.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/internal_test_confusion.png
+   binary__block_70_15_15__seed42__without_leakage_suspects/official_test_per_class.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/official_test_confusion_counts.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/official_test_confusion.png
+   binary__block_70_15_15__seed42__without_leakage_suspects/official_test_top_confusions.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/official_unseen_per_class.csv
+   binary__block_70_15_15__seed42__without_leakage_suspects/official_unseen_confusion_counts.csv
+   category__block_70_15_15__seed42__all/train_per_class.csv
+   category__block_70_15_15__seed42__all/train_confusion_counts.csv
+   category__block_70_15_15__seed42__all/internal_test_per_class.csv
+   category__block_70_15_15__seed42__all/internal_test_confusion_counts.csv
+   category__block_70_15_15__seed42__all/internal_test_confusion.png
+   category__block_70_15_15__seed42__all/official_test_per_class.csv
+   category__block_70_15_15__seed42__all/official_test_confusion_counts.csv
+   category__block_70_15_15__seed42__all/official_test_confusion.png
+   category__block_70_15_15__seed42__all/official_test_top_confusions.csv
+   category__block_70_15_15__seed42__all/official_unseen_per_class.csv
+   category__block_70_15_15__seed42__all/official_unseen_confusion_counts.csv
+   category__block_70_20_10__seed42__all/train_per_class.csv
+   category__block_70_20_10__seed42__all/train_confusion_counts.csv
+   category__block_70_20_10__seed42__all/internal_test_per_class.csv
+   category__block_70_20_10__seed42__all/internal_test_confusion_counts.csv
+   category__block_70_20_10__seed42__all/internal_test_confusion.png
+   category__block_70_20_10__seed42__all/official_test_per_class.csv
+   category__block_70_20_10__seed42__all/official_test_confusion_counts.csv
+   category__block_70_20_10__seed42__all/official_test_confusion.png
+   category__block_70_20_10__seed42__all/official_test_top_confusions.csv
+   category__block_70_20_10__seed42__all/official_unseen_per_class.csv
+   category__block_70_20_10__seed42__all/official_unseen_confusion_counts.csv
+   category__block_two_way__seed42__all/train_per_class.csv
+   category__block_two_way__seed42__all/train_confusion_counts.csv
+   category__block_two_way__seed42__all/internal_test_per_class.csv
+   category__block_two_way__seed42__all/internal_test_confusion_counts.csv
+   category__block_two_way__seed42__all/internal_test_confusion.png
+   category__block_two_way__seed42__all/official_test_per_class.csv
+   category__block_two_way__seed42__all/official_test_confusion_counts.csv
+   category__block_two_way__seed42__all/official_test_confusion.png
+   category__block_two_way__seed42__all/official_test_top_confusions.csv
+   category__block_two_way__seed42__all/official_unseen_per_class.csv
+   category__block_two_way__seed42__all/official_unseen_confusion_counts.csv
+   category__random_70_15_15__seed42__all/train_per_class.csv
+   category__random_70_15_15__seed42__all/train_confusion_counts.csv
+   category__random_70_15_15__seed42__all/internal_test_per_class.csv
+   category__random_70_15_15__seed42__all/internal_test_confusion_counts.csv
+   category__random_70_15_15__seed42__all/internal_test_confusion.png
+   category__random_70_15_15__seed42__all/official_test_per_class.csv
+   category__random_70_15_15__seed42__all/official_test_confusion_counts.csv
+   category__random_70_15_15__seed42__all/official_test_confusion.png
+   category__random_70_15_15__seed42__all/official_test_top_confusions.csv
+   category__random_70_15_15__seed42__all/official_unseen_per_class.csv
+   category__random_70_15_15__seed42__all/official_unseen_confusion_counts.csv
+   category__block_70_15_15__seed42__correlation_reduced/train_per_class.csv
+   category__block_70_15_15__seed42__correlation_reduced/train_confusion_counts.csv
+   category__block_70_15_15__seed42__correlation_reduced/internal_test_per_class.csv
+   category__block_70_15_15__seed42__correlation_reduced/internal_test_confusion_counts.csv
+   category__block_70_15_15__seed42__correlation_reduced/internal_test_confusion.png
+   category__block_70_15_15__seed42__correlation_reduced/official_test_per_class.csv
+   category__block_70_15_15__seed42__correlation_reduced/official_test_confusion_counts.csv
+   category__block_70_15_15__seed42__correlation_reduced/official_test_confusion.png
+   category__block_70_15_15__seed42__correlation_reduced/official_test_top_confusions.csv
+   category__block_70_15_15__seed42__correlation_reduced/official_unseen_per_class.csv
+   category__block_70_15_15__seed42__correlation_reduced/official_unseen_confusion_counts.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/train_per_class.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/train_confusion_counts.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/internal_test_per_class.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/internal_test_confusion_counts.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/internal_test_confusion.png
+   category__block_70_15_15__seed42__without_leakage_suspects/official_test_per_class.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/official_test_confusion_counts.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/official_test_confusion.png
+   category__block_70_15_15__seed42__without_leakage_suspects/official_test_top_confusions.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/official_unseen_per_class.csv
+   category__block_70_15_15__seed42__without_leakage_suspects/official_unseen_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__all/train_per_class.csv
+   attack_type__block_70_15_15__seed42__all/train_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__all/internal_test_per_class.csv
+   attack_type__block_70_15_15__seed42__all/internal_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__all/internal_test_confusion.png
+   attack_type__block_70_15_15__seed42__all/official_test_per_class.csv
+   attack_type__block_70_15_15__seed42__all/official_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__all/official_test_confusion.png
+   attack_type__block_70_15_15__seed42__all/official_test_top_confusions.csv
+   attack_type__block_70_15_15__seed42__all/official_unseen_per_class.csv
+   attack_type__block_70_15_15__seed42__all/official_unseen_confusion_counts.csv
+   attack_type__block_70_20_10__seed42__all/train_per_class.csv
+   attack_type__block_70_20_10__seed42__all/train_confusion_counts.csv
+   attack_type__block_70_20_10__seed42__all/internal_test_per_class.csv
+   attack_type__block_70_20_10__seed42__all/internal_test_confusion_counts.csv
+   attack_type__block_70_20_10__seed42__all/internal_test_confusion.png
+   attack_type__block_70_20_10__seed42__all/official_test_per_class.csv
+   attack_type__block_70_20_10__seed42__all/official_test_confusion_counts.csv
+   attack_type__block_70_20_10__seed42__all/official_test_confusion.png
+   attack_type__block_70_20_10__seed42__all/official_test_top_confusions.csv
+   attack_type__block_70_20_10__seed42__all/official_unseen_per_class.csv
+   attack_type__block_70_20_10__seed42__all/official_unseen_confusion_counts.csv
+   attack_type__block_two_way__seed42__all/train_per_class.csv
+   attack_type__block_two_way__seed42__all/train_confusion_counts.csv
+   attack_type__block_two_way__seed42__all/internal_test_per_class.csv
+   attack_type__block_two_way__seed42__all/internal_test_confusion_counts.csv
+   attack_type__block_two_way__seed42__all/internal_test_confusion.png
+   attack_type__block_two_way__seed42__all/official_test_per_class.csv
+   attack_type__block_two_way__seed42__all/official_test_confusion_counts.csv
+   attack_type__block_two_way__seed42__all/official_test_confusion.png
+   attack_type__block_two_way__seed42__all/official_test_top_confusions.csv
+   attack_type__block_two_way__seed42__all/official_unseen_per_class.csv
+   attack_type__block_two_way__seed42__all/official_unseen_confusion_counts.csv
+   attack_type__random_70_15_15__seed42__all/train_per_class.csv
+   attack_type__random_70_15_15__seed42__all/train_confusion_counts.csv
+   attack_type__random_70_15_15__seed42__all/internal_test_per_class.csv
+   attack_type__random_70_15_15__seed42__all/internal_test_confusion_counts.csv
+   attack_type__random_70_15_15__seed42__all/internal_test_confusion.png
+   attack_type__random_70_15_15__seed42__all/official_test_per_class.csv
+   attack_type__random_70_15_15__seed42__all/official_test_confusion_counts.csv
+   attack_type__random_70_15_15__seed42__all/official_test_confusion.png
+   attack_type__random_70_15_15__seed42__all/official_test_top_confusions.csv
+   attack_type__random_70_15_15__seed42__all/official_unseen_per_class.csv
+   attack_type__random_70_15_15__seed42__all/official_unseen_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/train_per_class.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/train_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/internal_test_per_class.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/internal_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/internal_test_confusion.png
+   attack_type__block_70_15_15__seed42__correlation_reduced/official_test_per_class.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/official_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/official_test_confusion.png
+   attack_type__block_70_15_15__seed42__correlation_reduced/official_test_top_confusions.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/official_unseen_per_class.csv
+   attack_type__block_70_15_15__seed42__correlation_reduced/official_unseen_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/train_per_class.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/train_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/internal_test_per_class.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/internal_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/internal_test_confusion.png
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/official_test_per_class.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/official_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/official_test_confusion.png
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/official_test_top_confusions.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/official_unseen_per_class.csv
+   attack_type__block_70_15_15__seed42__without_leakage_suspects/official_unseen_confusion_counts.csv
+   binary__block_70_15_15__seed7__all/internal_test_per_class.csv
+   binary__block_70_15_15__seed7__all/internal_test_confusion_counts.csv
+   binary__block_70_15_15__seed7__all/official_test_per_class.csv
+   binary__block_70_15_15__seed7__all/official_test_confusion_counts.csv
+   binary__block_70_15_15__seed7__all/official_unseen_per_class.csv
+   binary__block_70_15_15__seed7__all/official_unseen_confusion_counts.csv
+   binary__block_70_20_10__seed7__all/internal_test_per_class.csv
+   binary__block_70_20_10__seed7__all/internal_test_confusion_counts.csv
+   binary__block_70_20_10__seed7__all/official_test_per_class.csv
+   binary__block_70_20_10__seed7__all/official_test_confusion_counts.csv
+   binary__block_70_20_10__seed7__all/official_unseen_per_class.csv
+   binary__block_70_20_10__seed7__all/official_unseen_confusion_counts.csv
+   binary__block_two_way__seed7__all/internal_test_per_class.csv
+   binary__block_two_way__seed7__all/internal_test_confusion_counts.csv
+   binary__block_two_way__seed7__all/official_test_per_class.csv
+   binary__block_two_way__seed7__all/official_test_confusion_counts.csv
+   binary__block_two_way__seed7__all/official_unseen_per_class.csv
+   binary__block_two_way__seed7__all/official_unseen_confusion_counts.csv
+   binary__random_70_15_15__seed7__all/internal_test_per_class.csv
+   binary__random_70_15_15__seed7__all/internal_test_confusion_counts.csv
+   binary__random_70_15_15__seed7__all/official_test_per_class.csv
+   binary__random_70_15_15__seed7__all/official_test_confusion_counts.csv
+   binary__random_70_15_15__seed7__all/official_unseen_per_class.csv
+   binary__random_70_15_15__seed7__all/official_unseen_confusion_counts.csv
+   category__block_70_15_15__seed7__all/internal_test_per_class.csv
+   category__block_70_15_15__seed7__all/internal_test_confusion_counts.csv
+   category__block_70_15_15__seed7__all/official_test_per_class.csv
+   category__block_70_15_15__seed7__all/official_test_confusion_counts.csv
+   category__block_70_15_15__seed7__all/official_unseen_per_class.csv
+   category__block_70_15_15__seed7__all/official_unseen_confusion_counts.csv
+   category__block_70_20_10__seed7__all/internal_test_per_class.csv
+   category__block_70_20_10__seed7__all/internal_test_confusion_counts.csv
+   category__block_70_20_10__seed7__all/official_test_per_class.csv
+   category__block_70_20_10__seed7__all/official_test_confusion_counts.csv
+   category__block_70_20_10__seed7__all/official_unseen_per_class.csv
+   category__block_70_20_10__seed7__all/official_unseen_confusion_counts.csv
+   category__block_two_way__seed7__all/internal_test_per_class.csv
+   category__block_two_way__seed7__all/internal_test_confusion_counts.csv
+   category__block_two_way__seed7__all/official_test_per_class.csv
+   category__block_two_way__seed7__all/official_test_confusion_counts.csv
+   category__block_two_way__seed7__all/official_unseen_per_class.csv
+   category__block_two_way__seed7__all/official_unseen_confusion_counts.csv
+   category__random_70_15_15__seed7__all/internal_test_per_class.csv
+   category__random_70_15_15__seed7__all/internal_test_confusion_counts.csv
+   category__random_70_15_15__seed7__all/official_test_per_class.csv
+   category__random_70_15_15__seed7__all/official_test_confusion_counts.csv
+   category__random_70_15_15__seed7__all/official_unseen_per_class.csv
+   category__random_70_15_15__seed7__all/official_unseen_confusion_counts.csv
+   attack_type__block_70_15_15__seed7__all/internal_test_per_class.csv
+   attack_type__block_70_15_15__seed7__all/internal_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed7__all/official_test_per_class.csv
+   attack_type__block_70_15_15__seed7__all/official_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed7__all/official_unseen_per_class.csv
+   attack_type__block_70_15_15__seed7__all/official_unseen_confusion_counts.csv
+   attack_type__block_70_20_10__seed7__all/internal_test_per_class.csv
+   attack_type__block_70_20_10__seed7__all/internal_test_confusion_counts.csv
+   attack_type__block_70_20_10__seed7__all/official_test_per_class.csv
+   attack_type__block_70_20_10__seed7__all/official_test_confusion_counts.csv
+   attack_type__block_70_20_10__seed7__all/official_unseen_per_class.csv
+   attack_type__block_70_20_10__seed7__all/official_unseen_confusion_counts.csv
+   attack_type__block_two_way__seed7__all/internal_test_per_class.csv
+   attack_type__block_two_way__seed7__all/internal_test_confusion_counts.csv
+   attack_type__block_two_way__seed7__all/official_test_per_class.csv
+   attack_type__block_two_way__seed7__all/official_test_confusion_counts.csv
+   attack_type__block_two_way__seed7__all/official_unseen_per_class.csv
+   attack_type__block_two_way__seed7__all/official_unseen_confusion_counts.csv
+   attack_type__random_70_15_15__seed7__all/internal_test_per_class.csv
+   attack_type__random_70_15_15__seed7__all/internal_test_confusion_counts.csv
+   attack_type__random_70_15_15__seed7__all/official_test_per_class.csv
+   attack_type__random_70_15_15__seed7__all/official_test_confusion_counts.csv
+   attack_type__random_70_15_15__seed7__all/official_unseen_per_class.csv
+   attack_type__random_70_15_15__seed7__all/official_unseen_confusion_counts.csv
+   binary__block_70_15_15__seed2024__all/internal_test_per_class.csv
+   binary__block_70_15_15__seed2024__all/internal_test_confusion_counts.csv
+   binary__block_70_15_15__seed2024__all/official_test_per_class.csv
+   binary__block_70_15_15__seed2024__all/official_test_confusion_counts.csv
+   binary__block_70_15_15__seed2024__all/official_unseen_per_class.csv
+   binary__block_70_15_15__seed2024__all/official_unseen_confusion_counts.csv
+   binary__block_70_20_10__seed2024__all/internal_test_per_class.csv
+   binary__block_70_20_10__seed2024__all/internal_test_confusion_counts.csv
+   binary__block_70_20_10__seed2024__all/official_test_per_class.csv
+   binary__block_70_20_10__seed2024__all/official_test_confusion_counts.csv
+   binary__block_70_20_10__seed2024__all/official_unseen_per_class.csv
+   binary__block_70_20_10__seed2024__all/official_unseen_confusion_counts.csv
+   binary__block_two_way__seed2024__all/internal_test_per_class.csv
+   binary__block_two_way__seed2024__all/internal_test_confusion_counts.csv
+   binary__block_two_way__seed2024__all/official_test_per_class.csv
+   binary__block_two_way__seed2024__all/official_test_confusion_counts.csv
+   binary__block_two_way__seed2024__all/official_unseen_per_class.csv
+   binary__block_two_way__seed2024__all/official_unseen_confusion_counts.csv
+   binary__random_70_15_15__seed2024__all/internal_test_per_class.csv
+   binary__random_70_15_15__seed2024__all/internal_test_confusion_counts.csv
+   binary__random_70_15_15__seed2024__all/official_test_per_class.csv
+   binary__random_70_15_15__seed2024__all/official_test_confusion_counts.csv
+   binary__random_70_15_15__seed2024__all/official_unseen_per_class.csv
+   binary__random_70_15_15__seed2024__all/official_unseen_confusion_counts.csv
+   category__block_70_15_15__seed2024__all/internal_test_per_class.csv
+   category__block_70_15_15__seed2024__all/internal_test_confusion_counts.csv
+   category__block_70_15_15__seed2024__all/official_test_per_class.csv
+   category__block_70_15_15__seed2024__all/official_test_confusion_counts.csv
+   category__block_70_15_15__seed2024__all/official_unseen_per_class.csv
+   category__block_70_15_15__seed2024__all/official_unseen_confusion_counts.csv
+   category__block_70_20_10__seed2024__all/internal_test_per_class.csv
+   category__block_70_20_10__seed2024__all/internal_test_confusion_counts.csv
+   category__block_70_20_10__seed2024__all/official_test_per_class.csv
+   category__block_70_20_10__seed2024__all/official_test_confusion_counts.csv
+   category__block_70_20_10__seed2024__all/official_unseen_per_class.csv
+   category__block_70_20_10__seed2024__all/official_unseen_confusion_counts.csv
+   category__block_two_way__seed2024__all/internal_test_per_class.csv
+   category__block_two_way__seed2024__all/internal_test_confusion_counts.csv
+   category__block_two_way__seed2024__all/official_test_per_class.csv
+   category__block_two_way__seed2024__all/official_test_confusion_counts.csv
+   category__block_two_way__seed2024__all/official_unseen_per_class.csv
+   category__block_two_way__seed2024__all/official_unseen_confusion_counts.csv
+   category__random_70_15_15__seed2024__all/internal_test_per_class.csv
+   category__random_70_15_15__seed2024__all/internal_test_confusion_counts.csv
+   category__random_70_15_15__seed2024__all/official_test_per_class.csv
+   category__random_70_15_15__seed2024__all/official_test_confusion_counts.csv
+   category__random_70_15_15__seed2024__all/official_unseen_per_class.csv
+   category__random_70_15_15__seed2024__all/official_unseen_confusion_counts.csv
+   attack_type__block_70_15_15__seed2024__all/internal_test_per_class.csv
+   attack_type__block_70_15_15__seed2024__all/internal_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed2024__all/official_test_per_class.csv
+   attack_type__block_70_15_15__seed2024__all/official_test_confusion_counts.csv
+   attack_type__block_70_15_15__seed2024__all/official_unseen_per_class.csv
+   attack_type__block_70_15_15__seed2024__all/official_unseen_confusion_counts.csv
+   attack_type__block_70_20_10__seed2024__all/internal_test_per_class.csv
+   attack_type__block_70_20_10__seed2024__all/internal_test_confusion_counts.csv
+   attack_type__block_70_20_10__seed2024__all/official_test_per_class.csv
+   attack_type__block_70_20_10__seed2024__all/official_test_confusion_counts.csv
+   attack_type__block_70_20_10__seed2024__all/official_unseen_per_class.csv
+   attack_type__block_70_20_10__seed2024__all/official_unseen_confusion_counts.csv
+   attack_type__block_two_way__seed2024__all/internal_test_per_class.csv
+   attack_type__block_two_way__seed2024__all/internal_test_confusion_counts.csv
+   attack_type__block_two_way__seed2024__all/official_test_per_class.csv
+   attack_type__block_two_way__seed2024__all/official_test_confusion_counts.csv
+   attack_type__block_two_way__seed2024__all/official_unseen_per_class.csv
+   attack_type__block_two_way__seed2024__all/official_unseen_confusion_counts.csv
+   attack_type__random_70_15_15__seed2024__all/internal_test_per_class.csv
+   attack_type__random_70_15_15__seed2024__all/internal_test_confusion_counts.csv
+   attack_type__random_70_15_15__seed2024__all/official_test_per_class.csv
+   attack_type__random_70_15_15__seed2024__all/official_test_confusion_counts.csv
+   attack_type__random_70_15_15__seed2024__all/official_unseen_per_class.csv
+   attack_type__random_70_15_15__seed2024__all/official_unseen_confusion_counts.csv
+   official_test_predictions_first_seed.npz
+   overall_metrics.csv
+   split_effect.csv
+   internal_vs_official_by_split.csv
+   train_vs_test_macro_f1.csv
+   feature_set_effect.csv
+
+Stage 7 finished in 17.2 min.
+
+============================================================
+  STAGE 8: STATISTICS
+============================================================
+Professor comments answered in this stage:
+  - Confidence intervals and significance of the results (standard for a thesis)
+  - Change the data split / feature set and compare: is the difference significant?
+  - ROC / precision-recall curves, calibration, decision threshold, feature importance
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\08_statistics
+
+===== binary: binary__block_70_15_15__seed42__all =====
+
+--- A. binary: bootstrap 95% confidence intervals (official test) ---
+                     metric  value  ci95_low  ci95_high
+0                  accuracy 0.9990    0.9990     0.9991
+1         balanced_accuracy 0.9936    0.9930     0.9941
+2           macro_precision 0.9857    0.9848     0.9865
+3              macro_recall 0.9936    0.9930     0.9941
+4                  macro_f1 0.9896    0.9890     0.9901
+5        weighted_precision 0.9991    0.9990     0.9991
+6           weighted_recall 0.9990    0.9990     0.9991
+7               weighted_f1 0.9990    0.9990     0.9991
+8                       mcc 0.9792    0.9781     0.9802
+9               cohen_kappa 0.9791    0.9780     0.9801
+10  benign_false_alarm_rate 0.0122    0.0112     0.0133
+11    attack_detection_rate 0.9993    0.9993     0.9994
+
+
+--- E. Binary threshold chosen on VALIDATION, result on the OFFICIAL TEST ---
+                            rule  threshold  validation_benign_false_alarm_rate  benign_false_alarm_rate  attack_detection_rate  macro_f1
+0                    default 0.5     0.5000                              0.0020                   0.0122                 0.9993    0.9896
+1       best validation macro-F1     0.3200                              0.0038                   0.0182                 0.9994    0.9889
+2  validation false alarms <= 1%     0.0988                              0.0100                   0.0318                 0.9996    0.9872
+3  validation false alarms <= 2%     0.0345                              0.0200                   0.0477                 0.9997    0.9843
+4  validation false alarms <= 5%     0.0060                              0.0499                   0.0866                 0.9999    0.9757
+
+F. SHAP on 4,000 official-test rows (2000 per class) ...
+
+--- F. binary: most important features ---
+               mean_abs_shap  gain_share
+IAT                   4.8918      0.0164
+rst_count             3.0808      0.0665
+Number                2.7355      0.0144
+Rate                  1.9039      0.0128
+Magnitue              1.8282      0.7845
+AVG                   1.4027      0.0036
+Tot size              1.0683      0.0006
+Max                   0.7510      0.0032
+Header_Length         0.7323      0.0090
+Protocol Type         0.5380      0.0006
+
+
+===== category: category__block_70_15_15__seed42__all =====
+
+--- A. category: bootstrap 95% confidence intervals (official test) ---
+                     metric  value  ci95_low  ci95_high
+0                  accuracy 0.9979    0.9979     0.9980
+1         balanced_accuracy 0.9646    0.9620     0.9674
+2           macro_precision 0.9089    0.9060     0.9120
+3              macro_recall 0.9646    0.9620     0.9674
+4                  macro_f1 0.9281    0.9255     0.9310
+5        weighted_precision 0.9984    0.9983     0.9984
+6           weighted_recall 0.9979    0.9979     0.9980
+7               weighted_f1 0.9981    0.9980     0.9982
+8                       mcc 0.9958    0.9957     0.9960
+9               cohen_kappa 0.9958    0.9957     0.9960
+10  benign_false_alarm_rate 0.0373    0.0353     0.0392
+11    attack_detection_rate 0.9996    0.9996     0.9996
+
+F. SHAP on 600 official-test rows (100 per class) ...
+
+--- F. category: most important features ---
+                 mean_abs_shap  gain_share
+IAT                     2.3681      0.2780
+Number                  1.0719      0.0156
+rst_count               0.6685      0.1075
+Rate                    0.5453      0.0300
+Header_Length           0.5359      0.0846
+Magnitue                0.4558      0.0621
+fin_count               0.4084      0.1226
+Tot size                0.3646      0.0252
+ack_flag_number         0.3591      0.0036
+Min                     0.3580      0.0200
+
+
+===== attack_type: attack_type__block_70_15_15__seed42__all =====
+
+--- A. attack_type: bootstrap 95% confidence intervals (official test) ---
+                     metric  value  ci95_low  ci95_high
+0                  accuracy 0.9963    0.9962     0.9964
+1         balanced_accuracy 0.9412    0.9378     0.9449
+2           macro_precision 0.9329    0.9294     0.9366
+3              macro_recall 0.9412    0.9378     0.9449
+4                  macro_f1 0.9346    0.9314     0.9376
+5        weighted_precision 0.9967    0.9966     0.9968
+6           weighted_recall 0.9963    0.9962     0.9964
+7               weighted_f1 0.9964    0.9964     0.9965
+8                       mcc 0.9957    0.9956     0.9958
+9               cohen_kappa 0.9957    0.9956     0.9958
+10  benign_false_alarm_rate 0.0341    0.0322     0.0360
+11    attack_detection_rate 0.9997    0.9997     0.9997
+
+F. SHAP on 1,900 official-test rows (100 per class) ...
+
+--- F. attack_type: most important features ---
+                 mean_abs_shap  gain_share
+IAT                     2.0461      0.4083
+Rate                    1.0984      0.1234
+Number                  0.9560      0.0091
+Header_Length           0.5453      0.0258
+rst_count               0.4704      0.0348
+ICMP                    0.4702      0.0380
+Min                     0.4380      0.0086
+syn_count               0.3999      0.0395
+fin_count               0.3694      0.0676
+syn_flag_number         0.3489      0.0307
+
+
+--- A. Spread over split seeds (official test): mean, std, 95% t-interval ---
+           task                   metric   mean    std  ci95_low  ci95_high  n
+0        binary                 accuracy 0.9989 0.0003    0.9981     0.9996  3
+1        binary        balanced_accuracy 0.9905 0.0057    0.9763     1.0047  3
+2        binary                 macro_f1 0.9878 0.0033    0.9795     0.9961  3
+3        binary                      mcc 0.9757 0.0067    0.9590     0.9923  3
+4        binary  benign_false_alarm_rate 0.0183 0.0114   -0.0101     0.0466  3
+5        binary    attack_detection_rate 0.9993 0.0000    0.9992     0.9994  3
+6      category                 accuracy 0.9909 0.0117    0.9617     1.0201  3
+7      category        balanced_accuracy 0.9620 0.0088    0.9402     0.9837  3
+8      category                 macro_f1 0.9197 0.0128    0.8880     0.9513  3
+9      category                      mcc 0.9821 0.0228    0.9255     1.0388  3
+10     category  benign_false_alarm_rate 0.0417 0.0077    0.0225     0.0609  3
+11     category    attack_detection_rate 0.9996 0.0001    0.9993     0.9998  3
+12  attack_type                 accuracy 0.9826 0.0119    0.9530     1.0122  3
+13  attack_type        balanced_accuracy 0.9251 0.0222    0.8699     0.9803  3
+14  attack_type                 macro_f1 0.9157 0.0218    0.8616     0.9699  3
+15  attack_type                      mcc 0.9801 0.0135    0.9465     1.0137  3
+16  attack_type  benign_false_alarm_rate 0.0468 0.0111    0.0193     0.0743  3
+17  attack_type    attack_detection_rate 0.9996 0.0001    0.9993     1.0000  3
+
+
+--- Headline results of the main models, official test (bootstrap CI and seed spread) ---
+           task                   metric  value  ci95_low  ci95_high  seed_mean  seed_std
+0        binary                 accuracy 0.9990    0.9990     0.9991     0.9989    0.0003
+1        binary        balanced_accuracy 0.9936    0.9930     0.9941     0.9905    0.0057
+2        binary                 macro_f1 0.9896    0.9890     0.9901     0.9878    0.0033
+3        binary                      mcc 0.9792    0.9781     0.9802     0.9757    0.0067
+4        binary  benign_false_alarm_rate 0.0122    0.0112     0.0133     0.0183    0.0114
+5        binary    attack_detection_rate 0.9993    0.9993     0.9994     0.9993    0.0000
+6      category                 accuracy 0.9979    0.9979     0.9980     0.9909    0.0117
+7      category        balanced_accuracy 0.9646    0.9620     0.9674     0.9620    0.0088
+8      category                 macro_f1 0.9281    0.9255     0.9310     0.9197    0.0128
+9      category                      mcc 0.9958    0.9957     0.9960     0.9821    0.0228
+10     category  benign_false_alarm_rate 0.0373    0.0353     0.0392     0.0417    0.0077
+11     category    attack_detection_rate 0.9996    0.9996     0.9996     0.9996    0.0001
+12  attack_type                 accuracy 0.9963    0.9962     0.9964     0.9826    0.0119
+13  attack_type        balanced_accuracy 0.9412    0.9378     0.9449     0.9251    0.0222
+14  attack_type                 macro_f1 0.9346    0.9314     0.9376     0.9157    0.0218
+15  attack_type                      mcc 0.9957    0.9956     0.9958     0.9801    0.0135
+16  attack_type  benign_false_alarm_rate 0.0341    0.0322     0.0360     0.0468    0.0111
+17  attack_type    attack_detection_rate 0.9997    0.9997     0.9997     0.9996    0.0001
+
+
+--- B. McNemar: main model (A) vs alternatives (B) on the same official-test rows ---
+           task                                                        model_B  only_A_correct  only_B_correct  accuracy_A_minus_B_pp  p_value
+0        binary            binary__block_70_15_15__seed42__correlation_reduced             772             143                 0.0390   0.0000
+1        binary       binary__block_70_15_15__seed42__without_leakage_suspects            3121             130                 0.1853   0.0000
+2        binary                            binary__block_70_20_10__seed42__all              10               5                 0.0003   0.3018
+3        binary                             binary__block_two_way__seed42__all             733             130                 0.0374   0.0000
+4        binary                           binary__random_70_15_15__seed42__all             641             228                 0.0256   0.0000
+5      category          category__block_70_15_15__seed42__correlation_reduced             410             359                 0.0032   0.0714
+6      category     category__block_70_15_15__seed42__without_leakage_suspects          535772             887                33.1366   0.0000
+7      category                          category__block_70_20_10__seed42__all               8               9                -0.0001   1.0000
+8      category                           category__block_two_way__seed42__all            1815             262                 0.0962   0.0000
+9      category                         category__random_70_15_15__seed42__all            1797             635                 0.0720   0.0000
+10  attack_type       attack_type__block_70_15_15__seed42__correlation_reduced            1271             911                 0.0223   0.0000
+11  attack_type  attack_type__block_70_15_15__seed42__without_leakage_suspects          464213            1679                28.6544   0.0000
+12  attack_type                       attack_type__block_70_20_10__seed42__all              27              18                 0.0006   0.2330
+13  attack_type                        attack_type__block_two_way__seed42__all            2486            1759                 0.0450   0.0000
+14  attack_type                      attack_type__random_70_15_15__seed42__all            1639            1716                -0.0048   0.1895
+
+Read: p < 0.05 means the two models err on different rows more often than chance; with 1.6 M rows even tiny differences are significant, so judge the size of accuracy_A_minus_B_pp as well.
+
+--- F. Top-5 features (mean |SHAP|) for each class (19 classes) ---
+           task                    label                     top1                     top2                     top3                     top4                     top5
+0      category                   Benign              IAT (3.453)        rst_count (2.660)             Rate (1.011)           Number (0.851)         Duration (0.322)
+1      category                 Spoofing    Header_Length (1.993)              IAT (1.826)        rst_count (0.314)    Protocol Type (0.306)         Tot size (0.294)
+2      category                    Recon        fin_count (3.224)              IAT (1.812)  rst_flag_number (0.752)  syn_flag_number (0.433)        ack_count (0.292)
+3      category                     MQTT        ack_count (3.205)              IAT (2.339)              Min (0.762)        rst_count (0.579)            HTTPS (0.561)
+4      category                      DoS              IAT (5.123)         Magnitue (1.259)           Number (0.833)    Protocol Type (0.370)         Variance (0.362)
+5      category                     DDoS              IAT (5.887)           Number (0.839)             Rate (0.570)         Magnitue (0.559)    Header_Length (0.407)
+6   attack_type             ARP_Spoofing    Header_Length (2.056)             Rate (0.471)         Magnitue (0.445)              IAT (0.434)        rst_count (0.322)
+7   attack_type                   Benign              IAT (3.932)        rst_count (2.792)             Rate (1.458)           Number (0.488)         Tot size (0.393)
+8   attack_type  MQTT-DDoS-Connect_Flood  fin_flag_number (4.577)              IAT (4.209)        ack_count (3.869)           Number (1.773)    Header_Length (0.654)
+9   attack_type  MQTT-DDoS-Publish_Flood              IAT (4.211)           Number (3.490)        fin_count (2.835)              Min (0.894)           Weight (0.812)
+10  attack_type   MQTT-DoS-Connect_Flood              IAT (6.019)  fin_flag_number (3.449)        syn_count (2.983)        ack_count (1.771)           Number (0.630)
+11  attack_type   MQTT-DoS-Publish_Flood              IAT (4.665)           Number (2.681)  ack_flag_number (2.501)             Rate (1.576)              Min (1.132)
+12  attack_type      MQTT-Malformed_Data              IAT (2.486)             Rate (1.380)           Weight (1.033)            HTTPS (0.986)        rst_count (0.837)
+13  attack_type            Recon-OS_Scan              IAT (2.819)             Rate (0.970)          Tot sum (0.794)        fin_count (0.476)        syn_count (0.140)
+14  attack_type         Recon-Ping_Sweep             Rate (3.288)              ARP (3.087)              IAT (2.241)    Protocol Type (1.050)    Header_Length (0.858)
+15  attack_type          Recon-Port_Scan              IAT (2.410)             Rate (1.900)        fin_count (1.200)        rst_count (0.421)  rst_flag_number (0.397)
+16  attack_type            Recon-VulScan              IAT (5.000)             Rate (1.547)        rst_count (1.090)           Number (0.883)         Duration (0.722)
+17  attack_type         TCP_IP-DDoS-ICMP             ICMP (5.560)              IAT (2.770)             Rate (1.294)           Number (0.532)              Min (0.340)
+18  attack_type          TCP_IP-DDoS-SYN              IAT (6.057)  syn_flag_number (3.117)           Number (1.556)             Rate (1.302)        syn_count (0.938)
+19  attack_type          TCP_IP-DDoS-TCP              IAT (6.982)           Number (1.864)  syn_flag_number (1.358)             Rate (0.871)        rst_count (0.260)
+20  attack_type          TCP_IP-DDoS-UDP             Rate (7.120)              IAT (3.120)            Srate (0.901)    Header_Length (0.565)           Number (0.291)
+21  attack_type          TCP_IP-DoS-ICMP              IAT (5.173)             ICMP (3.536)         Magnitue (0.834)              Min (0.701)             Rate (0.645)
+22  attack_type           TCP_IP-DoS-SYN              IAT (5.192)  syn_flag_number (3.057)           Number (2.156)             Rate (0.860)        syn_count (0.821)
+23  attack_type           TCP_IP-DoS-TCP              IAT (7.465)           Number (2.021)        rst_count (0.874)              TCP (0.685)             Rate (0.615)
+24  attack_type           TCP_IP-DoS-UDP             Rate (7.514)              IAT (3.593)           Weight (0.706)           Number (0.405)    Header_Length (0.231)
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\08_statistics:
+   binary_reliability.csv
+   binary_reliability.png
+   binary_threshold_choices.csv
+   binary_threshold_sweep_official.csv
+   binary_threshold_sweep.png
+   roc_pr_curves.png
+   bootstrap_ci_official_test.csv
+   bootstrap_ci_per_class_f1.csv
+   seed_spread_official_test.csv
+   headline_results_with_ci.csv
+   mcnemar_tests.csv
+   feature_importance.csv
+   top_features_per_class.csv
+   shap_importance.png
+
+Stage 8 finished in 0.6 min.
+
+============================================================
+  STAGE 9: SANITY
+============================================================
+Professor comments answered in this stage:
+  - "The result itself is too good to be true" - six independent checks
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\09_sanity
+
+A. Duplicates: 2,645,751 of 7,160,831 official train rows were exact copies and were removed. 0.84% of official test rows also occur in train (they are kept; see official_unseen results in stage 7).
+
+--- B. Neighbouring rows: test rows with a training neighbour (%) and how much the internal test overstates the official test ---
+             split  test_rows_with_train_neighbour_within_1  test_rows_with_train_neighbour_within_10  internal_minus_official_macro_f1_pp_attack_type  internal_minus_official_macro_f1_pp_binary  internal_minus_official_macro_f1_pp_category
+0   block_70_15_15                                   0.0018                                    0.0245                                           0.9253                                      0.3609                                        2.6839
+1   block_70_20_10                                   0.0020                                    0.0248                                           1.2045                                      0.4436                                        3.6226
+2    block_two_way                                   0.0020                                    0.0266                                          -0.7303                                      0.5440                                        2.8880
+3  random_70_15_15                                  90.9758                                  100.0000                                           1.2880                                      0.7373                                        4.6031
+
+
+C. Label-shuffle test ...
+
+--- C. Label-shuffle test (internal test). Shuffled should be near chance (MCC near 0) ---
+          task  macro_f1_real_labels  macro_f1_shuffled_labels  accuracy_shuffled_labels  mcc_shuffled_labels  chance_macro_f1_approx
+0       binary                0.9937                    0.3926                    0.5420               0.0319                  0.5000
+1  attack_type                0.9290                    0.0204                    0.0202               0.0021                  0.0526
+
+D. Single-feature screen ...
+
+--- D. binary: best single features (depth-4 tree, 3-fold block-grouped CV, balanced sample) ---
+      task          feature  cv_macro_f1_one_feature
+38  binary              IAT                   0.8772
+3   binary             Rate                   0.8053
+4   binary            Srate                   0.8053
+0   binary    Header_Length                   0.7766
+9   binary  psh_flag_number                   0.7705
+37  binary         Tot size                   0.7448
+16  binary        rst_count                   0.6726
+33  binary              Min                   0.6033
+35  binary              AVG                   0.5911
+40  binary         Magnitue                   0.5895
+
+
+--- D. attack_type: best single features (depth-4 tree, 3-fold block-grouped CV, balanced sample) ---
+           task        feature  cv_macro_f1_one_feature
+83  attack_type            IAT                   0.3460
+77  attack_type        Tot sum                   0.2894
+82  attack_type       Tot size                   0.2842
+45  attack_type  Header_Length                   0.2785
+80  attack_type            AVG                   0.2703
+85  attack_type       Magnitue                   0.2682
+61  attack_type      rst_count                   0.2652
+49  attack_type          Srate                   0.2550
+48  attack_type           Rate                   0.2550
+78  attack_type            Min                   0.2309
+
+
+--- E. Main models vs models trained without ['IAT', 'Number', 'Weight'] ---
+          task      partition  macro_f1_all_features  macro_f1_without_suspects  change_pp  mcc_all  mcc_without  accuracy_all  accuracy_without  benign_false_alarm_all  benign_false_alarm_without
+0       binary  internal_test                 0.9937                     0.9867    -0.6976   0.9874       0.9737        0.9990            0.9978                  0.0025                      0.0047
+1       binary  official_test                 0.9896                     0.9691    -2.0459   0.9792       0.9382        0.9990            0.9972                  0.0122                      0.0609
+2     category  internal_test                 0.9375                     0.8583    -7.9256   0.9942       0.7446        0.9968            0.8511                  0.0168                      0.0272
+3     category  official_test                 0.9281                     0.7594   -16.8697   0.9958       0.4504        0.9979            0.6666                  0.0373                      0.0661
+4  attack_type  internal_test                 0.9290                     0.8059   -12.3132   0.9936       0.8059        0.9948            0.8375                  0.0235                      0.0517
+5  attack_type  official_test                 0.9346                     0.6896   -24.5016   0.9957       0.6756        0.9963            0.7098                  0.0341                      0.1088
+
+F. Learning curve (attack_type) ...
+      1%:  31,075 rows -> official macro-F1 0.7255
+      5%: 152,390 rows -> official macro-F1 0.8298
+     10%: 304,780 rows -> official macro-F1 0.8215
+     25%: 759,596 rows -> official macro-F1 0.8739
+     50%: 1,515,666 rows -> official macro-F1 0.9287
+    100%: 3,032,644 rows -> official macro-F1 0.9346
+
+--- F. Learning curve (19-class) ---
+   train_fraction  train_rows  rounds  internal_macro_f1  official_macro_f1  official_mcc  official_accuracy
+0          0.0100       31075      38             0.7523             0.7255        0.9772             0.9803
+1          0.0500      152390      40             0.8376             0.8298        0.9866             0.9885
+2          0.1000      304780      32             0.8729             0.8215        0.9885             0.9901
+3          0.2500      759596      72             0.8897             0.8739        0.9900             0.9914
+4          0.5000     1515666      89             0.9290             0.9287        0.9956             0.9963
+5          1.0000     3032644     229             0.9290             0.9346        0.9957             0.9963
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\09_sanity:
+   neighbour_effect.csv
+   label_shuffle_test.csv
+   single_feature_screen.csv
+   leakage_suspect_removal.csv
+   leakage_suspect_removal_per_class.csv
+   learning_curve.csv
+   sanity_overview.png
+
+Stage 9 finished in 24.3 min.
+
+============================================================
+  STAGE 10: BALANCE
+============================================================
+Professor comments answered in this stage:
+  - After I reduced the classes to make it balanced, what are the effects on per-class precision, recall, accuracy
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\10_balance
+  binary      natural            3,032,644 training rows -> official macro-F1 0.9912
+  binary      capped              290,042 training rows -> official macro-F1 0.9732
+  binary      undersample_equal   259,200 training rows -> official macro-F1 0.9853
+  binary      class_weight       3,032,644 training rows -> official macro-F1 0.9896
+  attack_type natural            3,032,644 training rows -> official macro-F1 0.7739
+  attack_type capped              290,042 training rows -> official macro-F1 0.8916
+  attack_type undersample_equal     9,139 training rows -> official macro-F1 0.8151
+  attack_type class_weight       3,032,644 training rows -> official macro-F1 0.9346
+
+--- Training rows per class for each strategy ---
+strategy                                 capped  class_weight      natural  undersample_equal
+task        label                                                                            
+attack_type ARP_Spoofing             10080.0000    10080.0000   10080.0000           481.0000
+            Benign                   20000.0000   129600.0000  129600.0000           481.0000
+            MQTT-DDoS-Connect_Flood  20000.0000   116160.0000  116160.0000           481.0000
+            MQTT-DDoS-Publish_Flood  17920.0000    17920.0000   17920.0000           481.0000
+            MQTT-DoS-Connect_Flood    8085.0000     8085.0000    8085.0000           481.0000
+            MQTT-DoS-Publish_Flood   20000.0000    29645.0000   29645.0000           481.0000
+            MQTT-Malformed_Data       3220.0000     3220.0000    3220.0000           481.0000
+            Recon-OS_Scan             8960.0000     8960.0000    8960.0000           481.0000
+            Recon-Ping_Sweep           481.0000      481.0000     481.0000           481.0000
+            Recon-Port_Scan          20000.0000    49805.0000   49805.0000           481.0000
+            Recon-VulScan             1296.0000     1296.0000    1296.0000           481.0000
+            TCP_IP-DDoS-ICMP         20000.0000   141338.0000  141338.0000           481.0000
+            TCP_IP-DDoS-SYN          20000.0000   388449.0000  388449.0000           481.0000
+            TCP_IP-DDoS-TCP          20000.0000   167267.0000  167267.0000           481.0000
+            TCP_IP-DDoS-UDP          20000.0000  1099156.0000 1099156.0000           481.0000
+            TCP_IP-DoS-ICMP          20000.0000    97920.0000   97920.0000           481.0000
+            TCP_IP-DoS-SYN           20000.0000   233280.0000  233280.0000           481.0000
+            TCP_IP-DoS-TCP           20000.0000   148941.0000  148941.0000           481.0000
+            TCP_IP-DoS-UDP           20000.0000   381041.0000  381041.0000           481.0000
+binary      Attack                  270042.0000  2903044.0000 2903044.0000        129600.0000
+            Benign                   20000.0000   129600.0000  129600.0000        129600.0000
+
+
+--- Overall results by strategy ---
+           task           strategy      partition  training_rows  rounds  accuracy  balanced_accuracy  macro_precision  macro_recall  macro_f1    mcc  benign_false_alarm_rate  attack_detection_rate
+0        binary            natural  internal_test        3032644      78    0.9989             0.9952           0.9918        0.9952    0.9935 0.9870                   0.0090                 0.9993
+1        binary            natural  official_test        3032644      78    0.9992             0.9937           0.9886        0.9937    0.9912 0.9823                   0.0120                 0.9995
+2        binary             capped  internal_test         290042      61    0.9972             0.9696           0.9959        0.9696    0.9824 0.9651                   0.0606                 0.9998
+3        binary             capped  official_test         290042      61    0.9976             0.9555           0.9924        0.9555    0.9732 0.9471                   0.0887                 0.9997
+4        binary  undersample_equal  internal_test         259200      50    0.9977             0.9988           0.9749        0.9988    0.9865 0.9734                   0.0001                 0.9976
+5        binary  undersample_equal  official_test         259200      50    0.9986             0.9993           0.9721        0.9993    0.9853 0.9710                   0.0000                 0.9986
+6        binary       class_weight  internal_test        3032644     282    0.9990             0.9983           0.9892        0.9983    0.9937 0.9874                   0.0025                 0.9990
+7        binary       class_weight  official_test        3032644     282    0.9990             0.9936           0.9857        0.9936    0.9896 0.9792                   0.0122                 0.9993
+8   attack_type            natural  internal_test        3032644       8    0.9889             0.8253           0.8040        0.8253    0.8074 0.9864                   0.0300                 0.9981
+9   attack_type            natural  official_test        3032644       8    0.9873             0.7923           0.8097        0.7923    0.7739 0.9853                   0.0654                 0.9988
+10  attack_type             capped  internal_test         290042     114    0.9935             0.9387           0.8949        0.9387    0.9109 0.9920                   0.0435                 0.9997
+11  attack_type             capped  official_test         290042     114    0.9748             0.9068           0.8981        0.9068    0.8916 0.9713                   0.0712                 0.9995
+12  attack_type  undersample_equal  internal_test           9139      34    0.9886             0.9561           0.8246        0.9561    0.8532 0.9861                   0.0936                 0.9998
+13  attack_type  undersample_equal  official_test           9139      34    0.9887             0.9040           0.8157        0.9040    0.8151 0.9869                   0.1188                 0.9999
+14  attack_type       class_weight  internal_test        3032644     229    0.9948             0.9477           0.9171        0.9477    0.9290 0.9936                   0.0235                 0.9995
+15  attack_type       class_weight  official_test        3032644     229    0.9963             0.9412           0.9329        0.9412    0.9346 0.9957                   0.0341                 0.9997
+
+
+--- 19-class, official test: change vs NATURAL distribution (percentage points) ---
+                        precision_change_pp                                recall_change_pp                               
+strategy                             capped class_weight undersample_equal           capped class_weight undersample_equal
+label                                                                                                                     
+ARP_Spoofing                         7.2000      23.1000            2.0000          22.2000      12.5000           13.1000
+Benign                               2.9000       3.6000            4.3000          -0.6000       3.1000           -5.3000
+MQTT-DDoS-Connect_Flood              0.0000       0.0000           -0.0000           0.1000       0.1000           -0.0000
+MQTT-DDoS-Publish_Flood              1.6000       1.7000           -2.4000          62.7000      77.8000           -2.7000
+MQTT-DoS-Connect_Flood               0.3000       0.3000           -0.6000           0.1000       0.0000           -0.1000
+MQTT-DoS-Publish_Flood              29.6000      42.5000            0.2000           0.2000       0.2000            0.1000
+MQTT-Malformed_Data                 12.5000      15.8000          -22.0000          19.6000      27.9000           27.4000
+Recon-OS_Scan                        2.5000       0.3000          -14.3000          38.5000      49.0000           49.2000
+Recon-Ping_Sweep                    74.6000      74.9000           11.2000          72.6000      78.0000           94.1000
+Recon-Port_Scan                      8.5000       8.5000            8.5000           1.2000       0.2000           -5.4000
+Recon-VulScan                       52.2000      63.3000           24.5000           6.9000      31.0000           39.4000
+TCP_IP-DDoS-ICMP                     0.0000      -0.1000           -0.0000          -8.9000       0.2000            0.3000
+TCP_IP-DDoS-SYN                      1.2000       1.1000            1.2000           0.4000       0.3000           -0.2000
+TCP_IP-DDoS-TCP                      0.1000      -0.0000            0.1000          -0.0000      -0.1000            0.0000
+TCP_IP-DDoS-UDP                      0.1000       0.1000            0.1000          -0.1000      -0.1000           -0.3000
+TCP_IP-DoS-ICMP                    -25.0000      -0.8000           -0.3000           0.8000       0.7000            0.8000
+TCP_IP-DoS-SYN                      -0.1000      -0.1000           -0.2000           2.1000       2.1000            2.1000
+TCP_IP-DoS-TCP                      -0.2000      -0.2000           -0.0000           0.0000      -0.0000           -0.1000
+TCP_IP-DoS-UDP                      -0.1000      -0.1000           -0.7000           0.1000       0.0000           -0.0000
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\10_balance:
+   overall_by_strategy.csv
+   per_class_by_strategy.csv
+   training_rows_by_strategy.csv
+   per_class_changes_pp.csv
+   per_class_by_strategy_binary.png
+   per_class_by_strategy_attack_type.png
+
+Stage 10 finished in 11.6 min.
+
+============================================================
+  STAGE 11: EDGE
+============================================================
+Professor comments answered in this stage:
+  - It should be light weight
+  - It should be edge deployable (prime concern)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\11_edge
+  binary      xgboost: 905 KB, 0.149 ms/row
+  category    xgboost: 3591 KB, 0.295 ms/row
+  attack_type xgboost: 9847 KB, 0.837 ms/row
+
+--- Edge comparison (1 thread, this PC) ---
+          task           model   size_KB  trees  leaves  max_tree_depth  comparisons_per_row_upper_bound  latency_median_ms  latency_p95_ms  throughput_rows_per_s  model_RAM_MB  process_peak_RAM_MB  official_accuracy  official_macro_f1  official_mcc
+0       binary  xgboost (main)  905.1836    282   11026               6                             1692             0.1492          0.1670            259014.6063        9.4800             147.9000             0.9990             0.9896        0.9792
+1     category  xgboost (main) 3590.7334   1254   42560               6                             7524             0.2947          0.4991             58092.1879       15.3600             153.9000             0.9979             0.9281        0.9958
+2  attack_type  xgboost (main) 9847.0273   4351  108403               6                            26106             0.8371          1.0193             19902.3831       26.1700             166.9000             0.9963             0.9346        0.9957
+
+
+--- Main XGBoost models: latency by batch size and thread count (this PC) ---
+           task  threads  batch_size  ms_per_call  ms_per_row  rows_per_s
+0        binary        1           1       0.2088      0.2088   4788.9051
+1        binary        1          64       0.4660      0.0073 137351.8281
+2        binary        1        1024       3.9956      0.0039 256283.9356
+3        binary        4           1       0.1623      0.1623   6162.7838
+4        binary        4          64       0.4144      0.0065 154425.3727
+5        binary        4        1024       1.1574      0.0011 884741.6624
+6      category        1           1       0.3467      0.3467   2884.6958
+7      category        1          64       1.6189      0.0253  39533.9361
+8      category        1        1024      16.7704      0.0164  61059.8287
+9      category        4           1       0.2720      0.2720   3676.1778
+10     category        4          64       1.4686      0.0229  43578.6121
+11     category        4        1024       5.3664      0.0052 190817.6836
+12  attack_type        1           1       0.8507      0.8507   1175.4450
+13  attack_type        1          64       5.1843      0.0810  12344.9035
+14  attack_type        1        1024      50.3163      0.0491  20351.2473
+15  attack_type        4           1       0.8932      0.8932   1119.6081
+16  attack_type        4          64       4.7357      0.0740  13514.3648
+17  attack_type        4        1024      18.2711      0.0178  56044.7920
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\11_edge:
+   edge_bundle/
+   edge_comparison.csv
+   xgboost_latency_by_batch_and_threads.csv
+   size_vs_accuracy.png
+
+Stage 11 finished in 2.2 min.
+
+============================================================
+  STAGE 13: LITERATURE
+============================================================
+Professor comments answered in this stage:
+  - Check which papers use the same dataset to predict attack types
+  - Compare per-class results with other papers on the same dataset, only for the exact same class of attack
+  - Papers doing attack-type classification that also test on other datasets
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\13_literature
+
+--- Papers that classify CICIoMT2024 attack types (and which other datasets they test) ---
+                                                                  paper  year                                     cic_iomt_tasks                other_datasets                                             other_dataset_protocol                                                                             per_class_values_in_this_project
+0                            Dadkhah et al. (CICIoMT2024 dataset paper)  2024  binary, 6-class, 19-class (LR, AdaBoost, DNN, RF)                          none                                                                NaN                                                                    overall only (paper_reported_results.csv)
+1                Mohamadi et al. - CNN for medical IoT threat detection  2024                          binary, 6-class, 19-class                          none                                                                NaN                                         overall only; per-class results are only in confusion-matrix figures
+2                               Mezina & Nurmi - Hybrid UNet++ and LSTM  2025             binary, 19-class (WiFi+MQTT part only)                          none                                                                NaN                                   overall 19-class only (Tables 5/6 are images; numbers from Sec. IV-C text)
+3                     Gueriani et al. - BiGAT-ID (BiGRU-LSTM-Attention)  2025                                         6 families  EdgeIIoTset (industrial IoT)                   trained and evaluated separately on each dataset                                                             6-family per-class (paper_per_class_results.csv)
+4        Jodayree et al. - Explainable zero-day detection (transformer)  2026            binary, 19-class (session-wise windows)               WUSTL-EHMS-2020  trained on CICIoMT2024, tested on WUSTL-EHMS-2020 (cross-dataset)  NOT entered: the 19-class per-class table could not be read verbatim; copy Table 7 by hand from the article
+5                                               Sogut et al. - MSCA-Net  2026                                  6-class, 19-class               WUSTL-EHMS-2020                   trained and evaluated separately on each dataset                      NOT entered: publisher page blocked automated reading; copy the per-class table by hand
+6  Data-adaptive explainable IDS (sampling strategy search + ensembles)  2026                                            6-class               WUSTL-EHMS-2020                                   separately (per search abstract)                                                                                                  not entered
+
+
+--- Exact-class comparison (official test) ---
+                   paper      task     label paper_label                                 ours  precision_paper  precision_ours  recall_paper  recall_ours  f1_paper  f1_ours  f1_difference_pp
+0  Gueriani2025_BiGAT-ID  category    Benign      Normal  main model (balanced class weights)           0.9800          0.9829        0.9800       0.9627    0.9800   0.9727           -0.7296
+1  Gueriani2025_BiGAT-ID  category      DDoS        DDoS  main model (balanced class weights)           1.0000          0.9996        1.0000       0.9996    1.0000   0.9996           -0.0379
+2  Gueriani2025_BiGAT-ID  category       DoS         DoS  main model (balanced class weights)           0.9700          0.9991        0.9800       0.9990    0.9800   0.9990            1.9035
+3  Gueriani2025_BiGAT-ID  category  Spoofing        MITM  main model (balanced class weights)           1.0000          0.4817        1.0000       0.8526    1.0000   0.6156          -38.4392
+4  Gueriani2025_BiGAT-ID  category      MQTT        MQTT  main model (balanced class weights)           1.0000          0.9997        1.0000       0.9966    1.0000   0.9982           -0.1847
+5  Gueriani2025_BiGAT-ID  category     Recon      Recon.  main model (balanced class weights)           1.0000          0.9902        1.0000       0.9773    1.0000   0.9837           -1.6312
+
+Remember: papers may evaluate differently (other split, sampling, sequences). Read evaluation_notes before calling a difference better or worse.
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\13_literature:
+   papers_on_this_dataset.csv
+   our_per_class_official_test.csv
+   exact_class_comparison.csv
+
+Stage 13 finished in 0.0 min.
+
+============================================================
+  STAGE 14: FINAL MODEL
+============================================================
+Professor comments answered in this stage:
+  - Hyperparameters and tuning (the final model is refit after tuning)
+  - Light weight; one baseline model (is XGBoost the right choice?)
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\14_final_model
+
+binary, seed 42: 3,032,644 train + 648,809 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 282 rounds
+  xgboost, train only                  official macro-F1 0.9896  MCC 0.9792  false alarms 0.0122  internal test macro-F1 0.9937  905 KB
+  xgboost, train + validation          official macro-F1 0.9847  MCC 0.9693  false alarms 0.0305  internal test macro-F1 0.9940  908 KB
+
+category, seed 42: 3,032,644 train + 648,809 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5}, 209 rounds
+  xgboost, train only                  official macro-F1 0.9281  MCC 0.9958  false alarms 0.0373  internal test macro-F1 0.9375  3,591 KB
+  xgboost, train + validation          official macro-F1 0.9232  MCC 0.9959  false alarms 0.0410  internal test macro-F1 0.9362  3,703 KB
+
+attack_type, seed 42: 3,032,644 train + 648,809 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 229 rounds
+  xgboost, train only                  official macro-F1 0.9346  MCC 0.9957  false alarms 0.0341  internal test macro-F1 0.9290  9,847 KB
+  xgboost, train + validation          official macro-F1 0.9349  MCC 0.9955  false alarms 0.0503  internal test macro-F1 0.9306  10,045 KB
+
+binary, seed 7: 3,031,038 train + 650,704 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 332 rounds
+  xgboost, train only                  official macro-F1 0.9899  MCC 0.9799  false alarms 0.0111  internal test macro-F1 0.9923  1,054 KB
+  xgboost, train + validation          official macro-F1 0.9881  MCC 0.9762  false alarms 0.0189  internal test macro-F1 0.9919  1,070 KB
+
+category, seed 7: 3,031,038 train + 650,704 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5}, 127 rounds
+  xgboost, train only                  official macro-F1 0.9259  MCC 0.9947  false alarms 0.0373  internal test macro-F1 0.9600  2,253 KB
+  xgboost, train + validation          official macro-F1 0.9275  MCC 0.9956  false alarms 0.0420  internal test macro-F1 0.9594  2,283 KB
+
+attack_type, seed 7: 3,031,038 train + 650,704 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 144 rounds
+  xgboost, train only                  official macro-F1 0.9207  MCC 0.9727  false alarms 0.0542  internal test macro-F1 0.9338  6,358 KB
+  xgboost, train + validation          official macro-F1 0.9279  MCC 0.9958  false alarms 0.0594  internal test macro-F1 0.9311  6,475 KB
+
+binary, seed 2024: 3,032,135 train + 649,091 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 188 rounds
+  xgboost, train only                  official macro-F1 0.9840  MCC 0.9679  false alarms 0.0314  internal test macro-F1 0.9883  596 KB
+  xgboost, train + validation          official macro-F1 0.9852  MCC 0.9703  false alarms 0.0266  internal test macro-F1 0.9886  607 KB
+
+category, seed 2024: 3,032,135 train + 649,091 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5}, 135 rounds
+  xgboost, train only                  official macro-F1 0.9050  MCC 0.9558  false alarms 0.0507  internal test macro-F1 0.9420  2,366 KB
+  xgboost, train + validation          official macro-F1 0.9201  MCC 0.9954  false alarms 0.0450  internal test macro-F1 0.9411  2,404 KB
+
+attack_type, seed 2024: 3,032,135 train + 649,091 validation rows; XGBoost {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1}, 172 rounds
+  xgboost, train only                  official macro-F1 0.8919  MCC 0.9719  false alarms 0.0521  internal test macro-F1 0.9121  7,419 KB
+  xgboost, train + validation          official macro-F1 0.9197  MCC 0.9948  false alarms 0.0521  internal test macro-F1 0.9116  7,728 KB
+
+--- Official test, mean and std over split seeds ---
+          task                        model  macro_f1_mean  macro_f1_std  mcc_mean  benign_false_alarm_rate_mean  internal_test_macro_f1_mean  model_KB_mean
+0       binary          xgboost, train only         0.9878        0.0033    0.9757                        0.0183                       0.9914       851.6784
+1       binary  xgboost, train + validation         0.9860        0.0018    0.9719                        0.0253                       0.9915       861.8649
+2     category          xgboost, train only         0.9197        0.0128    0.9821                        0.0417                       0.9465      2736.5391
+3     category  xgboost, train + validation         0.9236        0.0037    0.9956                        0.0427                       0.9456      2796.8363
+4  attack_type          xgboost, train only         0.9157        0.0218    0.9801                        0.0468                       0.9250      7874.5605
+5  attack_type  xgboost, train + validation         0.9275        0.0076    0.9954                        0.0539                       0.9244      8082.8190
+
+
+--- McNemar tests on the official test (seed 42) ---
+          task                      model_A              model_B  only_A_correct  only_B_correct  accuracy_A_minus_B_pp  p_value
+0       binary  xgboost, train + validation  xgboost, train only             186             893                -0.0438   0.0000
+1     category  xgboost, train + validation  xgboost, train only             614             596                 0.0011   0.6250
+2  attack_type  xgboost, train + validation  xgboost, train only            1239            1518                -0.0173   0.0000
+
+
+--- attack_type: per-class F1 on the official test (seed 42) ---
+model         task                    label  xgboost, train only  xgboost, train + validation
+8      attack_type                   Benign               0.9761                       0.9681
+9      attack_type             ARP_Spoofing               0.5925                       0.5496
+10     attack_type  MQTT-DDoS-Connect_Flood               0.9999                       0.9999
+11     attack_type  MQTT-DDoS-Publish_Flood               0.9946                       0.9962
+12     attack_type   MQTT-DoS-Connect_Flood               0.9994                       0.9994
+13     attack_type   MQTT-DoS-Publish_Flood               0.9954                       0.9964
+14     attack_type      MQTT-Malformed_Data               0.9456                       0.9480
+15     attack_type            Recon-OS_Scan               0.8205                       0.8256
+16     attack_type         Recon-Ping_Sweep               0.8031                       0.8449
+17     attack_type          Recon-Port_Scan               0.9632                       0.9521
+18     attack_type            Recon-VulScan               0.6808                       0.6949
+19     attack_type         TCP_IP-DDoS-ICMP               0.9984                       0.9987
+20     attack_type          TCP_IP-DDoS-SYN               0.9986                       0.9989
+21     attack_type          TCP_IP-DDoS-TCP               0.9989                       0.9989
+22     attack_type          TCP_IP-DDoS-UDP               0.9994                       0.9997
+23     attack_type          TCP_IP-DoS-ICMP               0.9942                       0.9943
+24     attack_type           TCP_IP-DoS-SYN               0.9992                       0.9992
+25     attack_type           TCP_IP-DoS-TCP               0.9991                       0.9991
+26     attack_type           TCP_IP-DoS-UDP               0.9992                       0.9992
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\14_final_model:
+   comparison_by_seed.csv
+   comparison_summary.csv
+   bootstrap_ci_first_seed.csv
+   mcnemar_first_seed.csv
+   per_class_first_seed.csv
+   per_class_f1_first_seed_wide.csv
+   final_model_comparison.png
+
+Stage 14 finished in 30.4 min.
+
+============================================================
+  STAGE 19: REPORT
+============================================================
+Professor comments answered in this stage:
+  - Everything in one place for the meeting
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\19_report
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\19_report:
+   E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\REPORT.md
+
+Stage 19 finished in 0.0 min.
+
+Stage 12 (paper_reproduction) skipped: listed in settings.skip_stages
+
+Stage 15 (windows) skipped: listed in settings.skip_stages
+
+Stage 16 (dl_tune) skipped: listed in settings.skip_stages
+
+Stage 17 (dl_train) skipped: listed in settings.skip_stages
+
+Stage 18 (dl_evaluate) skipped: listed in settings.skip_stages

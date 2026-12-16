@@ -1,0 +1,10 @@
+{
+  "stage": 3,
+  "name": "split",
+  "seconds": 13.3,
+  "finished": "2026-12-15 22:53:10",
+  "summary": {
+    "pool_rows": 4330159,
+    "blocks": 4801
+  }
+}

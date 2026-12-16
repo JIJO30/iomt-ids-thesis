@@ -1,15 +1,17 @@
 """STAGE 9 - EFFECT OF CLASS BALANCING ON PER-CLASS PRECISION, RECALL AND ACCURACY.
 
-Four ways to build the TRAINING data, everything else identical (same hyperparameters,
-same validation rows for early stopping, same internal and official test rows):
+Ways to build the TRAINING data (settings.balance.strategies), everything else identical (same
+hyperparameters, same validation rows for early stopping, same internal and official test rows):
   natural           - random rows from the de-duplicated official train, keeping its real class
-                      proportions (same number of rows as 'capped'). Rows of the validation / test
-                      BLOCKS and the gap rows next to them are excluded, so no test neighbour leaks in.
-  capped            - the experiment pool: at most N rows per class (partly balanced)
+                      proportions (same number of rows as the TRAIN part; with the entire dataset as the
+                      pool this is the whole TRAIN part). Rows of the validation / test BLOCKS and the gap
+                      rows next to them are excluded, so no test neighbour leaks in.
+  capped            - large classes cut to settings.balance.capped_rows_per_class TRAIN rows (partly
+                      balanced; the reduced classes of runs 1-4). Without that setting: the pool's TRAIN part.
   undersample_equal - every class cut to the size of the smallest class (fully balanced, data discarded)
   oversample_equal  - rows of smaller classes copied until every class matches the largest (balanced,
                       nothing discarded, but repeated rows can be memorised)
-  class_weight      - capped data, but each row weighted 1/(class frequency) (balanced, nothing discarded,
+  class_weight      - the TRAIN part, each row weighted 1/(class frequency) (balanced, nothing discarded,
                       nothing copied). This is the MAIN model's setting (settings.class_weighting).
 Changes are reported in percentage points relative to 'natural' and to 'capped'.
 """
@@ -25,7 +27,7 @@ from ids.common import Stage, read_json, show
 from ids.context import Data
 from ids.metrics import evaluate
 from ids.models import balanced_weights, best_rounds, xgb_model
-from ids.splits import oversample_equal, undersample_equal
+from ids.splits import oversample_equal, per_class_sample, undersample_equal
 
 METRICS = ['precision', 'recall', 'f1', 'accuracy_one_vs_rest']
 
@@ -58,8 +60,10 @@ def main():
                 X, y_att = d.train_all['X'][natural_idx], d.train_all['y'][natural_idx]
                 y, _ = d.labels(y_att, task)
             else:
-                X = d.X[tr]
-                y, _ = d.labels(d.y[tr], task)
+                cap = s['balance'].get('capped_rows_per_class')
+                rows = tr[per_class_sample(d.y[tr], cap, seed)] if arm == 'capped' and cap else tr
+                X = d.X[rows]
+                y, _ = d.labels(d.y[rows], task)
                 if arm == 'undersample_equal':
                     keep = undersample_equal(y, seed)
                     X, y = X[keep], y[keep]
@@ -94,7 +98,7 @@ def main():
     show(overall, 'Overall results by strategy')
 
     deltas = []
-    for baseline in ['natural', 'capped']:
+    for baseline in [b for b in ['natural', 'capped'] if b in s['balance']['strategies']]:
         ref = per_class[per_class.strategy == baseline].set_index(['task', 'partition', 'label'])[METRICS]
         for arm in [a for a in s['balance']['strategies'] if a != baseline]:
             other = per_class[per_class.strategy == arm].set_index(['task', 'partition', 'label'])[METRICS]

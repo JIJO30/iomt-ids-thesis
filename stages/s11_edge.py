@@ -108,7 +108,7 @@ def main():
                                                     'class_names': meta['class_names']})
         print(f'  {task:<11} xgboost: {meta["model_bytes"] / 1024:.0f} KB, {tm["latency_median_ms"]:.3f} ms/row', flush=True)
 
-        if task == 'category':
+        if task == 'category' or not e['light_models']:
             continue
         Xtr, ytr, _ = d.part(d.main, seed, 'train', task)
         balanced = s['class_weighting']['main_model'] == 'balanced'

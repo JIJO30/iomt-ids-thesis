@@ -60,6 +60,13 @@ def main():
     for task, split, seed, fs in plan(s):
         model_id = f'{task}__{split}__seed{seed}__{fs}'
         params = {k: best[task][k] for k in s['xgboost_grid']}
+        done_meta = st.dir / 'models' / model_id / 'meta.json'
+        if done_meta.exists() and (st.dir / 'models' / model_id / 'model.ubj').exists():
+            old = read_json(done_meta)        # resume after an interruption: same tuned settings -> reuse
+            if old['params'] == params and old['features'] == d.feature_sets[fs]:
+                rows.append({k: v for k, v in old.items() if k not in ('features', 'class_names', 'params')})
+                print(f'\n{model_id}: already trained with these settings, reused', flush=True)
+                continue
         Xtr, ytr, names = d.part(split, seed, 'train', task, fs)
         if 'two_way_of' in s['splits'][split]:
             m = xgb_model(s, {**params, 'n_estimators': best[task]['cv_rounds_median']}, len(names), early_stopping=False)
@@ -98,6 +105,7 @@ def main():
         rows.append({k: v for k, v in meta.items() if k not in ('features', 'class_names', 'params')})
         print(f'  kept {rounds} rounds ({meta["trees"]} trees), {size / 1024:.0f} KB, {secs:.1f}s, '
               f'train loss {meta["final_train_loss"]:.4f}, validation loss {meta["final_validation_loss"]}', flush=True)
+        del Xtr, ytr, sets, m
 
     table = pd.DataFrame(rows)
     st.save_csv(table, 'models.csv')

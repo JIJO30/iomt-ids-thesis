@@ -1,0 +1,204 @@
+﻿
+============================================================
+  STAGE 5: TUNE CV
+============================================================
+Professor comments answered in this stage:
+  - Hyperparameters of the model and how can I tune it
+  - Is cross validation happening? (yes: here)
+  - Cross validation can be done if only 2 split is followed
+  - R squared CV for the binary classifier, on training and validation folds
+Output folder: E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\05_tune_cv
+
+CV data: 299,334 rows of the block_two_way TRAIN part (at most 20000 per class), folds grouped by block (StratifiedGroupKFold)
+8 hyperparameter combinations x 5 folds x 3 tasks = 120 fits
+
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9484  rounds 411  (2.7s)
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9611  rounds 999  (5.4s)
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9655  rounds 760  (4.9s)
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9632  rounds 994  (7.5s)
+  binary      config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9664  rounds 991  (6.2s)
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9470  rounds 364  (2.1s)
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9615  rounds 995  (5.0s)
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9659  rounds 815  (4.3s)
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9564  rounds 494  (2.7s)
+  binary      config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9659  rounds 994  (4.9s)
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9501  rounds 162  (1.2s)
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9641  rounds 432  (2.4s)
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9654  rounds 233  (1.4s)
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9646  rounds 359  (2.1s)
+  binary      config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9697  rounds 736  (4.4s)
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9549  rounds 250  (1.7s)
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9646  rounds 516  (2.9s)
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9683  rounds 404  (2.3s)
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9644  rounds 436  (2.4s)
+  binary      config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9688  rounds 540  (2.9s)
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9598  rounds 253  (2.1s)
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9690  rounds 471  (3.4s)
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9731  rounds 387  (2.8s)
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9716  rounds 529  (3.9s)
+  binary      config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9707  rounds 576  (4.2s)
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9575  rounds 244  (1.9s)
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9691  rounds 671  (5.6s)
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9723  rounds 459  (4.2s)
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9684  rounds 414  (3.1s)
+  binary      config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9721  rounds 775  (6.1s)
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9538  rounds 59  (0.8s)
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9695  rounds 150  (1.3s)
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9728  rounds 159  (1.4s)
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9692  rounds 105  (1.0s)
+  binary      config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9715  rounds 199  (1.7s)
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9642  rounds 153  (1.3s)
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9703  rounds 241  (2.0s)
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9683  rounds 106  (1.0s)
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9685  rounds 175  (1.5s)
+  binary      config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9720  rounds 298  (2.2s)
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9711  rounds 452  (17.0s)
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9694  rounds 847  (30.1s)
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9674  rounds 530  (16.5s)
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9671  rounds 282  (10.6s)
+  category    config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9707  rounds 696  (21.4s)
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9712  rounds 452  (14.2s)
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9694  rounds 844  (26.5s)
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9677  rounds 531  (16.4s)
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9671  rounds 424  (13.6s)
+  category    config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9703  rounds 679  (21.0s)
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9707  rounds 154  (5.5s)
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9687  rounds 283  (9.5s)
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9683  rounds 254  (9.3s)
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9673  rounds 121  (4.9s)
+  category    config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9694  rounds 156  (6.4s)
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9705  rounds 208  (9.0s)
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9695  rounds 312  (10.8s)
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9683  rounds 252  (8.4s)
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9664  rounds 101  (4.0s)
+  category    config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9713  rounds 252  (8.8s)
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9711  rounds 220  (13.0s)
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9690  rounds 309  (14.9s)
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9688  rounds 179  (8.2s)
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9674  rounds 164  (7.7s)
+  category    config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9700  rounds 207  (9.3s)
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9719  rounds 224  (9.7s)
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9698  rounds 337  (13.8s)
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9686  rounds 171  (7.6s)
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9670  rounds 164  (7.3s)
+  category    config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9712  rounds 286  (12.3s)
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9708  rounds 73  (4.1s)
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9693  rounds 89  (4.8s)
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9693  rounds 72  (4.1s)
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9664  rounds 37  (2.7s)
+  category    config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9711  rounds 64  (3.8s)
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9702  rounds 59  (3.5s)
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9697  rounds 111  (5.4s)
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9694  rounds 66  (3.7s)
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9671  rounds 59  (3.5s)
+  category    config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9711  rounds 82  (4.3s)
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9376  rounds 678  (74.4s)
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9397  rounds 767  (79.7s)
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9534  rounds 694  (74.9s)
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9428  rounds 447  (49.4s)
+  attack_type config 1/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9492  rounds 493  (56.2s)
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9376  rounds 728  (76.2s)
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9368  rounds 532  (56.3s)
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9513  rounds 596  (60.9s)
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9423  rounds 468  (48.6s)
+  attack_type config 2/8 {'max_depth': 3, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9510  rounds 691  (70.3s)
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9378  rounds 230  (26.7s)
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9404  rounds 268  (30.9s)
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9542  rounds 206  (24.2s)
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9415  rounds 134  (16.6s)
+  attack_type config 3/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9518  rounds 210  (24.0s)
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9374  rounds 231  (26.0s)
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9400  rounds 301  (31.8s)
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9535  rounds 248  (26.7s)
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9408  rounds 116  (14.6s)
+  attack_type config 4/8 {'max_depth': 3, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9505  rounds 190  (21.9s)
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9389  rounds 184  (25.9s)
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9433  rounds 225  (31.4s)
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9536  rounds 204  (28.2s)
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9411  rounds 116  (17.5s)
+  attack_type config 5/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9526  rounds 195  (26.7s)
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9394  rounds 233  (29.8s)
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9420  rounds 236  (29.8s)
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9518  rounds 198  (25.8s)
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9447  rounds 160  (21.9s)
+  attack_type config 6/8 {'max_depth': 6, 'learning_rate': 0.1, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9533  rounds 241  (30.4s)
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 1/5: CV macro-F1 0.9385  rounds 61  (11.0s)
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 2/5: CV macro-F1 0.9412  rounds 60  (11.4s)
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 3/5: CV macro-F1 0.9525  rounds 66  (11.7s)
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 4/5: CV macro-F1 0.9439  rounds 48  (9.3s)
+  attack_type config 7/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1} fold 5/5: CV macro-F1 0.9533  rounds 74  (12.9s)
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 1/5: CV macro-F1 0.9380  rounds 76  (11.8s)
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 2/5: CV macro-F1 0.9413  rounds 88  (13.2s)
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 3/5: CV macro-F1 0.9538  rounds 82  (12.7s)
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 4/5: CV macro-F1 0.9453  rounds 62  (10.4s)
+  attack_type config 8/8 {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5} fold 5/5: CV macro-F1 0.9521  rounds 88  (13.2s)
+
+binary: best mean CV macro-F1 0.9688; 4 setting(s) within 0.002 -> the smallest of them is chosen
+
+--- binary: CV results (5 folds), best first ---
+    config  max_depth  learning_rate  min_child_weight  cv_macro_f1_mean  cv_macro_f1_std  train_macro_f1_mean  cv_logloss_mean  rounds_mean  model_KB_mean  train_r2_probability_mean  cv_r2_probability_mean  cv_r2_probability_std  cv_r2_hard_mean
+12       4          6         0.1000                 1            0.9688           0.0053               0.9910           0.0197     443.2000      1269.2584                     0.9727                  0.9056                 0.0124           0.8710
+15       7          6         0.3000                 5            0.9687           0.0029               0.9892           0.0206     194.6000       442.8494                     0.9675                  0.9041                 0.0055           0.8706
+13       5          6         0.1000                 5            0.9679           0.0061               0.9872           0.0205     512.6000      1152.8615                     0.9621                  0.9014                 0.0147           0.8666
+14       6          6         0.3000                 1            0.9674           0.0077               0.9887           0.0214     134.4000       391.0863                     0.9652                  0.8990                 0.0192           0.8643
+11       3          3         0.3000                 5            0.9642           0.0056               0.9790           0.0226     429.2000       468.3816                     0.9381                  0.8903                 0.0149           0.8498
+10       2          3         0.3000                 1            0.9628           0.0074               0.9768           0.0235     384.4000       428.7531                     0.9320                  0.8853                 0.0200           0.8431
+8        0          3         0.1000                 1            0.9609           0.0073               0.9732           0.0236     831.0000       920.2486                     0.9217                  0.8814                 0.0201           0.8344
+9        1          3         0.1000                 5            0.9593           0.0079               0.9703           0.0247     732.4000       796.7943                     0.9124                  0.8757                 0.0237           0.8269
+
+Selected for binary: {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1, 'cv_macro_f1_mean': 0.9673516527393697, 'cv_macro_f1_std': 0.007730476466260792, 'cv_rounds_median': 150, 'config': 6}
+
+category: best mean CV macro-F1 0.9697; 8 setting(s) within 0.002 -> the smallest of them is chosen
+
+--- category: CV results (5 folds), best first ---
+    config  max_depth  learning_rate  min_child_weight  cv_macro_f1_mean  cv_macro_f1_std  train_macro_f1_mean  cv_logloss_mean  rounds_mean  model_KB_mean
+21       5          6         0.1000                 5            0.9697           0.0020               0.9889           0.0313     236.4000      3082.4572
+23       7          6         0.3000                 5            0.9695           0.0015               0.9887           0.0317      75.4000       993.1074
+22       6          6         0.3000                 1            0.9694           0.0019               0.9885           0.0319      67.0000      1046.9359
+20       4          6         0.1000                 1            0.9692           0.0014               0.9894           0.0315     215.8000      3328.5672
+19       3          3         0.3000                 5            0.9692           0.0019               0.9839           0.0326     225.0000      1425.2242
+16       0          3         0.1000                 1            0.9691           0.0018               0.9821           0.0325     561.4000      3670.9437
+17       1          3         0.1000                 5            0.9691           0.0017               0.9825           0.0323     586.0000      3712.4801
+18       2          3         0.3000                 1            0.9689           0.0013               0.9826           0.0329     193.6000      1268.6744
+
+Selected for category: {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 5, 'cv_macro_f1_mean': 0.9695050029721527, 'cv_macro_f1_std': 0.0014842795459851575, 'cv_rounds_median': 66, 'config': 7}
+
+attack_type: best mean CV macro-F1 0.9462; 7 setting(s) within 0.002 -> the smallest of them is chosen
+
+--- attack_type: CV results (5 folds), best first ---
+   config  max_depth  learning_rate  min_child_weight  cv_macro_f1_mean  cv_macro_f1_std  train_macro_f1_mean  cv_logloss_mean  rounds_mean  model_KB_mean
+5       5          6         0.1000                 5            0.9462           0.0061               0.9760           0.0594     213.6000      6137.2398
+7       7          6         0.3000                 5            0.9461           0.0068               0.9786           0.0611      79.2000      2235.7176
+4       4          6         0.1000                 1            0.9459           0.0067               0.9758           0.0599     184.8000      6457.9666
+6       6          6         0.3000                 1            0.9459           0.0067               0.9776           0.0610      61.8000      2156.1365
+2       2          3         0.3000                 1            0.9451           0.0074               0.9702           0.0609     209.6000      3854.8443
+0       0          3         0.1000                 1            0.9445           0.0066               0.9692           0.0606     615.8000     11346.5922
+3       3          3         0.3000                 5            0.9444           0.0071               0.9691           0.0615     217.2000      3769.7787
+1       1          3         0.1000                 5            0.9438           0.0070               0.9682           0.0608     603.0000     10526.5887
+
+Selected for attack_type: {'max_depth': 6, 'learning_rate': 0.3, 'min_child_weight': 1, 'cv_macro_f1_mean': 0.945878051040161, 'cv_macro_f1_std': 0.006712523881459702, 'cv_rounds_median': 61, 'config': 6}
+
+--- Binary classifier: R-squared per fold (selected hyperparameters) ---
+    fold  train_r2_probability  cv_r2_probability  train_r2_hard  cv_r2_hard  cv_macro_f1
+30     1                0.9295             0.8660         0.9048      0.8011       0.9538
+31     2                0.9750             0.9039         0.9670      0.8733       0.9695
+32     3                0.9818             0.9134         0.9771      0.8910       0.9728
+33     4                0.9545             0.9004         0.9369      0.8711       0.9692
+34     5                0.9853             0.9112         0.9822      0.8848       0.9715
+
+
+--- Binary R-squared CV: mean and standard deviation over folds ---
+      train_r2_probability  cv_r2_probability  train_r2_hard  cv_r2_hard  cv_macro_f1
+mean                0.9652             0.8990         0.9536      0.8643       0.9674
+std                 0.0233             0.0192         0.0325      0.0362       0.0077
+
+
+Files written in E:\Thesis-Work-and-Thesis-GPT-Knowledge-Base\iomt_ids\runs\run_05\05_tune_cv:
+   cv_folds.csv
+   cv_summary.csv
+   best_params.json
+   binary_r2_per_fold.csv
+   cv_hyperparameters.png
+   binary_r2_per_fold.png
+
+Stage 5 finished in 34.8 min.

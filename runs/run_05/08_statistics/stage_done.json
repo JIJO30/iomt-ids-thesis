@@ -1,0 +1,13 @@
+{
+  "stage": 8,
+  "name": "statistics",
+  "seconds": 33.7,
+  "finished": "2026-12-16 03:06:52",
+  "summary": {
+    "tasks": [
+      "binary",
+      "category",
+      "attack_type"
+    ]
+  }
+}

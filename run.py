@@ -49,6 +49,9 @@ def status_line(run_dir, number, name):
 
 def run_stage(number):
     _, name, module, _ = STAGES[number - 1]
+    if number in load_settings().get('skip_stages', []):
+        print(f'\nStage {number} ({name}) skipped: listed in settings.skip_stages')
+        return 0
     code = subprocess.call([sys.executable, '-X', 'utf8', '-u', str(ROOT / 'stages' / f'{module}.py')], cwd=ROOT)
     if code != 0:
         print(f'\nStage {number} stopped with an error (exit code {code}). Read the message above.')
@@ -67,8 +70,10 @@ def parse(choice):
 
 def show_menu(run_dir):
     print(f'\nRun folder: {run_dir}')
+    skip = load_settings().get('skip_stages', [])
     for number, name, _, text in STAGES:
-        print(f'  {number:>2}  {name:<20} {text:<66} {status_line(run_dir, number, name)}')
+        state = '[skipped in settings]' if number in skip else status_line(run_dir, number, name)
+        print(f'  {number:>2}  {name:<20} {text:<66} {state}')
 
 
 def main():
